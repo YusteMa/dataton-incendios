@@ -4,7 +4,7 @@
 | Persona | Qué hace | Entrega |
 |---|---|---|
 | **Mario + Claude Code** (portátil con el repo) | Datos ya descargados y validados, riesgo y vegetación por municipio, índice, app Streamlit, notebook y README | App funcionando a las 17:45 y capturas y vídeo a las 18:00 |
-| **Compañero con Claude Pro** | Gráficas del histórico (G1–G5) y cifras clave, con `equipo/1_PROMPT_CLAUDE_PRO_graficas.md` y los CSV de `data/processed/` | v1 a las 17:20 y versión final a las 17:50 |
+| **Persona 2 (Claude Code en su portátil)** | Gráficas G1–G7 en PNG y comprobación de las cifras, con `equipo/1_PROMPT_CLAUDE_CODE_graficas.md` y 5 CSV de `data/processed/` | Imprescindibles a las 17:15, resto a las 17:45 y script a las 18:00 |
 | **Presentación** | Slides, fuentes, control del tiempo, introducción y cierre: `equipo/2_TAREAS_presentacion.md` | Slides completas a las 18:15 |
 
 Datos ya resueltos en la exploración: el histórico por municipio, los meses y las causas (IAEST, en `.px` dentro de `data/raw`), la geometría (`VISOR2D:Municipio`), el riesgo (`VISOR2D:zar_incendio`) y la vegetación (`VISOR2D:CLC2018_N3`), todo del GeoServer de IDEAragon. **Hay gráficas por mes y por causa.**

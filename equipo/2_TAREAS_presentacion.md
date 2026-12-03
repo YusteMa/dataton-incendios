@@ -1,4 +1,4 @@
-# Para la persona de la presentación (Google Slides) y control del tiempo
+# Persona 3: presentación (Google Slides) y control del tiempo
 
 ## Tu papel
 1. **Montas las slides** siguiendo el guion (abajo).
@@ -9,7 +9,7 @@
 | Hora | Qué |
 |---|---|
 | Ya | Esqueleto de las 7 slides con títulos, la portada y la slide de fuentes (abajo te pongo las fuentes) |
-| 17:20 | Recibes las gráficas y cifras del compañero con Claude Pro y las pones en las slides 2 y 3 |
+| 17:15 | Recibes de la persona 2 las gráficas G1, G3, G4 y G6 y las pones en las slides 2, 3 y 4 (el resto llega a las 17:45) |
 | 17:45 | Pides a Mario capturas de la app (mapa, panel de municipio y sliders) para las slides 1, 4 y 5 |
 | 18:00 | Mario graba un vídeo de la demo de unos 90 s y lo metes en la slide de la demo como respaldo |
 | 18:15–19:00 | Cerrar y **2 ensayos cronometrados** (5:00 máx.) |
@@ -28,7 +28,7 @@
 | 0:00–0:30 | 1. Portada | «¿Dónde prevenir primero?» Equipo y una frase gancho | Captura del mapa a pantalla completa |
 | 0:30–1:00 | 2. Problema | Cifra potente (siniestros y ha desde 1995). «Los recursos de prevención son limitados: hay que decidir dónde.» | G1 evolución anual |
 | 1:00–1:45 | 3. Qué dicen los datos | Concentración (pocos municipios suman la mayoría), estacionalidad y causa humana | G4 Pareto + G3 causas (G2 meses si cabe) |
-| 1:45–2:15 | 4. Solución | Índice = 0,4·histórico + 0,4·riesgo + 0,2·vegetación, con pesos ajustables | Esquema de la fórmula con las 3 fuentes |
+| 1:45–2:15 | 4. Solución | Índice = 0,4·histórico + 0,4·riesgo + 0,2·vegetación, con pesos ajustables | G6 (histórico frente a riesgo) + fórmula + G7 (top 10 desglosado) |
 | 2:15–3:30 | **Demo (Mario)** | Mapa → municipio del top → desglose y acción → mover un peso | App en vivo o vídeo de respaldo |
 | 3:30–4:20 | 5. Uso y crecimiento | Quién lo usa: técnicos forestales, comarcas y ayuntamientos al planificar la campaña. Cómo crece: vista ciudadana «¿tu pueblo está en riesgo?», meteorología en tiempo real y actualización anual | Mockup sencillo de la vista ciudadana |
 | 4:20–5:00 | 6. Cierre + 7. Fuentes | Frase final y QR del repo | Lista de fuentes |

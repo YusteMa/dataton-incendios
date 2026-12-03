@@ -76,6 +76,21 @@ def calcular_indice(df, pesos=None):
     return out.sort_values("ranking")
 
 
+def validacion_temporal(df_comp, pesos, anios_futuros=(2024, 2025), fraccion=0.2):
+    """¿Concentran los municipios más prioritarios los incendios de años que el índice NO ha visto?
+
+    El índice solo usa el histórico 2014-2023. Se mide qué % de los siniestros y de las hectáreas
+    de 2024-2025 cayó en el top `fraccion` de municipios. Al azar se esperaría `fraccion`.
+    """
+    h = pd.read_csv(PROC / "historico_municipio.csv", dtype={"cod_ine": str})
+    fut = h[h["anio"].isin(anios_futuros)].groupby("cod_ine")[["siniestros", "ha_total"]].sum().fillna(0)
+    r = calcular_indice(df_comp, pesos).set_index("cod_ine").join(fut).fillna({"siniestros": 0, "ha_total": 0})
+    top = r.sort_values("indice", ascending=False).head(int(len(r) * fraccion))
+    return {"pct_siniestros": 100 * top["siniestros"].sum() / r["siniestros"].sum(),
+            "pct_ha": 100 * top["ha_total"].sum() / r["ha_total"].sum(),
+            "n_top": len(top), "siniestros_total": r["siniestros"].sum(), "ha_total": r["ha_total"].sum()}
+
+
 def nivel_riesgo_texto(pct_alto):
     if pd.isna(pct_alto):
         return "sin dato"
