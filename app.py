@@ -16,14 +16,14 @@ import streamlit as st
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
 import estilo  # noqa: E402  (registra la plantilla de gráficas)
-from indice import ANIOS, calcular_indice, cargar_componentes, validacion_temporal  # noqa: E402
+from indice import ANIOS, PESOS_DEFECTO, calcular_indice, cargar_componentes, validacion_temporal  # noqa: E402
 
 PROC = RAIZ / "data" / "processed"
 RAMPA = [(255, 244, 214), (255, 224, 102), (252, 196, 25), (247, 103, 7), (201, 42, 42), (95, 15, 15)]
 COLOR_NIVEL = {"Baja": "#fcc419", "Media": "#f76707", "Alta": "#c92a2a", "Muy alta": "#5f0f0f"}
 COLOR_FACTOR = {"hist": "#f76707", "riesgo": "#c92a2a", "veg": "#2b5d3f"}
 NOMBRE_FACTOR = {"hist": "Histórico de incendios", "riesgo": "Riesgo oficial", "veg": "Vegetación combustible"}
-ESCENARIOS = {"Equilibrado": (0.4, 0.4, 0.2), "Donde más ha ardido": (1.0, 0.0, 0.0),
+ESCENARIOS = {"Equilibrado": (PESOS_DEFECTO["hist"], PESOS_DEFECTO["riesgo"], PESOS_DEFECTO["veg"]), "Donde más ha ardido": (1.0, 0.0, 0.0),
               "Riesgo oficial": (0.0, 1.0, 0.0), "Combustible forestal": (0.2, 0.3, 0.5)}
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
          "octubre", "noviembre", "diciembre"]
@@ -100,10 +100,19 @@ def datos():
 
 comp, hist, meses, causas, geo, cajas = datos()
 
+
+@st.cache_data
+def validar(w_h, w_r, w_v):
+    return validacion_temporal(comp, {"hist": w_h, "riesgo": w_r, "veg": w_v}, h=hist)
+
 # ---------- Estado ----------
 for k, v in zip(("w_h", "w_r", "w_v"), ESCENARIOS["Equilibrado"]):
     st.session_state.setdefault(k, v)
 st.session_state.setdefault("escenario", "Equilibrado")
+
+
+def marcar_personalizado():
+    st.session_state.escenario = None
 
 
 def aplicar_escenario():
@@ -127,9 +136,10 @@ with c_esc:
     st.segmented_control("Criterio de prioridad", list(ESCENARIOS), key="escenario", on_change=aplicar_escenario)
 with c_pes:
     with st.popover("Pesos", use_container_width=True):
-        st.slider("Histórico de incendios", 0.0, 1.0, step=0.05, key="w_h")
-        st.slider("Riesgo oficial", 0.0, 1.0, step=0.05, key="w_r")
-        st.slider("Vegetación combustible", 0.0, 1.0, step=0.05, key="w_v")
+        st.slider("Histórico de incendios", 0.0, 1.0, step=0.05, key="w_h", on_change=marcar_personalizado)
+        st.slider("Riesgo oficial", 0.0, 1.0, step=0.05, key="w_r", on_change=marcar_personalizado)
+        st.slider("Vegetación combustible", 0.0, 1.0, step=0.05, key="w_v", on_change=marcar_personalizado)
+        st.caption("Si mueves los pesos a mano, el criterio pasa a ser personalizado.")
 st.markdown("<div style='border-bottom:2px solid #18231d;margin:.5rem 0 .2rem 0'></div>", unsafe_allow_html=True)
 
 if zona.startswith("Provincia de "):
@@ -213,15 +223,14 @@ with tab_plan:
 
     with col_lista:
         st.markdown("<div class='tit'>Lista de prioridades</div>", unsafe_allow_html=True)
-        lista = res[["puesto", "municipio", "nivel", "dominante", "cod_ine"]].copy()
-        lista["dominante"] = lista["dominante"].map(NOMBRE_FACTOR)
+        lista = res[["puesto", "municipio", "nivel", "tipo_nombre", "cod_ine"]].copy()
         lista["nivel"] = lista["nivel"].astype(str)
         sel_lista = st.dataframe(
             lista.drop(columns="cod_ine"), hide_index=True, use_container_width=True, height=440,
             on_select="rerun", selection_mode="single-row", key=f"lista_{zona}_{st.session_state.muni}_{pesos}",
             column_config={"puesto": st.column_config.NumberColumn("Puesto", width="small"),
                            "municipio": "Municipio", "nivel": "Prioridad",
-                           "dominante": "Pesa más"})
+                           "tipo_nombre": "Tipo"})
         filas = sel_lista.selection.rows if sel_lista else []
         if filas:
             cod_l = lista.iloc[filas[0]]["cod_ine"]
@@ -229,7 +238,7 @@ with tab_plan:
                 st.session_state.muni = cod_l
                 st.rerun()
         st.download_button(f"Descargar plan de prioridades ({len(res)} municipios)",
-                           res[["puesto", "municipio", "comarca", "provincia", "nivel", "indice", "dominante", "accion",
+                           res[["puesto", "municipio", "comarca", "provincia", "nivel", "indice", "tipo_nombre", "punto_ciego", "accion",
                                 "siniestros_10a", "ha_10a", "pct_riesgo_alto", "pct_forestal"]]
                            .to_csv(index=False).encode("utf-8"),
                            f"plan_prioridades_{zona.replace(' ', '_').replace(':', '')}.csv", "text/csv",
@@ -258,6 +267,7 @@ with tab_plan:
 <span class="nivel" style="background:{COLOR_NIVEL[str(m['nivel'])]}">Prioridad {str(m['nivel']).lower()}</span>
 <span style="margin-left:.8rem;font-family:Bahnschrift;font-size:1.2rem;font-weight:600">{m['puesto']}</span>
 <span class="nota"> de {len(res)} en {nombre_zona}</span>
+<div style="margin-top:.55rem;font-size:.92rem"><b>{m['tipo_nombre']}</b>{"<span style='margin-left:.5rem;border:1.5px solid #18231d;border-radius:4px;padding:0 .35rem;font-size:.8rem'>Punto ciego</span>" if m['punto_ciego'] else ""}</div>
 <div style="margin-top:.8rem">{barras}</div></div>""", unsafe_allow_html=True)
     with f2:
         st.markdown(f"<div class='tit'>Por qué está aquí</div><div class='porque'>{porque}</div>"
@@ -279,6 +289,15 @@ with tab_plan:
 
     # --- Cuatro tipos de municipio ---
     st.write("")
+    ciegos = res_total[res_total["punto_ciego"]]
+    h10 = hist[hist["anio"].between(*ANIOS)].groupby("cod_ine")["siniestros"].sum()
+    pct_ciegos = 100 * h10[h10.index.isin(ciegos["cod_ine"])].sum() / h10.sum()
+    st.markdown(f"<div class='cifras' style='grid-template-columns:auto 1fr;gap:1.2rem;margin:.6rem 0 .4rem 0'>"
+                f"<div class='cifra calor'><b>{len(ciegos)} puntos ciegos</b></div>"
+                f"<div class='porque' style='align-self:center'>Municipios con <b>riesgo oficial bajo</b> que, aun así, "
+                f"suman el <b>{es(pct_ciegos)} % de los incendios</b> de Aragón en {ANIOS[0]}–{ANIOS[1]}: "
+                f"{', '.join(ciegos.sort_values('hist_n', ascending=False)['municipio'].head(4))}… "
+                f"En la gráfica, con borde negro.</div></div>", unsafe_allow_html=True)
     st.markdown("<div class='tit'>Cuatro tipos de municipio, cuatro formas de prevenir</div>"
                 "<div class='nota'>Dónde ha ardido y dónde el riesgo oficial es alto casi no coinciden en Aragón. "
                 "Cruzarlos dice qué tipo de prevención necesita cada municipio. Pulsa un punto para ver su ficha.</div>",
@@ -290,7 +309,8 @@ with tab_plan:
     fq.add_trace(go.Scatter(
         x=q["riesgo_n"], y=q["hist_n"], mode="markers", customdata=q[["cod_ine", "municipio", "puesto"]],
         marker=dict(size=q["tamano"], color=[COLOR_NIVEL[str(n)] for n in q["nivel"]], opacity=0.8,
-                    line=dict(width=0.5, color="white")),
+                    line=dict(width=[2 if c else 0.5 for c in q["punto_ciego"]],
+                              color=["#18231d" if c else "white" for c in q["punto_ciego"]])),
         hovertemplate="<b>%{customdata[1]}</b><br>Puesto %{customdata[2]}<extra></extra>", name=""))
     s = q[q["cod_ine"] == st.session_state.muni]
     fq.add_trace(go.Scatter(x=s["riesgo_n"], y=s["hist_n"], mode="markers+text", text=s["municipio"],
@@ -342,12 +362,14 @@ with tab_est:
     with e2:
         conc = res.sort_values("siniestros_10a", ascending=False)
         acum = conc["siniestros_10a"].cumsum() / max(conc["siniestros_10a"].sum(), 1)
-        n50 = int((acum < 0.5).sum()) + 1
+        n50 = min(int((acum < 0.5).sum()) + 1, len(res))
         f = go.Figure(go.Scatter(x=100 * (pd.Series(range(1, len(acum) + 1)) / len(acum)), y=100 * acum.values,
                                  mode="lines", line=dict(color="#c92a2a", width=3), fill="tozeroy",
                                  fillcolor="rgba(247,103,7,.12)"))
         f.add_shape(type="line", x0=0, y0=0, x1=100, y1=100, line=dict(dash="dot", color="#b8bfba"))
-        f.update_layout(title=f"El {es(100*n50/len(res))} % de los municipios suma la mitad de los incendios", height=380,
+        tit_c = (f"El {es(100*n50/len(res))} % de los municipios suma la mitad de los incendios"
+                 if conc["siniestros_10a"].sum() > 0 else "No hubo incendios en esta zona en el periodo")
+        f.update_layout(title=tit_c, height=380,
                         xaxis=dict(title="% de municipios, de más a menos incendios"),
                         yaxis=dict(title="% acumulado de incendios", range=[0, 101]))
         estilo.pie_fuente(f, f"{nombre_zona.capitalize()}, {ANIOS[0]}–{ANIOS[1]}. Fuente: IAEST")
@@ -388,7 +410,7 @@ with tab_fia:
     filas_v = []
     for nombre, w in {"Criterio actual": pesos, "Solo histórico": {"hist": 1, "riesgo": 0, "veg": 0},
                       "Solo riesgo oficial": {"hist": 0, "riesgo": 1, "veg": 0}}.items():
-        v = validacion_temporal(comp, w)
+        v = validar(w["hist"], w["riesgo"], w["veg"])
         filas_v += [{"ranking": nombre, "medida": "Incendios", "valor": v["pct_siniestros"]},
                     {"ranking": nombre, "medida": "Hectáreas quemadas", "valor": v["pct_ha"]}]
     filas_v += [{"ranking": "Al azar", "medida": m_, "valor": 20} for m_ in ("Incendios", "Hectáreas quemadas")]
@@ -407,7 +429,7 @@ with tab_fia:
     st.markdown(f"""
 <div class='tit' style='margin-top:1rem'>Cómo se calcula</div>
 
-**Índice = peso del histórico × histórico + peso del riesgo × riesgo + peso de la vegetación × vegetación.** Pesos por defecto: 0,4, 0,4 y 0,2. Cada factor va de 0 a 1 respecto a los 731 municipios.
+**Índice = peso del histórico × histórico + peso del riesgo × riesgo + peso de la vegetación × vegetación.** Pesos por defecto: {es(PESOS_DEFECTO['hist'], 1)}, {es(PESOS_DEFECTO['riesgo'], 1)} y {es(PESOS_DEFECTO['veg'], 1)}. Cada factor va de 0 a 1 respecto a los 731 municipios.
 
 | Factor | Cómo se calcula | Fuente |
 |---|---|---|

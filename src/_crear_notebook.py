@@ -88,6 +88,17 @@ res[['ranking', 'municipio', 'comarca', 'indice', 'hist_n', 'riesgo_n', 'veg_n',
 code("""print(res['nivel'].value_counts())
 res.groupby('comarca')['indice'].mean().sort_values(ascending=False).head(10).round(3)""")
 
+md("""## 5b. Cuatro tipos de municipio y puntos ciegos
+Cruzando histórico y riesgo oficial (corte por la mediana de Aragón) salen cuatro tipos, y la acción recomendada depende del tipo.
+**Puntos ciegos** (definición estricta): municipios en el 20 % más alto del histórico y en el 40 % más bajo del riesgo oficial.""")
+code("""print(res['tipo_nombre'].value_counts())
+h10 = hist[hist['anio'].between(*ANIOS)].groupby('cod_ine')['siniestros'].sum()
+h25 = hist[hist['anio'].isin([2024, 2025])].groupby('cod_ine')['siniestros'].sum()
+ciegos = res[res['punto_ciego']]
+print(f"{len(ciegos)} puntos ciegos: {100*h10[h10.index.isin(ciegos.cod_ine)].sum()/h10.sum():.1f} % de los incendios {ANIOS[0]}-{ANIOS[1]} "
+      f"y {100*h25[h25.index.isin(ciegos.cod_ine)].sum()/h25.sum():.1f} % de los de 2024-2025")
+ciegos.sort_values('hist_n', ascending=False)[['municipio', 'comarca', 'siniestros_10a', 'pct_riesgo_alto']].head(10)""")
+
 md("## 6. Sensibilidad: ¿cambia mucho el ranking si cambian los pesos?")
 code("""escenarios = {'Por defecto (0,4/0,4/0,2)': PESOS_DEFECTO,
               'Solo histórico': {'hist': 1, 'riesgo': 0, 'veg': 0},
@@ -102,7 +113,7 @@ pd.DataFrame(rk).corr(method='spearman').round(2)""")
 
 md("## 7. Exportación")
 code("""cols = ['cod_ine', 'municipio', 'comarca', 'provincia', 'siniestros_10a', 'ha_10a', 'pct_riesgo_alto', 'pct_forestal',
-        'hist_n', 'riesgo_n', 'veg_n', 'indice', 'ranking', 'nivel', 'dominante', 'accion']
+        'hist_n', 'riesgo_n', 'veg_n', 'indice', 'ranking', 'nivel', 'dominante', 'tipo_nombre', 'punto_ciego', 'accion']
 res[cols].to_csv(PROC / 'indice_prioridad.csv', index=False)
 print('Guardado', PROC / 'indice_prioridad.csv')""")
 md("""## Conclusiones y limitaciones

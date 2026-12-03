@@ -32,6 +32,23 @@ ACCIONES = {
 }
 
 
+# Tipo de municipio: cruce de histórico y riesgo oficial, cortados por la mediana de Aragón.
+# La acción recomendada sale del tipo, para que la ficha y la gráfica de los 4 tipos digan lo mismo.
+TIPOS = {
+    "arde_riesgo": ("Arde y es de riesgo",
+                    "Prioridad máxima: vigilancia en la época de peligro y, a la vez, prevención estructural "
+                    "(franjas perimetrales alrededor del núcleo y desbroces)."),
+    "arde_sin_riesgo": ("Arde aunque el riesgo sea bajo",
+                        "Las causas son sobre todo humanas: control de quemas agrícolas, vigilancia y campañas "
+                        "de concienciación con agricultores y vecinos."),
+    "riesgo_sin_arder": ("No arde, pero es de riesgo",
+                         "Prevención estructural: franjas perimetrales, desbroces y pastoreo controlado "
+                         "antes de que llegue el primer gran incendio."),
+    "ni_ni": ("Ni arde ni es de riesgo",
+              "Mantenimiento: no es la primera urgencia. Revisar cada año por si cambia la situación."),
+}
+
+
 def minmax(s):
     s = s.astype(float)
     rango = s.max() - s.min()
@@ -56,6 +73,15 @@ def cargar_componentes():
     df["hist_n"] = 0.5 * minmax(np.log1p(df["siniestros_10a"])) + 0.5 * minmax(np.log1p(df["ha_10a"]))
     df["riesgo_n"] = minmax(df["riesgo_medio"].fillna(df["riesgo_medio"].median()))
     df["veg_n"] = minmax(df["pct_forestal"].fillna(df["pct_forestal"].median()))
+
+    # Tipo (no depende de los pesos): cortes por la mediana de Aragón
+    arde = df["hist_n"] >= df["hist_n"].median()
+    riesgo = df["riesgo_n"] >= df["riesgo_n"].median()
+    df["tipo"] = np.select([arde & riesgo, arde & ~riesgo, ~arde & riesgo],
+                           ["arde_riesgo", "arde_sin_riesgo", "riesgo_sin_arder"], "ni_ni")
+    df["tipo_nombre"] = df["tipo"].map(lambda t: TIPOS[t][0])
+    # Puntos ciegos (definición estricta): 20 % más alto en histórico y 40 % más bajo en riesgo oficial
+    df["punto_ciego"] = (df["hist_n"].rank(pct=True) > 0.8) & (df["riesgo_n"].rank(pct=True) <= 0.4)
     return df
 
 
@@ -70,19 +96,21 @@ def calcular_indice(df, pesos=None):
     out["indice"] = comp.sum(axis=1)
     out["ranking"] = out["indice"].rank(ascending=False, method="min").astype(int)
     out["dominante"] = np.array(["hist", "riesgo", "veg"])[comp.argmax(axis=1)]
-    out["accion"] = out["dominante"].map(lambda k: ACCIONES[k][1])
+    out["accion"] = out["tipo"].map(lambda t: TIPOS[t][1])
     out["nivel"] = pd.cut(out["indice"], [-0.01, 0.25, 0.45, 0.6, 1.01],
                           labels=["Baja", "Media", "Alta", "Muy alta"])
     return out.sort_values("ranking")
 
 
-def validacion_temporal(df_comp, pesos, anios_futuros=(2024, 2025), fraccion=0.2):
+def validacion_temporal(df_comp, pesos, anios_futuros=(2024, 2025), fraccion=0.2, h=None):
     """¿Concentran los municipios más prioritarios los incendios de años que el índice NO ha visto?
 
     El índice solo usa el histórico 2014-2023. Se mide qué % de los siniestros y de las hectáreas
     de 2024-2025 cayó en el top `fraccion` de municipios. Al azar se esperaría `fraccion`.
+    `h`: histórico municipal ya cargado (para no leer el CSV en cada llamada).
     """
-    h = pd.read_csv(PROC / "historico_municipio.csv", dtype={"cod_ine": str})
+    if h is None:
+        h = pd.read_csv(PROC / "historico_municipio.csv", dtype={"cod_ine": str})
     fut = h[h["anio"].isin(anios_futuros)].groupby("cod_ine")[["siniestros", "ha_total"]].sum().fillna(0)
     r = calcular_indice(df_comp, pesos).set_index("cod_ine").join(fut).fillna({"siniestros": 0, "ha_total": 0})
     top = r.sort_values("indice", ascending=False).head(int(len(r) * fraccion))
@@ -105,7 +133,7 @@ if __name__ == "__main__":
     res = calcular_indice(cargar_componentes())
     cols = ["cod_ine", "municipio", "comarca", "provincia", "siniestros_10a", "ha_10a",
             "pct_riesgo_alto", "pct_forestal", "hist_n", "riesgo_n", "veg_n", "indice",
-            "ranking", "nivel", "dominante", "accion"]
+            "ranking", "nivel", "dominante", "tipo_nombre", "punto_ciego", "accion"]
     res[cols].to_csv(PROC / "indice_prioridad.csv", index=False)
     print(res[["ranking", "municipio", "comarca", "indice", "hist_n", "riesgo_n", "veg_n", "dominante"]]
           .head(15).round(3).to_string(index=False))
