@@ -486,6 +486,40 @@ def top_prioridad(indice: pd.DataFrame, n: int = 10, pesos: dict | None = None) 
     return fig
 
 
+# ------------------------------------------------------------------ versión web
+def _sin_negrita(texto):
+    return (texto or "").replace("<b>", "").replace("</b>", "")
+
+
+def para_web(fig: go.Figure, zoom: bool = False, alto: int = 340):
+    """Adapta una figura a la app. Plotly no parte el texto en líneas, así que en pantallas estrechas
+    (o con el zoom del navegador) el título, el subtítulo y la fuente se cortaban. Aquí se sacan de
+    la figura para escribirlos en HTML, que sí se ajusta al ancho. También se quitan los menús
+    desplegables (la zona ya se elige en la app) y, salvo con zoom=True, se bloquea el zoom.
+    Devuelve (titulo, subtitulo, fig, config). Las PNG de las slides no pasan por aquí."""
+    fig = go.Figure(fig)
+    titulo = _sin_negrita(fig.layout.title.text)
+    subtitulo = fig.layout.title.subtitle.text or ""
+    meta = fig.layout.meta or {}
+    arriba = 30 if any(a.text in ("% del total de incendios", "Dentro de las negligencias")
+                       for a in fig.layout.annotations) else 12
+    fig.layout.updatemenus = ()  # update_layout(updatemenus=[]) no los borra
+    fig.update_layout(title=dict(text=None, subtitle=dict(text=None)), height=alto,
+                      margin=dict(t=arriba, b=(64 if meta.get("eje_x") else 32) + 4, l=10, r=10))
+    fig.layout.annotations = [a for a in fig.layout.annotations if a.text != PIE]
+    if zoom:
+        # las marcas fijas (0, 0,25…) dejaban el eje casi sin referencias al acercarse
+        fig.update_xaxes(tickvals=None, tickmode="auto", nticks=7)
+        fig.update_yaxes(tickvals=None, tickmode="auto", nticks=7)
+        config = {**CONFIG, "displayModeBar": "hover"}
+    else:
+        # dragmode=False (y no fixedrange): arrastrar no hace zoom, pero pulsar un punto o barra sigue
+        # seleccionándolo. Con fixedrange Plotly no emite la selección y Streamlit no se entera del clic.
+        fig.update_layout(dragmode=False)
+        config = {**CONFIG, "displayModeBar": False, "doubleClick": False}
+    return titulo, subtitulo, fig, config
+
+
 FUNCIONES = {
     "G1_evolucion_anual": ("historico_aragon", evolucion_anual),
     "G2_estacionalidad": ("meses_provincia", estacionalidad),
