@@ -16,6 +16,7 @@ import streamlit as st
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
 import estilo  # noqa: E402  (registra la plantilla de gráficas)
+import graficas  # noqa: E402  (G1-G7, las mismas funciones que generan las PNG de las slides)
 from indice import ANIOS, PESOS_DEFECTO, calcular_indice, cargar_componentes, validacion_temporal  # noqa: E402
 
 PROC = RAIZ / "data" / "processed"
@@ -93,12 +94,13 @@ def datos():
     hist = pd.read_csv(PROC / "historico_municipio.csv", dtype={"cod_ine": str})
     meses = pd.read_csv(PROC / "meses_provincia.csv")
     causas = pd.read_csv(PROC / "causas_aragon.csv")
+    ar = pd.read_csv(PROC / "historico_aragon.csv")
     geo = json.loads((PROC / "municipios_aragon.geojson").read_text(encoding="utf-8"))
     cajas = {f["id"]: bbox(f["geometry"]) for f in geo["features"]}
-    return comp, hist, meses, causas, geo, cajas
+    return comp, hist, meses, causas, ar, geo, cajas
 
 
-comp, hist, meses, causas, geo, cajas = datos()
+comp, hist, meses, causas, ar, geo, cajas = datos()
 
 
 @st.cache_data
@@ -343,63 +345,37 @@ with tab_plan:
 
 # =====================================================================
 with tab_est:
-    cods = set(res["cod_ine"])
-    hz = hist[hist["cod_ine"].isin(cods)].groupby(["anio", "provisional"], as_index=False)[["siniestros", "ha_total"]].sum()
-    terr = prov or "Aragón"
+    # Gráficas G1-G7 de src/graficas.py: las mismas que las PNG de las slides, aquí con la zona y los pesos elegidos.
+    kw = dict(use_container_width=True, config=graficas.CONFIG)
+    terr = prov or "Aragón"  # meses y causas solo existen por provincia
+    if zona == "Todo Aragón":
+        evo = ar  # total oficial de Aragón (IAEST)
+    else:
+        evo = (hist[hist["cod_ine"].isin(set(res["cod_ine"]))]
+               .groupby(["anio", "provisional"], as_index=False)[["siniestros", "ha_total", "ha_arbolada", "ha_no_arbolada"]]
+               .sum(min_count=1))
+    f1 = graficas.evolucion_anual(evo)
+    if zona != "Todo Aragón":
+        f1.update_layout(title_subtitle_text=f1.layout.title.subtitle.text.replace(
+            "Aragón,", nombre_zona[:1].upper() + nombre_zona[1:] + ",", 1))
     e1, e2 = st.columns(2, gap="large")
     with e1:
-        f = go.Figure()
-        f.add_bar(x=hz["anio"], y=hz["siniestros"], name="Incendios",
-                  marker_color=["#fcc419" if p else "#f76707" for p in hz["provisional"]])
-        f.add_scatter(x=hz["anio"], y=hz["ha_total"], name="Hectáreas quemadas", yaxis="y2", mode="lines",
-                      line=dict(color="#5f0f0f", width=2))
-        peor = hz.loc[hz["ha_total"].idxmax()]
-        f.update_layout(title=f"En {nombre_zona}, el peor año fue {int(peor['anio'])} ({es(peor['ha_total'])} ha)", height=380,
-                        yaxis=dict(title="Incendios", rangemode="tozero"),
-                        yaxis2=dict(title="Hectáreas", overlaying="y", side="right", rangemode="tozero", showgrid=False))
-        estilo.pie_fuente(f, "2024 y 2025 (en amarillo) son provisionales. Fuente: IAEST")
-        st.plotly_chart(f, use_container_width=True)
+        st.plotly_chart(f1, **kw)
     with e2:
-        conc = res.sort_values("siniestros_10a", ascending=False)
-        acum = conc["siniestros_10a"].cumsum() / max(conc["siniestros_10a"].sum(), 1)
-        n50 = min(int((acum < 0.5).sum()) + 1, len(res))
-        f = go.Figure(go.Scatter(x=100 * (pd.Series(range(1, len(acum) + 1)) / len(acum)), y=100 * acum.values,
-                                 mode="lines", line=dict(color="#c92a2a", width=3), fill="tozeroy",
-                                 fillcolor="rgba(247,103,7,.12)"))
-        f.add_shape(type="line", x0=0, y0=0, x1=100, y1=100, line=dict(dash="dot", color="#b8bfba"))
-        tit_c = (f"El {es(100*n50/len(res))} % de los municipios suma la mitad de los incendios"
-                 if conc["siniestros_10a"].sum() > 0 else "No hubo incendios en esta zona en el periodo")
-        f.update_layout(title=tit_c, height=380,
-                        xaxis=dict(title="% de municipios, de más a menos incendios"),
-                        yaxis=dict(title="% acumulado de incendios", range=[0, 101]))
-        estilo.pie_fuente(f, f"{nombre_zona.capitalize()}, {ANIOS[0]}–{ANIOS[1]}. Fuente: IAEST")
-        st.plotly_chart(f, use_container_width=True)
+        st.plotly_chart(graficas.concentracion(res), **kw)
     e3, e4 = st.columns(2, gap="large")
     with e3:
-        mz = meses[(meses["territorio"] == terr) & (meses["indicador"].str.strip() == "Número de siniestros")]
-        mz = mz.groupby("n_mes", as_index=False)["valor"].sum()
-        mz["pct"] = 100 * mz["valor"] / mz["valor"].sum()
-        top3 = set(mz.nlargest(3, "pct")["n_mes"])
-        f = go.Figure(go.Bar(x=[MESES[i - 1][:3] for i in mz["n_mes"]], y=mz["pct"],
-                             text=mz["pct"].round(0).astype(int).astype(str) + " %", textposition="outside",
-                             marker_color=["#f76707" if n in top3 else "#d5d9d5" for n in mz["n_mes"]]))
-        f.update_layout(title=f"Cuándo arde: incendios por mes en {terr}", height=360,
-                        yaxis=dict(title="% de los incendios", rangemode="tozero"))
-        estilo.pie_fuente(f, f"{meses['anio'].min()}–{meses['anio'].max()}. Dato provincial. Fuente: IAEST")
-        st.plotly_chart(f, use_container_width=True)
+        st.plotly_chart(graficas.estacionalidad(meses, territorio=terr), **kw)
     with e4:
-        cz = causas[causas["territorio"] == terr]
-        cg = cz.groupby("grupo", as_index=False)["siniestros"].sum().sort_values("siniestros")
-        cg["pct"] = 100 * cg["siniestros"] / cg["siniestros"].sum()
-        humana = cg[cg["grupo"].isin(["Negligencias y accidentes", "Intencionado"])]["pct"].sum()
-        f = go.Figure(go.Bar(x=cg["pct"], y=cg["grupo"], orientation="h", text=cg["pct"].round(0).astype(int).astype(str) + " %",
-                             textposition="outside",
-                             marker_color=["#f76707" if g in ("Negligencias y accidentes", "Intencionado") else "#c3c9c4"
-                                           for g in cg["grupo"]]))
-        f.update_layout(title=f"Por qué arde: el {es(humana)} % tiene causa humana en {terr}", height=360,
-                        xaxis=dict(title="% de los incendios, 2001–2025"))
-        estilo.pie_fuente(f, "Dato provincial. Fuente: IAEST")
-        st.plotly_chart(f, use_container_width=True)
+        st.plotly_chart(graficas.top_municipios(res), **kw)
+    st.plotly_chart(graficas.causas(causas, territorio=terr), **kw)
+    if zona.startswith("Comarca: "):
+        st.caption(f"Meses y causas solo se publican por provincia: se muestra la provincia de {prov}.")
+    e5, e6 = st.columns(2, gap="large")
+    with e5:
+        st.plotly_chart(graficas.historico_vs_riesgo(res), **kw)
+    with e6:
+        st.plotly_chart(graficas.top_prioridad(res, pesos=pesos), **kw)
 
 # =====================================================================
 with tab_fia:
