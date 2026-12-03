@@ -1,0 +1,2881 @@
+anio,provisional,mes,n_mes,territorio,indicador,valor
+2025,True,Enero,1,Aragón,Número de siniestros,5.0
+2025,True,Enero,1,Huesca,Número de siniestros,2.0
+2025,True,Enero,1,Teruel,Número de siniestros,0.0
+2025,True,Enero,1,Zaragoza,Número de siniestros,3.0
+2025,True,Febrero,2,Aragón,Número de siniestros,16.0
+2025,True,Febrero,2,Huesca,Número de siniestros,1.0
+2025,True,Febrero,2,Teruel,Número de siniestros,5.0
+2025,True,Febrero,2,Zaragoza,Número de siniestros,10.0
+2025,True,Marzo,3,Aragón,Número de siniestros,19.0
+2025,True,Marzo,3,Huesca,Número de siniestros,9.0
+2025,True,Marzo,3,Teruel,Número de siniestros,1.0
+2025,True,Marzo,3,Zaragoza,Número de siniestros,9.0
+2025,True,Abril,4,Aragón,Número de siniestros,5.0
+2025,True,Abril,4,Huesca,Número de siniestros,2.0
+2025,True,Abril,4,Teruel,Número de siniestros,1.0
+2025,True,Abril,4,Zaragoza,Número de siniestros,2.0
+2025,True,Mayo,5,Aragón,Número de siniestros,28.0
+2025,True,Mayo,5,Huesca,Número de siniestros,5.0
+2025,True,Mayo,5,Teruel,Número de siniestros,7.0
+2025,True,Mayo,5,Zaragoza,Número de siniestros,16.0
+2025,True,Junio,6,Aragón,Número de siniestros,78.0
+2025,True,Junio,6,Huesca,Número de siniestros,33.0
+2025,True,Junio,6,Teruel,Número de siniestros,18.0
+2025,True,Junio,6,Zaragoza,Número de siniestros,25.0
+2025,True,Julio,7,Aragón,Número de siniestros,34.0
+2025,True,Julio,7,Huesca,Número de siniestros,20.0
+2025,True,Julio,7,Teruel,Número de siniestros,8.0
+2025,True,Julio,7,Zaragoza,Número de siniestros,7.0
+2025,True,Agosto,8,Aragón,Número de siniestros,38.0
+2025,True,Agosto,8,Huesca,Número de siniestros,24.0
+2025,True,Agosto,8,Teruel,Número de siniestros,7.0
+2025,True,Agosto,8,Zaragoza,Número de siniestros,7.0
+2025,True,Septiembre,9,Aragón,Número de siniestros,20.0
+2025,True,Septiembre,9,Huesca,Número de siniestros,6.0
+2025,True,Septiembre,9,Teruel,Número de siniestros,7.0
+2025,True,Septiembre,9,Zaragoza,Número de siniestros,8.0
+2025,True,Octubre,10,Aragón,Número de siniestros,9.0
+2025,True,Octubre,10,Huesca,Número de siniestros,1.0
+2025,True,Octubre,10,Teruel,Número de siniestros,0.0
+2025,True,Octubre,10,Zaragoza,Número de siniestros,8.0
+2025,True,Noviembre,11,Aragón,Número de siniestros,8.0
+2025,True,Noviembre,11,Huesca,Número de siniestros,0.0
+2025,True,Noviembre,11,Teruel,Número de siniestros,2.0
+2025,True,Noviembre,11,Zaragoza,Número de siniestros,6.0
+2025,True,Diciembre,12,Aragón,Número de siniestros,3.0
+2025,True,Diciembre,12,Huesca,Número de siniestros,1.0
+2025,True,Diciembre,12,Teruel,Número de siniestros,0.0
+2025,True,Diciembre,12,Zaragoza,Número de siniestros,2.0
+2025,True,Enero,1,Aragón,Número de conatos (<1 Ha),4.0
+2025,True,Enero,1,Huesca,Número de conatos (<1 Ha),2.0
+2025,True,Enero,1,Teruel,Número de conatos (<1 Ha),0.0
+2025,True,Enero,1,Zaragoza,Número de conatos (<1 Ha),2.0
+2025,True,Febrero,2,Aragón,Número de conatos (<1 Ha),15.0
+2025,True,Febrero,2,Huesca,Número de conatos (<1 Ha),1.0
+2025,True,Febrero,2,Teruel,Número de conatos (<1 Ha),5.0
+2025,True,Febrero,2,Zaragoza,Número de conatos (<1 Ha),9.0
+2025,True,Marzo,3,Aragón,Número de conatos (<1 Ha),13.0
+2025,True,Marzo,3,Huesca,Número de conatos (<1 Ha),8.0
+2025,True,Marzo,3,Teruel,Número de conatos (<1 Ha),0.0
+2025,True,Marzo,3,Zaragoza,Número de conatos (<1 Ha),5.0
+2025,True,Abril,4,Aragón,Número de conatos (<1 Ha),4.0
+2025,True,Abril,4,Huesca,Número de conatos (<1 Ha),2.0
+2025,True,Abril,4,Teruel,Número de conatos (<1 Ha),0.0
+2025,True,Abril,4,Zaragoza,Número de conatos (<1 Ha),2.0
+2025,True,Mayo,5,Aragón,Número de conatos (<1 Ha),26.0
+2025,True,Mayo,5,Huesca,Número de conatos (<1 Ha),5.0
+2025,True,Mayo,5,Teruel,Número de conatos (<1 Ha),7.0
+2025,True,Mayo,5,Zaragoza,Número de conatos (<1 Ha),14.0
+2025,True,Junio,6,Aragón,Número de conatos (<1 Ha),65.0
+2025,True,Junio,6,Huesca,Número de conatos (<1 Ha),26.0
+2025,True,Junio,6,Teruel,Número de conatos (<1 Ha),18.0
+2025,True,Junio,6,Zaragoza,Número de conatos (<1 Ha),21.0
+2025,True,Julio,7,Aragón,Número de conatos (<1 Ha),19.0
+2025,True,Julio,7,Huesca,Número de conatos (<1 Ha),10.0
+2025,True,Julio,7,Teruel,Número de conatos (<1 Ha),6.0
+2025,True,Julio,7,Zaragoza,Número de conatos (<1 Ha),3.0
+2025,True,Agosto,8,Aragón,Número de conatos (<1 Ha),29.0
+2025,True,Agosto,8,Huesca,Número de conatos (<1 Ha),18.0
+2025,True,Agosto,8,Teruel,Número de conatos (<1 Ha),6.0
+2025,True,Agosto,8,Zaragoza,Número de conatos (<1 Ha),5.0
+2025,True,Septiembre,9,Aragón,Número de conatos (<1 Ha),19.0
+2025,True,Septiembre,9,Huesca,Número de conatos (<1 Ha),6.0
+2025,True,Septiembre,9,Teruel,Número de conatos (<1 Ha),6.0
+2025,True,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),7.0
+2025,True,Octubre,10,Aragón,Número de conatos (<1 Ha),9.0
+2025,True,Octubre,10,Huesca,Número de conatos (<1 Ha),1.0
+2025,True,Octubre,10,Teruel,Número de conatos (<1 Ha),0.0
+2025,True,Octubre,10,Zaragoza,Número de conatos (<1 Ha),8.0
+2025,True,Noviembre,11,Aragón,Número de conatos (<1 Ha),7.0
+2025,True,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2025,True,Noviembre,11,Teruel,Número de conatos (<1 Ha),2.0
+2025,True,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),5.0
+2025,True,Diciembre,12,Aragón,Número de conatos (<1 Ha),3.0
+2025,True,Diciembre,12,Huesca,Número de conatos (<1 Ha),1.0
+2025,True,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2025,True,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),2.0
+2025,True,Enero,1,Aragón,Número de incendios (>= 1 ha),1.0
+2025,True,Enero,1,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Enero,1,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Enero,1,Zaragoza,Número de incendios (>= 1 ha),1.0
+2025,True,Febrero,2,Aragón,Número de incendios (>= 1 ha),1.0
+2025,True,Febrero,2,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Febrero,2,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),1.0
+2025,True,Marzo,3,Aragón,Número de incendios (>= 1 ha),6.0
+2025,True,Marzo,3,Huesca,Número de incendios (>= 1 ha),1.0
+2025,True,Marzo,3,Teruel,Número de incendios (>= 1 ha),1.0
+2025,True,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),4.0
+2025,True,Abril,4,Aragón,Número de incendios (>= 1 ha),1.0
+2025,True,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Abril,4,Teruel,Número de incendios (>= 1 ha),1.0
+2025,True,Abril,4,Zaragoza,Número de incendios (>= 1 ha),0.0
+2025,True,Mayo,5,Aragón,Número de incendios (>= 1 ha),2.0
+2025,True,Mayo,5,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),2.0
+2025,True,Junio,6,Aragón,Número de incendios (>= 1 ha),13.0
+2025,True,Junio,6,Huesca,Número de incendios (>= 1 ha),7.0
+2025,True,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Junio,6,Zaragoza,Número de incendios (>= 1 ha),4.0
+2025,True,Julio,7,Aragón,Número de incendios (>= 1 ha),15.0
+2025,True,Julio,7,Huesca,Número de incendios (>= 1 ha),10.0
+2025,True,Julio,7,Teruel,Número de incendios (>= 1 ha),2.0
+2025,True,Julio,7,Zaragoza,Número de incendios (>= 1 ha),4.0
+2025,True,Agosto,8,Aragón,Número de incendios (>= 1 ha),9.0
+2025,True,Agosto,8,Huesca,Número de incendios (>= 1 ha),6.0
+2025,True,Agosto,8,Teruel,Número de incendios (>= 1 ha),1.0
+2025,True,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),2.0
+2025,True,Septiembre,9,Aragón,Número de incendios (>= 1 ha),1.0
+2025,True,Septiembre,9,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Septiembre,9,Teruel,Número de incendios (>= 1 ha),1.0
+2025,True,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),1.0
+2025,True,Octubre,10,Aragón,Número de incendios (>= 1 ha),0.0
+2025,True,Octubre,10,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),0.0
+2025,True,Noviembre,11,Aragón,Número de incendios (>= 1 ha),1.0
+2025,True,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),1.0
+2025,True,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2025,True,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2025,True,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2025,True,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2025,True,Enero,1,Aragón,Superficie forestal afectada total (Has),5.5158
+2025,True,Enero,1,Huesca,Superficie forestal afectada total (Has),0.1246
+2025,True,Enero,1,Teruel,Superficie forestal afectada total (Has),0.0
+2025,True,Enero,1,Zaragoza,Superficie forestal afectada total (Has),5.3912
+2025,True,Febrero,2,Aragón,Superficie forestal afectada total (Has),3.0513
+2025,True,Febrero,2,Huesca,Superficie forestal afectada total (Has),0.0013
+2025,True,Febrero,2,Teruel,Superficie forestal afectada total (Has),0.08
+2025,True,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),2.97
+2025,True,Marzo,3,Aragón,Superficie forestal afectada total (Has),23.18
+2025,True,Marzo,3,Huesca,Superficie forestal afectada total (Has),4.63
+2025,True,Marzo,3,Teruel,Superficie forestal afectada total (Has),1.0
+2025,True,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),17.55
+2025,True,Abril,4,Aragón,Superficie forestal afectada total (Has),2.318
+2025,True,Abril,4,Huesca,Superficie forestal afectada total (Has),0.13
+2025,True,Abril,4,Teruel,Superficie forestal afectada total (Has),1.5
+2025,True,Abril,4,Zaragoza,Superficie forestal afectada total (Has),0.688
+2025,True,Mayo,5,Aragón,Superficie forestal afectada total (Has),5.8204
+2025,True,Mayo,5,Huesca,Superficie forestal afectada total (Has),0.5663
+2025,True,Mayo,5,Teruel,Superficie forestal afectada total (Has),0.8759
+2025,True,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),4.3782
+2025,True,Junio,6,Aragón,Superficie forestal afectada total (Has),141.6493
+2025,True,Junio,6,Huesca,Superficie forestal afectada total (Has),87.9916
+2025,True,Junio,6,Teruel,Superficie forestal afectada total (Has),43.9033
+2025,True,Junio,6,Zaragoza,Superficie forestal afectada total (Has),9.7544
+2025,True,Julio,7,Aragón,Superficie forestal afectada total (Has),69.4532
+2025,True,Julio,7,Huesca,Superficie forestal afectada total (Has),54.91
+2025,True,Julio,7,Teruel,Superficie forestal afectada total (Has),1.4144
+2025,True,Julio,7,Zaragoza,Superficie forestal afectada total (Has),13.1288
+2025,True,Agosto,8,Aragón,Superficie forestal afectada total (Has),74.09809999999999
+2025,True,Agosto,8,Huesca,Superficie forestal afectada total (Has),46.4755
+2025,True,Agosto,8,Teruel,Superficie forestal afectada total (Has),2.0688
+2025,True,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),25.5538
+2025,True,Septiembre,9,Aragón,Superficie forestal afectada total (Has),7.707399999999999
+2025,True,Septiembre,9,Huesca,Superficie forestal afectada total (Has),1.175
+2025,True,Septiembre,9,Teruel,Superficie forestal afectada total (Has),1.2466
+2025,True,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),5.2858
+2025,True,Octubre,10,Aragón,Superficie forestal afectada total (Has),1.0505
+2025,True,Octubre,10,Huesca,Superficie forestal afectada total (Has),0.0872
+2025,True,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.0
+2025,True,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),0.9633
+2025,True,Noviembre,11,Aragón,Superficie forestal afectada total (Has),5.5369
+2025,True,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2025,True,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0356
+2025,True,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),5.5013
+2025,True,Diciembre,12,Aragón,Superficie forestal afectada total (Has),0.1454
+2025,True,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.05
+2025,True,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2025,True,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.0954
+2025,True,Enero,1,Aragón,Superficie arbolada (Has),0.0803
+2025,True,Enero,1,Huesca,Superficie arbolada (Has),0.0246
+2025,True,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2025,True,Enero,1,Zaragoza,Superficie arbolada (Has),0.0557
+2025,True,Febrero,2,Aragón,Superficie arbolada (Has),0.0743
+2025,True,Febrero,2,Huesca,Superficie arbolada (Has),0.0013
+2025,True,Febrero,2,Teruel,Superficie arbolada (Has),0.048
+2025,True,Febrero,2,Zaragoza,Superficie arbolada (Has),0.025
+2025,True,Marzo,3,Aragón,Superficie arbolada (Has),0.47
+2025,True,Marzo,3,Huesca,Superficie arbolada (Has),0.24
+2025,True,Marzo,3,Teruel,Superficie arbolada (Has),0.0
+2025,True,Marzo,3,Zaragoza,Superficie arbolada (Has),0.23
+2025,True,Abril,4,Aragón,Superficie arbolada (Has),0.02
+2025,True,Abril,4,Huesca,Superficie arbolada (Has),0.02
+2025,True,Abril,4,Teruel,Superficie arbolada (Has),0.0
+2025,True,Abril,4,Zaragoza,Superficie arbolada (Has),0.0
+2025,True,Mayo,5,Aragón,Superficie arbolada (Has),2.4109
+2025,True,Mayo,5,Huesca,Superficie arbolada (Has),0.0
+2025,True,Mayo,5,Teruel,Superficie arbolada (Has),0.3059
+2025,True,Mayo,5,Zaragoza,Superficie arbolada (Has),2.105
+2025,True,Junio,6,Aragón,Superficie arbolada (Has),105.855
+2025,True,Junio,6,Huesca,Superficie arbolada (Has),59.3434
+2025,True,Junio,6,Teruel,Superficie arbolada (Has),42.02229999999999
+2025,True,Junio,6,Zaragoza,Superficie arbolada (Has),4.4893
+2025,True,Julio,7,Aragón,Superficie arbolada (Has),35.1633
+2025,True,Julio,7,Huesca,Superficie arbolada (Has),30.98
+2025,True,Julio,7,Teruel,Superficie arbolada (Has),0.0133
+2025,True,Julio,7,Zaragoza,Superficie arbolada (Has),4.17
+2025,True,Agosto,8,Aragón,Superficie arbolada (Has),15.5643
+2025,True,Agosto,8,Huesca,Superficie arbolada (Has),13.7981
+2025,True,Agosto,8,Teruel,Superficie arbolada (Has),1.4574
+2025,True,Agosto,8,Zaragoza,Superficie arbolada (Has),0.3088
+2025,True,Septiembre,9,Aragón,Superficie arbolada (Has),1.743
+2025,True,Septiembre,9,Huesca,Superficie arbolada (Has),0.16
+2025,True,Septiembre,9,Teruel,Superficie arbolada (Has),0.563
+2025,True,Septiembre,9,Zaragoza,Superficie arbolada (Has),1.02
+2025,True,Octubre,10,Aragón,Superficie arbolada (Has),0.9405
+2025,True,Octubre,10,Huesca,Superficie arbolada (Has),0.0
+2025,True,Octubre,10,Teruel,Superficie arbolada (Has),0.0
+2025,True,Octubre,10,Zaragoza,Superficie arbolada (Has),0.9405
+2025,True,Noviembre,11,Aragón,Superficie arbolada (Has),0.01
+2025,True,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2025,True,Noviembre,11,Teruel,Superficie arbolada (Has),0.01
+2025,True,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2025,True,Diciembre,12,Aragón,Superficie arbolada (Has),0.07
+2025,True,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2025,True,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2025,True,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.07
+2025,True,Enero,1,Aragón,Superficie no arbolada (Has),5.435499999999999
+2025,True,Enero,1,Huesca,Superficie no arbolada (Has),0.1
+2025,True,Enero,1,Teruel,Superficie no arbolada (Has),0.0
+2025,True,Enero,1,Zaragoza,Superficie no arbolada (Has),5.335500000000001
+2025,True,Febrero,2,Aragón,Superficie no arbolada (Has),2.977
+2025,True,Febrero,2,Huesca,Superficie no arbolada (Has),0.0
+2025,True,Febrero,2,Teruel,Superficie no arbolada (Has),0.032
+2025,True,Febrero,2,Zaragoza,Superficie no arbolada (Has),2.945
+2025,True,Marzo,3,Aragón,Superficie no arbolada (Has),22.71
+2025,True,Marzo,3,Huesca,Superficie no arbolada (Has),4.39
+2025,True,Marzo,3,Teruel,Superficie no arbolada (Has),1.0
+2025,True,Marzo,3,Zaragoza,Superficie no arbolada (Has),17.32
+2025,True,Abril,4,Aragón,Superficie no arbolada (Has),2.298
+2025,True,Abril,4,Huesca,Superficie no arbolada (Has),0.11
+2025,True,Abril,4,Teruel,Superficie no arbolada (Has),1.5
+2025,True,Abril,4,Zaragoza,Superficie no arbolada (Has),0.688
+2025,True,Mayo,5,Aragón,Superficie no arbolada (Has),3.4095
+2025,True,Mayo,5,Huesca,Superficie no arbolada (Has),0.5663
+2025,True,Mayo,5,Teruel,Superficie no arbolada (Has),0.57
+2025,True,Mayo,5,Zaragoza,Superficie no arbolada (Has),2.2732
+2025,True,Junio,6,Aragón,Superficie no arbolada (Has),35.79429999999998
+2025,True,Junio,6,Huesca,Superficie no arbolada (Has),28.6482
+2025,True,Junio,6,Teruel,Superficie no arbolada (Has),1.881000000000007
+2025,True,Junio,6,Zaragoza,Superficie no arbolada (Has),5.2651
+2025,True,Julio,7,Aragón,Superficie no arbolada (Has),34.2899
+2025,True,Julio,7,Huesca,Superficie no arbolada (Has),23.93
+2025,True,Julio,7,Teruel,Superficie no arbolada (Has),1.4011
+2025,True,Julio,7,Zaragoza,Superficie no arbolada (Has),8.9588
+2025,True,Agosto,8,Aragón,Superficie no arbolada (Has),58.53379999999999
+2025,True,Agosto,8,Huesca,Superficie no arbolada (Has),32.67739999999999
+2025,True,Agosto,8,Teruel,Superficie no arbolada (Has),0.6114
+2025,True,Agosto,8,Zaragoza,Superficie no arbolada (Has),25.245
+2025,True,Septiembre,9,Aragón,Superficie no arbolada (Has),5.9644
+2025,True,Septiembre,9,Huesca,Superficie no arbolada (Has),1.015
+2025,True,Septiembre,9,Teruel,Superficie no arbolada (Has),0.6836
+2025,True,Septiembre,9,Zaragoza,Superficie no arbolada (Has),4.265800000000001
+2025,True,Octubre,10,Aragón,Superficie no arbolada (Has),0.11
+2025,True,Octubre,10,Huesca,Superficie no arbolada (Has),0.0872
+2025,True,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2025,True,Octubre,10,Zaragoza,Superficie no arbolada (Has),0.0228
+2025,True,Noviembre,11,Aragón,Superficie no arbolada (Has),5.5269
+2025,True,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2025,True,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0256
+2025,True,Noviembre,11,Zaragoza,Superficie no arbolada (Has),5.5013
+2025,True,Diciembre,12,Aragón,Superficie no arbolada (Has),0.0754
+2025,True,Diciembre,12,Huesca,Superficie no arbolada (Has),0.05
+2025,True,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2025,True,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.0254
+2024,True,Enero,1,Aragón,Número de siniestros,7.0
+2024,True,Enero,1,Huesca,Número de siniestros,0.0
+2024,True,Enero,1,Teruel,Número de siniestros,3.0
+2024,True,Enero,1,Zaragoza,Número de siniestros,4.0
+2024,True,Febrero,2,Aragón,Número de siniestros,13.0
+2024,True,Febrero,2,Huesca,Número de siniestros,0.0
+2024,True,Febrero,2,Teruel,Número de siniestros,6.0
+2024,True,Febrero,2,Zaragoza,Número de siniestros,7.0
+2024,True,Marzo,3,Aragón,Número de siniestros,33.0
+2024,True,Marzo,3,Huesca,Número de siniestros,5.0
+2024,True,Marzo,3,Teruel,Número de siniestros,16.0
+2024,True,Marzo,3,Zaragoza,Número de siniestros,12.0
+2024,True,Abril,4,Aragón,Número de siniestros,25.0
+2024,True,Abril,4,Huesca,Número de siniestros,8.0
+2024,True,Abril,4,Teruel,Número de siniestros,6.0
+2024,True,Abril,4,Zaragoza,Número de siniestros,11.0
+2024,True,Mayo,5,Aragón,Número de siniestros,33.0
+2024,True,Mayo,5,Huesca,Número de siniestros,7.0
+2024,True,Mayo,5,Teruel,Número de siniestros,11.0
+2024,True,Mayo,5,Zaragoza,Número de siniestros,15.0
+2024,True,Junio,6,Aragón,Número de siniestros,32.0
+2024,True,Junio,6,Huesca,Número de siniestros,8.0
+2024,True,Junio,6,Teruel,Número de siniestros,9.0
+2024,True,Junio,6,Zaragoza,Número de siniestros,15.0
+2024,True,Julio,7,Aragón,Número de siniestros,68.0
+2024,True,Julio,7,Huesca,Número de siniestros,22.0
+2024,True,Julio,7,Teruel,Número de siniestros,23.0
+2024,True,Julio,7,Zaragoza,Número de siniestros,23.0
+2024,True,Agosto,8,Aragón,Número de siniestros,46.0
+2024,True,Agosto,8,Huesca,Número de siniestros,15.0
+2024,True,Agosto,8,Teruel,Número de siniestros,12.0
+2024,True,Agosto,8,Zaragoza,Número de siniestros,19.0
+2024,True,Septiembre,9,Aragón,Número de siniestros,10.0
+2024,True,Septiembre,9,Huesca,Número de siniestros,3.0
+2024,True,Septiembre,9,Teruel,Número de siniestros,6.0
+2024,True,Septiembre,9,Zaragoza,Número de siniestros,1.0
+2024,True,Octubre,10,Aragón,Número de siniestros,1.0
+2024,True,Octubre,10,Huesca,Número de siniestros,0.0
+2024,True,Octubre,10,Teruel,Número de siniestros,0.0
+2024,True,Octubre,10,Zaragoza,Número de siniestros,1.0
+2024,True,Noviembre,11,Aragón,Número de siniestros,1.0
+2024,True,Noviembre,11,Huesca,Número de siniestros,0.0
+2024,True,Noviembre,11,Teruel,Número de siniestros,0.0
+2024,True,Noviembre,11,Zaragoza,Número de siniestros,1.0
+2024,True,Diciembre,12,Aragón,Número de siniestros,3.0
+2024,True,Diciembre,12,Huesca,Número de siniestros,2.0
+2024,True,Diciembre,12,Teruel,Número de siniestros,0.0
+2024,True,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2024,True,Enero,1,Aragón,Número de conatos (<1 Ha),6.0
+2024,True,Enero,1,Huesca,Número de conatos (<1 Ha),0.0
+2024,True,Enero,1,Teruel,Número de conatos (<1 Ha),2.0
+2024,True,Enero,1,Zaragoza,Número de conatos (<1 Ha),4.0
+2024,True,Febrero,2,Aragón,Número de conatos (<1 Ha),10.0
+2024,True,Febrero,2,Huesca,Número de conatos (<1 Ha),0.0
+2024,True,Febrero,2,Teruel,Número de conatos (<1 Ha),6.0
+2024,True,Febrero,2,Zaragoza,Número de conatos (<1 Ha),4.0
+2024,True,Marzo,3,Aragón,Número de conatos (<1 Ha),27.0
+2024,True,Marzo,3,Huesca,Número de conatos (<1 Ha),5.0
+2024,True,Marzo,3,Teruel,Número de conatos (<1 Ha),12.0
+2024,True,Marzo,3,Zaragoza,Número de conatos (<1 Ha),10.0
+2024,True,Abril,4,Aragón,Número de conatos (<1 Ha),17.0
+2024,True,Abril,4,Huesca,Número de conatos (<1 Ha),8.0
+2024,True,Abril,4,Teruel,Número de conatos (<1 Ha),4.0
+2024,True,Abril,4,Zaragoza,Número de conatos (<1 Ha),5.0
+2024,True,Mayo,5,Aragón,Número de conatos (<1 Ha),28.0
+2024,True,Mayo,5,Huesca,Número de conatos (<1 Ha),7.0
+2024,True,Mayo,5,Teruel,Número de conatos (<1 Ha),8.0
+2024,True,Mayo,5,Zaragoza,Número de conatos (<1 Ha),13.0
+2024,True,Junio,6,Aragón,Número de conatos (<1 Ha),27.0
+2024,True,Junio,6,Huesca,Número de conatos (<1 Ha),6.0
+2024,True,Junio,6,Teruel,Número de conatos (<1 Ha),9.0
+2024,True,Junio,6,Zaragoza,Número de conatos (<1 Ha),12.0
+2024,True,Julio,7,Aragón,Número de conatos (<1 Ha),54.0
+2024,True,Julio,7,Huesca,Número de conatos (<1 Ha),16.0
+2024,True,Julio,7,Teruel,Número de conatos (<1 Ha),22.0
+2024,True,Julio,7,Zaragoza,Número de conatos (<1 Ha),16.0
+2024,True,Agosto,8,Aragón,Número de conatos (<1 Ha),35.0
+2024,True,Agosto,8,Huesca,Número de conatos (<1 Ha),11.0
+2024,True,Agosto,8,Teruel,Número de conatos (<1 Ha),9.0
+2024,True,Agosto,8,Zaragoza,Número de conatos (<1 Ha),15.0
+2024,True,Septiembre,9,Aragón,Número de conatos (<1 Ha),9.0
+2024,True,Septiembre,9,Huesca,Número de conatos (<1 Ha),2.0
+2024,True,Septiembre,9,Teruel,Número de conatos (<1 Ha),6.0
+2024,True,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),1.0
+2024,True,Octubre,10,Aragón,Número de conatos (<1 Ha),1.0
+2024,True,Octubre,10,Huesca,Número de conatos (<1 Ha),0.0
+2024,True,Octubre,10,Teruel,Número de conatos (<1 Ha),0.0
+2024,True,Octubre,10,Zaragoza,Número de conatos (<1 Ha),1.0
+2024,True,Noviembre,11,Aragón,Número de conatos (<1 Ha),1.0
+2024,True,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2024,True,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2024,True,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),1.0
+2024,True,Diciembre,12,Aragón,Número de conatos (<1 Ha),3.0
+2024,True,Diciembre,12,Huesca,Número de conatos (<1 Ha),2.0
+2024,True,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2024,True,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),1.0
+2024,True,Enero,1,Aragón,Número de incendios (>= 1 ha),1.0
+2024,True,Enero,1,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Enero,1,Teruel,Número de incendios (>= 1 ha),1.0
+2024,True,Enero,1,Zaragoza,Número de incendios (>= 1 ha),0.0
+2024,True,Febrero,2,Aragón,Número de incendios (>= 1 ha),3.0
+2024,True,Febrero,2,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Febrero,2,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),3.0
+2024,True,Marzo,3,Aragón,Número de incendios (>= 1 ha),6.0
+2024,True,Marzo,3,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Marzo,3,Teruel,Número de incendios (>= 1 ha),4.0
+2024,True,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),2.0
+2024,True,Abril,4,Aragón,Número de incendios (>= 1 ha),8.0
+2024,True,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Abril,4,Teruel,Número de incendios (>= 1 ha),2.0
+2024,True,Abril,4,Zaragoza,Número de incendios (>= 1 ha),6.0
+2024,True,Mayo,5,Aragón,Número de incendios (>= 1 ha),5.0
+2024,True,Mayo,5,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Mayo,5,Teruel,Número de incendios (>= 1 ha),3.0
+2024,True,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),2.0
+2024,True,Junio,6,Aragón,Número de incendios (>= 1 ha),5.0
+2024,True,Junio,6,Huesca,Número de incendios (>= 1 ha),2.0
+2024,True,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Junio,6,Zaragoza,Número de incendios (>= 1 ha),3.0
+2024,True,Julio,7,Aragón,Número de incendios (>= 1 ha),14.0
+2024,True,Julio,7,Huesca,Número de incendios (>= 1 ha),6.0
+2024,True,Julio,7,Teruel,Número de incendios (>= 1 ha),1.0
+2024,True,Julio,7,Zaragoza,Número de incendios (>= 1 ha),7.0
+2024,True,Agosto,8,Aragón,Número de incendios (>= 1 ha),11.0
+2024,True,Agosto,8,Huesca,Número de incendios (>= 1 ha),4.0
+2024,True,Agosto,8,Teruel,Número de incendios (>= 1 ha),3.0
+2024,True,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),4.0
+2024,True,Septiembre,9,Aragón,Número de incendios (>= 1 ha),1.0
+2024,True,Septiembre,9,Huesca,Número de incendios (>= 1 ha),1.0
+2024,True,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),0.0
+2024,True,Octubre,10,Aragón,Número de incendios (>= 1 ha),0.0
+2024,True,Octubre,10,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),0.0
+2024,True,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2024,True,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2024,True,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2024,True,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2024,True,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2024,True,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2024,True,Enero,1,Aragón,Superficie forestal afectada total (Has),9.6234
+2024,True,Enero,1,Huesca,Superficie forestal afectada total (Has),0.0
+2024,True,Enero,1,Teruel,Superficie forestal afectada total (Has),8.55
+2024,True,Enero,1,Zaragoza,Superficie forestal afectada total (Has),1.0734
+2024,True,Febrero,2,Aragón,Superficie forestal afectada total (Has),11.6242
+2024,True,Febrero,2,Huesca,Superficie forestal afectada total (Has),0.0
+2024,True,Febrero,2,Teruel,Superficie forestal afectada total (Has),1.1772
+2024,True,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),10.45
+2024,True,Marzo,3,Aragón,Superficie forestal afectada total (Has),28.26
+2024,True,Marzo,3,Huesca,Superficie forestal afectada total (Has),0.89
+2024,True,Marzo,3,Teruel,Superficie forestal afectada total (Has),17.81
+2024,True,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),9.56
+2024,True,Abril,4,Aragón,Superficie forestal afectada total (Has),24.08
+2024,True,Abril,4,Huesca,Superficie forestal afectada total (Has),2.66
+2024,True,Abril,4,Teruel,Superficie forestal afectada total (Has),6.86
+2024,True,Abril,4,Zaragoza,Superficie forestal afectada total (Has),14.56
+2024,True,Mayo,5,Aragón,Superficie forestal afectada total (Has),462.9078
+2024,True,Mayo,5,Huesca,Superficie forestal afectada total (Has),1.92
+2024,True,Mayo,5,Teruel,Superficie forestal afectada total (Has),63.42
+2024,True,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),397.56
+2024,True,Junio,6,Aragón,Superficie forestal afectada total (Has),101.12
+2024,True,Junio,6,Huesca,Superficie forestal afectada total (Has),33.12
+2024,True,Junio,6,Teruel,Superficie forestal afectada total (Has),0.28
+2024,True,Junio,6,Zaragoza,Superficie forestal afectada total (Has),67.72
+2024,True,Julio,7,Aragón,Superficie forestal afectada total (Has),572.67
+2024,True,Julio,7,Huesca,Superficie forestal afectada total (Has),267.3
+2024,True,Julio,7,Teruel,Superficie forestal afectada total (Has),5.71
+2024,True,Julio,7,Zaragoza,Superficie forestal afectada total (Has),299.66
+2024,True,Agosto,8,Aragón,Superficie forestal afectada total (Has),264.51
+2024,True,Agosto,8,Huesca,Superficie forestal afectada total (Has),19.68
+2024,True,Agosto,8,Teruel,Superficie forestal afectada total (Has),199.65
+2024,True,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),45.18
+2024,True,Septiembre,9,Aragón,Superficie forestal afectada total (Has),1.82
+2024,True,Septiembre,9,Huesca,Superficie forestal afectada total (Has),1.08
+2024,True,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.64
+2024,True,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),0.1
+2024,True,Octubre,10,Aragón,Superficie forestal afectada total (Has),0.03
+2024,True,Octubre,10,Huesca,Superficie forestal afectada total (Has),0.0
+2024,True,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.0
+2024,True,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),0.03
+2024,True,Noviembre,11,Aragón,Superficie forestal afectada total (Has),0.05
+2024,True,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2024,True,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2024,True,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),0.05
+2024,True,Diciembre,12,Aragón,Superficie forestal afectada total (Has),0.23
+2024,True,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.25
+2024,True,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2024,True,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.01
+2024,True,Enero,1,Aragón,Superficie arbolada (Has),2.9499
+2024,True,Enero,1,Huesca,Superficie arbolada (Has),0.0
+2024,True,Enero,1,Teruel,Superficie arbolada (Has),2.0
+2024,True,Enero,1,Zaragoza,Superficie arbolada (Has),0.9499
+2024,True,Febrero,2,Aragón,Superficie arbolada (Has),0.8309
+2024,True,Febrero,2,Huesca,Superficie arbolada (Has),0.0
+2024,True,Febrero,2,Teruel,Superficie arbolada (Has),0.7309
+2024,True,Febrero,2,Zaragoza,Superficie arbolada (Has),0.1
+2024,True,Marzo,3,Aragón,Superficie arbolada (Has),4.2378
+2024,True,Marzo,3,Huesca,Superficie arbolada (Has),0.0
+2024,True,Marzo,3,Teruel,Superficie arbolada (Has),4.2378
+2024,True,Marzo,3,Zaragoza,Superficie arbolada (Has),0.0
+2024,True,Abril,4,Aragón,Superficie arbolada (Has),11.22
+2024,True,Abril,4,Huesca,Superficie arbolada (Has),0.98
+2024,True,Abril,4,Teruel,Superficie arbolada (Has),3.01
+2024,True,Abril,4,Zaragoza,Superficie arbolada (Has),7.24
+2024,True,Mayo,5,Aragón,Superficie arbolada (Has),429.2474
+2024,True,Mayo,5,Huesca,Superficie arbolada (Has),1.05
+2024,True,Mayo,5,Teruel,Superficie arbolada (Has),34.09
+2024,True,Mayo,5,Zaragoza,Superficie arbolada (Has),394.11
+2024,True,Junio,6,Aragón,Superficie arbolada (Has),2.93
+2024,True,Junio,6,Huesca,Superficie arbolada (Has),2.31
+2024,True,Junio,6,Teruel,Superficie arbolada (Has),0.22
+2024,True,Junio,6,Zaragoza,Superficie arbolada (Has),0.4
+2024,True,Julio,7,Aragón,Superficie arbolada (Has),414.76
+2024,True,Julio,7,Huesca,Superficie arbolada (Has),185.86
+2024,True,Julio,7,Teruel,Superficie arbolada (Has),5.09
+2024,True,Julio,7,Zaragoza,Superficie arbolada (Has),223.81
+2024,True,Agosto,8,Aragón,Superficie arbolada (Has),216.9
+2024,True,Agosto,8,Huesca,Superficie arbolada (Has),15.17
+2024,True,Agosto,8,Teruel,Superficie arbolada (Has),184.46
+2024,True,Agosto,8,Zaragoza,Superficie arbolada (Has),17.27
+2024,True,Septiembre,9,Aragón,Superficie arbolada (Has),0.57
+2024,True,Septiembre,9,Huesca,Superficie arbolada (Has),0.27
+2024,True,Septiembre,9,Teruel,Superficie arbolada (Has),0.3
+2024,True,Septiembre,9,Zaragoza,Superficie arbolada (Has),0.0
+2024,True,Octubre,10,Aragón,Superficie arbolada (Has),0.03
+2024,True,Octubre,10,Huesca,Superficie arbolada (Has),0.0
+2024,True,Octubre,10,Teruel,Superficie arbolada (Has),0.0
+2024,True,Octubre,10,Zaragoza,Superficie arbolada (Has),0.03
+2024,True,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2024,True,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2024,True,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2024,True,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2024,True,Diciembre,12,Aragón,Superficie arbolada (Has),0.1
+2024,True,Diciembre,12,Huesca,Superficie arbolada (Has),0.1
+2024,True,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2024,True,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.0
+2024,True,Enero,1,Aragón,Superficie no arbolada (Has),6.673500000000001
+2024,True,Enero,1,Huesca,Superficie no arbolada (Has),0.0
+2024,True,Enero,1,Teruel,Superficie no arbolada (Has),6.550000000000001
+2024,True,Enero,1,Zaragoza,Superficie no arbolada (Has),0.1235
+2024,True,Febrero,2,Aragón,Superficie no arbolada (Has),10.7933
+2024,True,Febrero,2,Huesca,Superficie no arbolada (Has),0.0
+2024,True,Febrero,2,Teruel,Superficie no arbolada (Has),0.4463
+2024,True,Febrero,2,Zaragoza,Superficie no arbolada (Has),10.35
+2024,True,Marzo,3,Aragón,Superficie no arbolada (Has),24.0222
+2024,True,Marzo,3,Huesca,Superficie no arbolada (Has),0.89
+2024,True,Marzo,3,Teruel,Superficie no arbolada (Has),13.5722
+2024,True,Marzo,3,Zaragoza,Superficie no arbolada (Has),9.56
+2024,True,Abril,4,Aragón,Superficie no arbolada (Has),12.86
+2024,True,Abril,4,Huesca,Superficie no arbolada (Has),1.68
+2024,True,Abril,4,Teruel,Superficie no arbolada (Has),3.850000000000001
+2024,True,Abril,4,Zaragoza,Superficie no arbolada (Has),7.32
+2024,True,Mayo,5,Aragón,Superficie no arbolada (Has),33.66039999999998
+2024,True,Mayo,5,Huesca,Superficie no arbolada (Has),0.87
+2024,True,Mayo,5,Teruel,Superficie no arbolada (Has),29.33
+2024,True,Mayo,5,Zaragoza,Superficie no arbolada (Has),3.449999999999989
+2024,True,Junio,6,Aragón,Superficie no arbolada (Has),98.19
+2024,True,Junio,6,Huesca,Superficie no arbolada (Has),30.81
+2024,True,Junio,6,Teruel,Superficie no arbolada (Has),0.06
+2024,True,Junio,6,Zaragoza,Superficie no arbolada (Has),67.32
+2024,True,Julio,7,Aragón,Superficie no arbolada (Has),157.91
+2024,True,Julio,7,Huesca,Superficie no arbolada (Has),81.44
+2024,True,Julio,7,Teruel,Superficie no arbolada (Has),0.62
+2024,True,Julio,7,Zaragoza,Superficie no arbolada (Has),75.85000000000002
+2024,True,Agosto,8,Aragón,Superficie no arbolada (Has),47.60999999999999
+2024,True,Agosto,8,Huesca,Superficie no arbolada (Has),4.51
+2024,True,Agosto,8,Teruel,Superficie no arbolada (Has),15.19
+2024,True,Agosto,8,Zaragoza,Superficie no arbolada (Has),27.91
+2024,True,Septiembre,9,Aragón,Superficie no arbolada (Has),1.25
+2024,True,Septiembre,9,Huesca,Superficie no arbolada (Has),0.81
+2024,True,Septiembre,9,Teruel,Superficie no arbolada (Has),0.34
+2024,True,Septiembre,9,Zaragoza,Superficie no arbolada (Has),0.1
+2024,True,Octubre,10,Aragón,Superficie no arbolada (Has),0.0
+2024,True,Octubre,10,Huesca,Superficie no arbolada (Has),0.0
+2024,True,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2024,True,Octubre,10,Zaragoza,Superficie no arbolada (Has),0.0
+2024,True,Noviembre,11,Aragón,Superficie no arbolada (Has),0.05
+2024,True,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2024,True,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2024,True,Noviembre,11,Zaragoza,Superficie no arbolada (Has),0.05
+2024,True,Diciembre,12,Aragón,Superficie no arbolada (Has),0.13
+2024,True,Diciembre,12,Huesca,Superficie no arbolada (Has),0.15
+2024,True,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2024,True,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.01
+2023,False,Enero,1,Aragón,Número de siniestros,8.0
+2023,False,Enero,1,Huesca,Número de siniestros,3.0
+2023,False,Enero,1,Teruel,Número de siniestros,0.0
+2023,False,Enero,1,Zaragoza,Número de siniestros,5.0
+2023,False,Febrero,2,Aragón,Número de siniestros,36.0
+2023,False,Febrero,2,Huesca,Número de siniestros,8.0
+2023,False,Febrero,2,Teruel,Número de siniestros,5.0
+2023,False,Febrero,2,Zaragoza,Número de siniestros,23.0
+2023,False,Marzo,3,Aragón,Número de siniestros,89.0
+2023,False,Marzo,3,Huesca,Número de siniestros,19.0
+2023,False,Marzo,3,Teruel,Número de siniestros,11.0
+2023,False,Marzo,3,Zaragoza,Número de siniestros,59.0
+2023,False,Abril,4,Aragón,Número de siniestros,40.0
+2023,False,Abril,4,Huesca,Número de siniestros,11.0
+2023,False,Abril,4,Teruel,Número de siniestros,7.0
+2023,False,Abril,4,Zaragoza,Número de siniestros,22.0
+2023,False,Mayo,5,Aragón,Número de siniestros,63.0
+2023,False,Mayo,5,Huesca,Número de siniestros,18.0
+2023,False,Mayo,5,Teruel,Número de siniestros,10.0
+2023,False,Mayo,5,Zaragoza,Número de siniestros,35.0
+2023,False,Junio,6,Aragón,Número de siniestros,23.0
+2023,False,Junio,6,Huesca,Número de siniestros,6.0
+2023,False,Junio,6,Teruel,Número de siniestros,9.0
+2023,False,Junio,6,Zaragoza,Número de siniestros,8.0
+2023,False,Julio,7,Aragón,Número de siniestros,34.0
+2023,False,Julio,7,Huesca,Número de siniestros,19.0
+2023,False,Julio,7,Teruel,Número de siniestros,10.0
+2023,False,Julio,7,Zaragoza,Número de siniestros,11.0
+2023,False,Agosto,8,Aragón,Número de siniestros,34.0
+2023,False,Agosto,8,Huesca,Número de siniestros,9.0
+2023,False,Agosto,8,Teruel,Número de siniestros,12.0
+2023,False,Agosto,8,Zaragoza,Número de siniestros,7.0
+2023,False,Septiembre,9,Aragón,Número de siniestros,6.0
+2023,False,Septiembre,9,Huesca,Número de siniestros,3.0
+2023,False,Septiembre,9,Teruel,Número de siniestros,0.0
+2023,False,Septiembre,9,Zaragoza,Número de siniestros,3.0
+2023,False,Octubre,10,Aragón,Número de siniestros,6.0
+2023,False,Octubre,10,Huesca,Número de siniestros,3.0
+2023,False,Octubre,10,Teruel,Número de siniestros,1.0
+2023,False,Octubre,10,Zaragoza,Número de siniestros,2.0
+2023,False,Noviembre,11,Aragón,Número de siniestros,6.0
+2023,False,Noviembre,11,Huesca,Número de siniestros,0.0
+2023,False,Noviembre,11,Teruel,Número de siniestros,3.0
+2023,False,Noviembre,11,Zaragoza,Número de siniestros,3.0
+2023,False,Diciembre,12,Aragón,Número de siniestros,5.0
+2023,False,Diciembre,12,Huesca,Número de siniestros,3.0
+2023,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2023,False,Diciembre,12,Zaragoza,Número de siniestros,2.0
+2023,False,Enero,1,Aragón,Número de conatos (<1 Ha),4.0
+2023,False,Enero,1,Huesca,Número de conatos (<1 Ha),3.0
+2023,False,Enero,1,Teruel,Número de conatos (<1 Ha),0.0
+2023,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),1.0
+2023,False,Febrero,2,Aragón,Número de conatos (<1 Ha),24.0
+2023,False,Febrero,2,Huesca,Número de conatos (<1 Ha),8.0
+2023,False,Febrero,2,Teruel,Número de conatos (<1 Ha),3.0
+2023,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),13.0
+2023,False,Marzo,3,Aragón,Número de conatos (<1 Ha),59.0
+2023,False,Marzo,3,Huesca,Número de conatos (<1 Ha),17.0
+2023,False,Marzo,3,Teruel,Número de conatos (<1 Ha),7.0
+2023,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),35.0
+2023,False,Abril,4,Aragón,Número de conatos (<1 Ha),36.0
+2023,False,Abril,4,Huesca,Número de conatos (<1 Ha),10.0
+2023,False,Abril,4,Teruel,Número de conatos (<1 Ha),6.0
+2023,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),20.0
+2023,False,Mayo,5,Aragón,Número de conatos (<1 Ha),51.0
+2023,False,Mayo,5,Huesca,Número de conatos (<1 Ha),17.0
+2023,False,Mayo,5,Teruel,Número de conatos (<1 Ha),10.0
+2023,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),24.0
+2023,False,Junio,6,Aragón,Número de conatos (<1 Ha),22.0
+2023,False,Junio,6,Huesca,Número de conatos (<1 Ha),6.0
+2023,False,Junio,6,Teruel,Número de conatos (<1 Ha),9.0
+2023,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),7.0
+2023,False,Julio,7,Aragón,Número de conatos (<1 Ha),28.0
+2023,False,Julio,7,Huesca,Número de conatos (<1 Ha),15.0
+2023,False,Julio,7,Teruel,Número de conatos (<1 Ha),9.0
+2023,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),10.0
+2023,False,Agosto,8,Aragón,Número de conatos (<1 Ha),32.0
+2023,False,Agosto,8,Huesca,Número de conatos (<1 Ha),8.0
+2023,False,Agosto,8,Teruel,Número de conatos (<1 Ha),12.0
+2023,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),6.0
+2023,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),5.0
+2023,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),3.0
+2023,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),0.0
+2023,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),2.0
+2023,False,Octubre,10,Aragón,Número de conatos (<1 Ha),5.0
+2023,False,Octubre,10,Huesca,Número de conatos (<1 Ha),2.0
+2023,False,Octubre,10,Teruel,Número de conatos (<1 Ha),1.0
+2023,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),2.0
+2023,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),6.0
+2023,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2023,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),3.0
+2023,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),3.0
+2023,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),4.0
+2023,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),3.0
+2023,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2023,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),1.0
+2023,False,Enero,1,Aragón,Número de incendios (>= 1 ha),4.0
+2023,False,Enero,1,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Enero,1,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),4.0
+2023,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),12.0
+2023,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),2.0
+2023,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),10.0
+2023,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),30.0
+2023,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),2.0
+2023,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),4.0
+2023,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),24.0
+2023,False,Abril,4,Aragón,Número de incendios (>= 1 ha),4.0
+2023,False,Abril,4,Huesca,Número de incendios (>= 1 ha),1.0
+2023,False,Abril,4,Teruel,Número de incendios (>= 1 ha),1.0
+2023,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),2.0
+2023,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),12.0
+2023,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),1.0
+2023,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),11.0
+2023,False,Junio,6,Aragón,Número de incendios (>= 1 ha),1.0
+2023,False,Junio,6,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),1.0
+2023,False,Julio,7,Aragón,Número de incendios (>= 1 ha),6.0
+2023,False,Julio,7,Huesca,Número de incendios (>= 1 ha),4.0
+2023,False,Julio,7,Teruel,Número de incendios (>= 1 ha),1.0
+2023,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),1.0
+2023,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),2.0
+2023,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),1.0
+2023,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),1.0
+2023,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),1.0
+2023,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),1.0
+2023,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),1.0
+2023,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),1.0
+2023,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),0.0
+2023,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2023,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2023,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),1.0
+2023,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2023,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2023,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),1.0
+2023,False,Enero,1,Aragón,Superficie forestal afectada total (Has),13.0
+2023,False,Enero,1,Huesca,Superficie forestal afectada total (Has),0.54
+2023,False,Enero,1,Teruel,Superficie forestal afectada total (Has),0.0
+2023,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),12.46
+2023,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),43.45
+2023,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),1.16
+2023,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),4.18
+2023,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),38.11
+2023,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),941.65
+2023,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),5.63
+2023,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),867.89
+2023,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),68.13
+2023,False,Abril,4,Aragón,Superficie forestal afectada total (Has),340.77
+2023,False,Abril,4,Huesca,Superficie forestal afectada total (Has),321.66
+2023,False,Abril,4,Teruel,Superficie forestal afectada total (Has),2.55
+2023,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),16.57
+2023,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),92.13
+2023,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),2.8
+2023,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),1.63
+2023,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),87.7
+2023,False,Junio,6,Aragón,Superficie forestal afectada total (Has),10.71
+2023,False,Junio,6,Huesca,Superficie forestal afectada total (Has),1.04
+2023,False,Junio,6,Teruel,Superficie forestal afectada total (Has),0.19
+2023,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),9.48
+2023,False,Julio,7,Aragón,Superficie forestal afectada total (Has),16.9
+2023,False,Julio,7,Huesca,Superficie forestal afectada total (Has),11.61
+2023,False,Julio,7,Teruel,Superficie forestal afectada total (Has),4.199999999999999
+2023,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),2.42
+2023,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),9.07
+2023,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),2.88
+2023,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),1.22
+2023,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),3.65
+2023,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),1.38
+2023,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),0.19
+2023,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.0
+2023,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),1.19
+2023,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),2.17
+2023,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),1.06
+2023,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.92
+2023,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),0.19
+2023,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),1.37
+2023,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2023,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.04
+2023,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),1.33
+2023,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),9.43
+2023,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.3
+2023,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2023,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),9.13
+2023,False,Enero,1,Aragón,Superficie arbolada (Has),1.0
+2023,False,Enero,1,Huesca,Superficie arbolada (Has),0.0
+2023,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2023,False,Enero,1,Zaragoza,Superficie arbolada (Has),1.0
+2023,False,Febrero,2,Aragón,Superficie arbolada (Has),4.52
+2023,False,Febrero,2,Huesca,Superficie arbolada (Has),0.01
+2023,False,Febrero,2,Teruel,Superficie arbolada (Has),0.5
+2023,False,Febrero,2,Zaragoza,Superficie arbolada (Has),4.01
+2023,False,Marzo,3,Aragón,Superficie arbolada (Has),332.79
+2023,False,Marzo,3,Huesca,Superficie arbolada (Has),1.75
+2023,False,Marzo,3,Teruel,Superficie arbolada (Has),312.87
+2023,False,Marzo,3,Zaragoza,Superficie arbolada (Has),18.17
+2023,False,Abril,4,Aragón,Superficie arbolada (Has),200.31
+2023,False,Abril,4,Huesca,Superficie arbolada (Has),198.1
+2023,False,Abril,4,Teruel,Superficie arbolada (Has),0.48
+2023,False,Abril,4,Zaragoza,Superficie arbolada (Has),1.73
+2023,False,Mayo,5,Aragón,Superficie arbolada (Has),69.45
+2023,False,Mayo,5,Huesca,Superficie arbolada (Has),2.23
+2023,False,Mayo,5,Teruel,Superficie arbolada (Has),0.36
+2023,False,Mayo,5,Zaragoza,Superficie arbolada (Has),66.86
+2023,False,Junio,6,Aragón,Superficie arbolada (Has),5.45
+2023,False,Junio,6,Huesca,Superficie arbolada (Has),0.34
+2023,False,Junio,6,Teruel,Superficie arbolada (Has),0.13
+2023,False,Junio,6,Zaragoza,Superficie arbolada (Has),4.98
+2023,False,Julio,7,Aragón,Superficie arbolada (Has),2.34
+2023,False,Julio,7,Huesca,Superficie arbolada (Has),1.67
+2023,False,Julio,7,Teruel,Superficie arbolada (Has),0.67
+2023,False,Julio,7,Zaragoza,Superficie arbolada (Has),0.06
+2023,False,Agosto,8,Aragón,Superficie arbolada (Has),3.45
+2023,False,Agosto,8,Huesca,Superficie arbolada (Has),2.04
+2023,False,Agosto,8,Teruel,Superficie arbolada (Has),1.2
+2023,False,Agosto,8,Zaragoza,Superficie arbolada (Has),0.15
+2023,False,Septiembre,9,Aragón,Superficie arbolada (Has),0.16
+2023,False,Septiembre,9,Huesca,Superficie arbolada (Has),0.01
+2023,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.0
+2023,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),0.15
+2023,False,Octubre,10,Aragón,Superficie arbolada (Has),0.4
+2023,False,Octubre,10,Huesca,Superficie arbolada (Has),0.0
+2023,False,Octubre,10,Teruel,Superficie arbolada (Has),0.4
+2023,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.0
+2023,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2023,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2023,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2023,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2023,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.25
+2023,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.22
+2023,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2023,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.03
+2023,False,Enero,1,Aragón,Superficie no arbolada (Has),12.0
+2023,False,Enero,1,Huesca,Superficie no arbolada (Has),0.54
+2023,False,Enero,1,Teruel,Superficie no arbolada (Has),0.0
+2023,False,Enero,1,Zaragoza,Superficie no arbolada (Has),11.46
+2023,False,Febrero,2,Aragón,Superficie no arbolada (Has),38.93000000000001
+2023,False,Febrero,2,Huesca,Superficie no arbolada (Has),1.15
+2023,False,Febrero,2,Teruel,Superficie no arbolada (Has),3.68
+2023,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),34.1
+2023,False,Marzo,3,Aragón,Superficie no arbolada (Has),608.8599999999999
+2023,False,Marzo,3,Huesca,Superficie no arbolada (Has),3.88
+2023,False,Marzo,3,Teruel,Superficie no arbolada (Has),555.02
+2023,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),49.95999999999999
+2023,False,Abril,4,Aragón,Superficie no arbolada (Has),140.46
+2023,False,Abril,4,Huesca,Superficie no arbolada (Has),123.56
+2023,False,Abril,4,Teruel,Superficie no arbolada (Has),2.07
+2023,False,Abril,4,Zaragoza,Superficie no arbolada (Has),14.84
+2023,False,Mayo,5,Aragón,Superficie no arbolada (Has),22.67999999999999
+2023,False,Mayo,5,Huesca,Superficie no arbolada (Has),0.57
+2023,False,Mayo,5,Teruel,Superficie no arbolada (Has),1.27
+2023,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),20.84
+2023,False,Junio,6,Aragón,Superficie no arbolada (Has),5.260000000000001
+2023,False,Junio,6,Huesca,Superficie no arbolada (Has),0.7
+2023,False,Junio,6,Teruel,Superficie no arbolada (Has),0.06
+2023,False,Junio,6,Zaragoza,Superficie no arbolada (Has),4.5
+2023,False,Julio,7,Aragón,Superficie no arbolada (Has),14.56
+2023,False,Julio,7,Huesca,Superficie no arbolada (Has),9.94
+2023,False,Julio,7,Teruel,Superficie no arbolada (Has),3.529999999999999
+2023,False,Julio,7,Zaragoza,Superficie no arbolada (Has),2.36
+2023,False,Agosto,8,Aragón,Superficie no arbolada (Has),5.62
+2023,False,Agosto,8,Huesca,Superficie no arbolada (Has),0.84
+2023,False,Agosto,8,Teruel,Superficie no arbolada (Has),0.02
+2023,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),3.5
+2023,False,Septiembre,9,Aragón,Superficie no arbolada (Has),1.22
+2023,False,Septiembre,9,Huesca,Superficie no arbolada (Has),0.18
+2023,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.0
+2023,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),1.04
+2023,False,Octubre,10,Aragón,Superficie no arbolada (Has),1.77
+2023,False,Octubre,10,Huesca,Superficie no arbolada (Has),1.06
+2023,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.52
+2023,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),0.19
+2023,False,Noviembre,11,Aragón,Superficie no arbolada (Has),1.37
+2023,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2023,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.04
+2023,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),1.33
+2023,False,Diciembre,12,Aragón,Superficie no arbolada (Has),9.18
+2023,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.08
+2023,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2023,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),9.100000000000001
+2022,False,Enero,1,Aragón,Número de siniestros,32.0
+2022,False,Enero,1,Huesca,Número de siniestros,12.0
+2022,False,Enero,1,Teruel,Número de siniestros,8.0
+2022,False,Enero,1,Zaragoza,Número de siniestros,12.0
+2022,False,Febrero,2,Aragón,Número de siniestros,92.0
+2022,False,Febrero,2,Huesca,Número de siniestros,32.0
+2022,False,Febrero,2,Teruel,Número de siniestros,14.0
+2022,False,Febrero,2,Zaragoza,Número de siniestros,46.0
+2022,False,Marzo,3,Aragón,Número de siniestros,22.0
+2022,False,Marzo,3,Huesca,Número de siniestros,13.0
+2022,False,Marzo,3,Teruel,Número de siniestros,2.0
+2022,False,Marzo,3,Zaragoza,Número de siniestros,7.0
+2022,False,Abril,4,Aragón,Número de siniestros,23.0
+2022,False,Abril,4,Huesca,Número de siniestros,9.0
+2022,False,Abril,4,Teruel,Número de siniestros,3.0
+2022,False,Abril,4,Zaragoza,Número de siniestros,11.0
+2022,False,Mayo,5,Aragón,Número de siniestros,44.0
+2022,False,Mayo,5,Huesca,Número de siniestros,19.0
+2022,False,Mayo,5,Teruel,Número de siniestros,3.0
+2022,False,Mayo,5,Zaragoza,Número de siniestros,22.0
+2022,False,Junio,6,Aragón,Número de siniestros,95.0
+2022,False,Junio,6,Huesca,Número de siniestros,39.0
+2022,False,Junio,6,Teruel,Número de siniestros,22.0
+2022,False,Junio,6,Zaragoza,Número de siniestros,34.0
+2022,False,Julio,7,Aragón,Número de siniestros,49.0
+2022,False,Julio,7,Huesca,Número de siniestros,20.0
+2022,False,Julio,7,Teruel,Número de siniestros,12.0
+2022,False,Julio,7,Zaragoza,Número de siniestros,17.0
+2022,False,Agosto,8,Aragón,Número de siniestros,72.0
+2022,False,Agosto,8,Huesca,Número de siniestros,22.0
+2022,False,Agosto,8,Teruel,Número de siniestros,21.0
+2022,False,Agosto,8,Zaragoza,Número de siniestros,29.0
+2022,False,Septiembre,9,Aragón,Número de siniestros,43.0
+2022,False,Septiembre,9,Huesca,Número de siniestros,13.0
+2022,False,Septiembre,9,Teruel,Número de siniestros,16.0
+2022,False,Septiembre,9,Zaragoza,Número de siniestros,14.0
+2022,False,Octubre,10,Aragón,Número de siniestros,9.0
+2022,False,Octubre,10,Huesca,Número de siniestros,2.0
+2022,False,Octubre,10,Teruel,Número de siniestros,1.0
+2022,False,Octubre,10,Zaragoza,Número de siniestros,6.0
+2022,False,Noviembre,11,Aragón,Número de siniestros,1.0
+2022,False,Noviembre,11,Huesca,Número de siniestros,0.0
+2022,False,Noviembre,11,Teruel,Número de siniestros,0.0
+2022,False,Noviembre,11,Zaragoza,Número de siniestros,1.0
+2022,False,Diciembre,12,Aragón,Número de siniestros,1.0
+2022,False,Diciembre,12,Huesca,Número de siniestros,0.0
+2022,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2022,False,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2022,False,Enero,1,Aragón,Número de conatos (<1 Ha),24.0
+2022,False,Enero,1,Huesca,Número de conatos (<1 Ha),11.0
+2022,False,Enero,1,Teruel,Número de conatos (<1 Ha),4.0
+2022,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),9.0
+2022,False,Febrero,2,Aragón,Número de conatos (<1 Ha),68.0
+2022,False,Febrero,2,Huesca,Número de conatos (<1 Ha),28.0
+2022,False,Febrero,2,Teruel,Número de conatos (<1 Ha),6.0
+2022,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),34.0
+2022,False,Marzo,3,Aragón,Número de conatos (<1 Ha),19.0
+2022,False,Marzo,3,Huesca,Número de conatos (<1 Ha),12.0
+2022,False,Marzo,3,Teruel,Número de conatos (<1 Ha),2.0
+2022,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),5.0
+2022,False,Abril,4,Aragón,Número de conatos (<1 Ha),19.0
+2022,False,Abril,4,Huesca,Número de conatos (<1 Ha),8.0
+2022,False,Abril,4,Teruel,Número de conatos (<1 Ha),1.0
+2022,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),10.0
+2022,False,Mayo,5,Aragón,Número de conatos (<1 Ha),33.0
+2022,False,Mayo,5,Huesca,Número de conatos (<1 Ha),12.0
+2022,False,Mayo,5,Teruel,Número de conatos (<1 Ha),3.0
+2022,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),18.0
+2022,False,Junio,6,Aragón,Número de conatos (<1 Ha),65.0
+2022,False,Junio,6,Huesca,Número de conatos (<1 Ha),34.0
+2022,False,Junio,6,Teruel,Número de conatos (<1 Ha),14.0
+2022,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),17.0
+2022,False,Julio,7,Aragón,Número de conatos (<1 Ha),32.0
+2022,False,Julio,7,Huesca,Número de conatos (<1 Ha),12.0
+2022,False,Julio,7,Teruel,Número de conatos (<1 Ha),12.0
+2022,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),8.0
+2022,False,Agosto,8,Aragón,Número de conatos (<1 Ha),45.0
+2022,False,Agosto,8,Huesca,Número de conatos (<1 Ha),10.0
+2022,False,Agosto,8,Teruel,Número de conatos (<1 Ha),18.0
+2022,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),17.0
+2022,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),32.0
+2022,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),10.0
+2022,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),13.0
+2022,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),9.0
+2022,False,Octubre,10,Aragón,Número de conatos (<1 Ha),7.0
+2022,False,Octubre,10,Huesca,Número de conatos (<1 Ha),2.0
+2022,False,Octubre,10,Teruel,Número de conatos (<1 Ha),1.0
+2022,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),4.0
+2022,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),1.0
+2022,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2022,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2022,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),1.0
+2022,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),0.0
+2022,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),0.0
+2022,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2022,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),0.0
+2022,False,Enero,1,Aragón,Número de incendios (>= 1 ha),8.0
+2022,False,Enero,1,Huesca,Número de incendios (>= 1 ha),1.0
+2022,False,Enero,1,Teruel,Número de incendios (>= 1 ha),4.0
+2022,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),3.0
+2022,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),24.0
+2022,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),4.0
+2022,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),8.0
+2022,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),12.0
+2022,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),3.0
+2022,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),1.0
+2022,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),2.0
+2022,False,Abril,4,Aragón,Número de incendios (>= 1 ha),4.0
+2022,False,Abril,4,Huesca,Número de incendios (>= 1 ha),1.0
+2022,False,Abril,4,Teruel,Número de incendios (>= 1 ha),2.0
+2022,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),1.0
+2022,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),11.0
+2022,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),7.0
+2022,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),4.0
+2022,False,Junio,6,Aragón,Número de incendios (>= 1 ha),30.0
+2022,False,Junio,6,Huesca,Número de incendios (>= 1 ha),5.0
+2022,False,Junio,6,Teruel,Número de incendios (>= 1 ha),8.0
+2022,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),17.0
+2022,False,Julio,7,Aragón,Número de incendios (>= 1 ha),17.0
+2022,False,Julio,7,Huesca,Número de incendios (>= 1 ha),8.0
+2022,False,Julio,7,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),9.0
+2022,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),27.0
+2022,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),12.0
+2022,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),3.0
+2022,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),12.0
+2022,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),11.0
+2022,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),3.0
+2022,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),3.0
+2022,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),5.0
+2022,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),2.0
+2022,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),0.0
+2022,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),2.0
+2022,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2022,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2022,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2022,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),1.0
+2022,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2022,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2022,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),1.0
+2022,False,Enero,1,Aragón,Superficie forestal afectada total (Has),27.37
+2022,False,Enero,1,Huesca,Superficie forestal afectada total (Has),3.51
+2022,False,Enero,1,Teruel,Superficie forestal afectada total (Has),13.94
+2022,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),9.92
+2022,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),108.74
+2022,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),12.37
+2022,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),51.73
+2022,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),44.64
+2022,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),10.22
+2022,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),5.22
+2022,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),0.77
+2022,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),4.23
+2022,False,Abril,4,Aragón,Superficie forestal afectada total (Has),16.19
+2022,False,Abril,4,Huesca,Superficie forestal afectada total (Has),1.8
+2022,False,Abril,4,Teruel,Superficie forestal afectada total (Has),10.17
+2022,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),4.22
+2022,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),92.35
+2022,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),77.03
+2022,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),0.52
+2022,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),14.8
+2022,False,Junio,6,Aragón,Superficie forestal afectada total (Has),2937.75
+2022,False,Junio,6,Huesca,Superficie forestal afectada total (Has),79.13
+2022,False,Junio,6,Teruel,Superficie forestal afectada total (Has),1550.11
+2022,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),1308.51
+2022,False,Julio,7,Aragón,Superficie forestal afectada total (Has),11130.87
+2022,False,Julio,7,Huesca,Superficie forestal afectada total (Has),90.85
+2022,False,Julio,7,Teruel,Superficie forestal afectada total (Has),0.64
+2022,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),11039.38
+2022,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),5794.440000000001
+2022,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),397.09
+2022,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),123.44
+2022,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),5273.910000000001
+2022,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),124.65
+2022,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),8.33
+2022,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),23.33
+2022,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),92.99
+2022,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),16.15
+2022,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),0.02
+2022,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.41
+2022,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),15.72
+2022,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),0.2
+2022,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2022,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2022,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),0.2
+2022,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),1.6
+2022,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.0
+2022,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2022,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),1.6
+2022,False,Enero,1,Aragón,Superficie arbolada (Has),3.46
+2022,False,Enero,1,Huesca,Superficie arbolada (Has),0.01
+2022,False,Enero,1,Teruel,Superficie arbolada (Has),0.55
+2022,False,Enero,1,Zaragoza,Superficie arbolada (Has),2.9
+2022,False,Febrero,2,Aragón,Superficie arbolada (Has),15.18
+2022,False,Febrero,2,Huesca,Superficie arbolada (Has),3.27
+2022,False,Febrero,2,Teruel,Superficie arbolada (Has),5.76
+2022,False,Febrero,2,Zaragoza,Superficie arbolada (Has),6.15
+2022,False,Marzo,3,Aragón,Superficie arbolada (Has),1.97
+2022,False,Marzo,3,Huesca,Superficie arbolada (Has),1.7
+2022,False,Marzo,3,Teruel,Superficie arbolada (Has),0.27
+2022,False,Marzo,3,Zaragoza,Superficie arbolada (Has),0.0
+2022,False,Abril,4,Aragón,Superficie arbolada (Has),2.27
+2022,False,Abril,4,Huesca,Superficie arbolada (Has),0.77
+2022,False,Abril,4,Teruel,Superficie arbolada (Has),1.17
+2022,False,Abril,4,Zaragoza,Superficie arbolada (Has),0.33
+2022,False,Mayo,5,Aragón,Superficie arbolada (Has),75.84
+2022,False,Mayo,5,Huesca,Superficie arbolada (Has),72.2
+2022,False,Mayo,5,Teruel,Superficie arbolada (Has),0.5
+2022,False,Mayo,5,Zaragoza,Superficie arbolada (Has),3.14
+2022,False,Junio,6,Aragón,Superficie arbolada (Has),2078.71
+2022,False,Junio,6,Huesca,Superficie arbolada (Has),76.49
+2022,False,Junio,6,Teruel,Superficie arbolada (Has),971.66
+2022,False,Junio,6,Zaragoza,Superficie arbolada (Has),1030.56
+2022,False,Julio,7,Aragón,Superficie arbolada (Has),6770.28
+2022,False,Julio,7,Huesca,Superficie arbolada (Has),39.11
+2022,False,Julio,7,Teruel,Superficie arbolada (Has),0.64
+2022,False,Julio,7,Zaragoza,Superficie arbolada (Has),6730.53
+2022,False,Agosto,8,Aragón,Superficie arbolada (Has),2584.41
+2022,False,Agosto,8,Huesca,Superficie arbolada (Has),64.53
+2022,False,Agosto,8,Teruel,Superficie arbolada (Has),4.72
+2022,False,Agosto,8,Zaragoza,Superficie arbolada (Has),2515.16
+2022,False,Septiembre,9,Aragón,Superficie arbolada (Has),11.56
+2022,False,Septiembre,9,Huesca,Superficie arbolada (Has),7.79
+2022,False,Septiembre,9,Teruel,Superficie arbolada (Has),2.07
+2022,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),1.7
+2022,False,Octubre,10,Aragón,Superficie arbolada (Has),1.62
+2022,False,Octubre,10,Huesca,Superficie arbolada (Has),0.01
+2022,False,Octubre,10,Teruel,Superficie arbolada (Has),0.41
+2022,False,Octubre,10,Zaragoza,Superficie arbolada (Has),1.2
+2022,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2022,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2022,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2022,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2022,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.3
+2022,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2022,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2022,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.3
+2022,False,Enero,1,Aragón,Superficie no arbolada (Has),23.91
+2022,False,Enero,1,Huesca,Superficie no arbolada (Has),3.5
+2022,False,Enero,1,Teruel,Superficie no arbolada (Has),13.39
+2022,False,Enero,1,Zaragoza,Superficie no arbolada (Has),7.02
+2022,False,Febrero,2,Aragón,Superficie no arbolada (Has),93.56
+2022,False,Febrero,2,Huesca,Superficie no arbolada (Has),9.1
+2022,False,Febrero,2,Teruel,Superficie no arbolada (Has),45.97
+2022,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),38.49
+2022,False,Marzo,3,Aragón,Superficie no arbolada (Has),8.25
+2022,False,Marzo,3,Huesca,Superficie no arbolada (Has),3.52
+2022,False,Marzo,3,Teruel,Superficie no arbolada (Has),0.5
+2022,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),4.23
+2022,False,Abril,4,Aragón,Superficie no arbolada (Has),13.92
+2022,False,Abril,4,Huesca,Superficie no arbolada (Has),1.03
+2022,False,Abril,4,Teruel,Superficie no arbolada (Has),9.0
+2022,False,Abril,4,Zaragoza,Superficie no arbolada (Has),3.89
+2022,False,Mayo,5,Aragón,Superficie no arbolada (Has),16.51
+2022,False,Mayo,5,Huesca,Superficie no arbolada (Has),4.829999999999998
+2022,False,Mayo,5,Teruel,Superficie no arbolada (Has),0.02
+2022,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),11.66
+2022,False,Junio,6,Aragón,Superficie no arbolada (Has),859.0400000000002
+2022,False,Junio,6,Huesca,Superficie no arbolada (Has),2.640000000000001
+2022,False,Junio,6,Teruel,Superficie no arbolada (Has),578.4499999999999
+2022,False,Junio,6,Zaragoza,Superficie no arbolada (Has),277.9500000000003
+2022,False,Julio,7,Aragón,Superficie no arbolada (Has),4360.590000000001
+2022,False,Julio,7,Huesca,Superficie no arbolada (Has),51.74
+2022,False,Julio,7,Teruel,Superficie no arbolada (Has),0.0
+2022,False,Julio,7,Zaragoza,Superficie no arbolada (Has),4308.850000000001
+2022,False,Agosto,8,Aragón,Superficie no arbolada (Has),3210.030000000001
+2022,False,Agosto,8,Huesca,Superficie no arbolada (Has),332.5600000000001
+2022,False,Agosto,8,Teruel,Superficie no arbolada (Has),118.72
+2022,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),2758.750000000001
+2022,False,Septiembre,9,Aragón,Superficie no arbolada (Has),113.09
+2022,False,Septiembre,9,Huesca,Superficie no arbolada (Has),0.54
+2022,False,Septiembre,9,Teruel,Superficie no arbolada (Has),21.26
+2022,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),91.28999999999999
+2022,False,Octubre,10,Aragón,Superficie no arbolada (Has),14.53
+2022,False,Octubre,10,Huesca,Superficie no arbolada (Has),0.01
+2022,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2022,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),14.52
+2022,False,Noviembre,11,Aragón,Superficie no arbolada (Has),0.2
+2022,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2022,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2022,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),0.2
+2022,False,Diciembre,12,Aragón,Superficie no arbolada (Has),1.3
+2022,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.0
+2022,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2022,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),1.3
+2021,False,Enero,1,Aragón,Número de siniestros,6.0
+2021,False,Enero,1,Huesca,Número de siniestros,2.0
+2021,False,Enero,1,Teruel,Número de siniestros,1.0
+2021,False,Enero,1,Zaragoza,Número de siniestros,3.0
+2021,False,Febrero,2,Aragón,Número de siniestros,38.0
+2021,False,Febrero,2,Huesca,Número de siniestros,13.0
+2021,False,Febrero,2,Teruel,Número de siniestros,10.0
+2021,False,Febrero,2,Zaragoza,Número de siniestros,15.0
+2021,False,Marzo,3,Aragón,Número de siniestros,73.0
+2021,False,Marzo,3,Huesca,Número de siniestros,28.0
+2021,False,Marzo,3,Teruel,Número de siniestros,7.0
+2021,False,Marzo,3,Zaragoza,Número de siniestros,38.0
+2021,False,Abril,4,Aragón,Número de siniestros,32.0
+2021,False,Abril,4,Huesca,Número de siniestros,11.0
+2021,False,Abril,4,Teruel,Número de siniestros,4.0
+2021,False,Abril,4,Zaragoza,Número de siniestros,17.0
+2021,False,Mayo,5,Aragón,Número de siniestros,49.0
+2021,False,Mayo,5,Huesca,Número de siniestros,20.0
+2021,False,Mayo,5,Teruel,Número de siniestros,6.0
+2021,False,Mayo,5,Zaragoza,Número de siniestros,23.0
+2021,False,Junio,6,Aragón,Número de siniestros,38.0
+2021,False,Junio,6,Huesca,Número de siniestros,14.0
+2021,False,Junio,6,Teruel,Número de siniestros,7.0
+2021,False,Junio,6,Zaragoza,Número de siniestros,17.0
+2021,False,Julio,7,Aragón,Número de siniestros,57.0
+2021,False,Julio,7,Huesca,Número de siniestros,29.0
+2021,False,Julio,7,Teruel,Número de siniestros,11.0
+2021,False,Julio,7,Zaragoza,Número de siniestros,17.0
+2021,False,Agosto,8,Aragón,Número de siniestros,61.0
+2021,False,Agosto,8,Huesca,Número de siniestros,19.0
+2021,False,Agosto,8,Teruel,Número de siniestros,25.0
+2021,False,Agosto,8,Zaragoza,Número de siniestros,17.0
+2021,False,Septiembre,9,Aragón,Número de siniestros,22.0
+2021,False,Septiembre,9,Huesca,Número de siniestros,12.0
+2021,False,Septiembre,9,Teruel,Número de siniestros,3.0
+2021,False,Septiembre,9,Zaragoza,Número de siniestros,7.0
+2021,False,Octubre,10,Aragón,Número de siniestros,3.0
+2021,False,Octubre,10,Huesca,Número de siniestros,2.0
+2021,False,Octubre,10,Teruel,Número de siniestros,0.0
+2021,False,Octubre,10,Zaragoza,Número de siniestros,1.0
+2021,False,Noviembre,11,Aragón,Número de siniestros,8.0
+2021,False,Noviembre,11,Huesca,Número de siniestros,5.0
+2021,False,Noviembre,11,Teruel,Número de siniestros,0.0
+2021,False,Noviembre,11,Zaragoza,Número de siniestros,3.0
+2021,False,Diciembre,12,Aragón,Número de siniestros,5.0
+2021,False,Diciembre,12,Huesca,Número de siniestros,4.0
+2021,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2021,False,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2021,False,Enero,1,Aragón,Número de conatos (<1 Ha),2.0
+2021,False,Enero,1,Huesca,Número de conatos (<1 Ha),1.0
+2021,False,Enero,1,Teruel,Número de conatos (<1 Ha),1.0
+2021,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),0.0
+2021,False,Febrero,2,Aragón,Número de conatos (<1 Ha),29.0
+2021,False,Febrero,2,Huesca,Número de conatos (<1 Ha),12.0
+2021,False,Febrero,2,Teruel,Número de conatos (<1 Ha),9.0
+2021,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),8.0
+2021,False,Marzo,3,Aragón,Número de conatos (<1 Ha),51.0
+2021,False,Marzo,3,Huesca,Número de conatos (<1 Ha),22.0
+2021,False,Marzo,3,Teruel,Número de conatos (<1 Ha),3.0
+2021,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),26.0
+2021,False,Abril,4,Aragón,Número de conatos (<1 Ha),24.0
+2021,False,Abril,4,Huesca,Número de conatos (<1 Ha),9.0
+2021,False,Abril,4,Teruel,Número de conatos (<1 Ha),3.0
+2021,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),12.0
+2021,False,Mayo,5,Aragón,Número de conatos (<1 Ha),35.0
+2021,False,Mayo,5,Huesca,Número de conatos (<1 Ha),17.0
+2021,False,Mayo,5,Teruel,Número de conatos (<1 Ha),6.0
+2021,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),12.0
+2021,False,Junio,6,Aragón,Número de conatos (<1 Ha),29.0
+2021,False,Junio,6,Huesca,Número de conatos (<1 Ha),9.0
+2021,False,Junio,6,Teruel,Número de conatos (<1 Ha),7.0
+2021,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),13.0
+2021,False,Julio,7,Aragón,Número de conatos (<1 Ha),42.0
+2021,False,Julio,7,Huesca,Número de conatos (<1 Ha),22.0
+2021,False,Julio,7,Teruel,Número de conatos (<1 Ha),9.0
+2021,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),11.0
+2021,False,Agosto,8,Aragón,Número de conatos (<1 Ha),52.0
+2021,False,Agosto,8,Huesca,Número de conatos (<1 Ha),16.0
+2021,False,Agosto,8,Teruel,Número de conatos (<1 Ha),23.0
+2021,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),13.0
+2021,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),20.0
+2021,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),11.0
+2021,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),3.0
+2021,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),6.0
+2021,False,Octubre,10,Aragón,Número de conatos (<1 Ha),2.0
+2021,False,Octubre,10,Huesca,Número de conatos (<1 Ha),1.0
+2021,False,Octubre,10,Teruel,Número de conatos (<1 Ha),0.0
+2021,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),1.0
+2021,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),8.0
+2021,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),5.0
+2021,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2021,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),3.0
+2021,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),3.0
+2021,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),3.0
+2021,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2021,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),0.0
+2021,False,Enero,1,Aragón,Número de incendios (>= 1 ha),4.0
+2021,False,Enero,1,Huesca,Número de incendios (>= 1 ha),1.0
+2021,False,Enero,1,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),3.0
+2021,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),9.0
+2021,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),1.0
+2021,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),1.0
+2021,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),7.0
+2021,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),22.0
+2021,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),6.0
+2021,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),4.0
+2021,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),12.0
+2021,False,Abril,4,Aragón,Número de incendios (>= 1 ha),8.0
+2021,False,Abril,4,Huesca,Número de incendios (>= 1 ha),2.0
+2021,False,Abril,4,Teruel,Número de incendios (>= 1 ha),1.0
+2021,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),5.0
+2021,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),14.0
+2021,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),3.0
+2021,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),11.0
+2021,False,Junio,6,Aragón,Número de incendios (>= 1 ha),9.0
+2021,False,Junio,6,Huesca,Número de incendios (>= 1 ha),5.0
+2021,False,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),4.0
+2021,False,Julio,7,Aragón,Número de incendios (>= 1 ha),15.0
+2021,False,Julio,7,Huesca,Número de incendios (>= 1 ha),7.0
+2021,False,Julio,7,Teruel,Número de incendios (>= 1 ha),2.0
+2021,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),6.0
+2021,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),9.0
+2021,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),3.0
+2021,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),2.0
+2021,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),4.0
+2021,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),2.0
+2021,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),1.0
+2021,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),1.0
+2021,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),1.0
+2021,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),1.0
+2021,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),0.0
+2021,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2021,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2021,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2021,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),2.0
+2021,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),1.0
+2021,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2021,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),1.0
+2021,False,Enero,1,Aragón,Superficie forestal afectada total (Has),11.14
+2021,False,Enero,1,Huesca,Superficie forestal afectada total (Has),1.63
+2021,False,Enero,1,Teruel,Superficie forestal afectada total (Has),0.84
+2021,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),8.67
+2021,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),52.20999999999999
+2021,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),2.84
+2021,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),7.21
+2021,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),42.16
+2021,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),80.69
+2021,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),33.64
+2021,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),11.99
+2021,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),35.06
+2021,False,Abril,4,Aragón,Superficie forestal afectada total (Has),47.67
+2021,False,Abril,4,Huesca,Superficie forestal afectada total (Has),27.83
+2021,False,Abril,4,Teruel,Superficie forestal afectada total (Has),1.7
+2021,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),18.14
+2021,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),46.07
+2021,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),8.03
+2021,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),0.55
+2021,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),37.49
+2021,False,Junio,6,Aragón,Superficie forestal afectada total (Has),55.04
+2021,False,Junio,6,Huesca,Superficie forestal afectada total (Has),45.79
+2021,False,Junio,6,Teruel,Superficie forestal afectada total (Has),0.76
+2021,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),8.49
+2021,False,Julio,7,Aragón,Superficie forestal afectada total (Has),208.22
+2021,False,Julio,7,Huesca,Superficie forestal afectada total (Has),177.48
+2021,False,Julio,7,Teruel,Superficie forestal afectada total (Has),14.55
+2021,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),16.19
+2021,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),46.61
+2021,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),22.72
+2021,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),4.3
+2021,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),19.59
+2021,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),6.83
+2021,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),4.24
+2021,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.05
+2021,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),2.540000000000001
+2021,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),6.09
+2021,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),6.06
+2021,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.0
+2021,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),0.03
+2021,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),2.13
+2021,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.7
+2021,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2021,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),1.43
+2021,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),11.0
+2021,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),1.64
+2021,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2021,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),9.36
+2021,False,Enero,1,Aragón,Superficie arbolada (Has),1.37
+2021,False,Enero,1,Huesca,Superficie arbolada (Has),0.03
+2021,False,Enero,1,Teruel,Superficie arbolada (Has),0.84
+2021,False,Enero,1,Zaragoza,Superficie arbolada (Has),0.5
+2021,False,Febrero,2,Aragón,Superficie arbolada (Has),5.02
+2021,False,Febrero,2,Huesca,Superficie arbolada (Has),1.01
+2021,False,Febrero,2,Teruel,Superficie arbolada (Has),4.01
+2021,False,Febrero,2,Zaragoza,Superficie arbolada (Has),0.0
+2021,False,Marzo,3,Aragón,Superficie arbolada (Has),20.59
+2021,False,Marzo,3,Huesca,Superficie arbolada (Has),5.92
+2021,False,Marzo,3,Teruel,Superficie arbolada (Has),7.61
+2021,False,Marzo,3,Zaragoza,Superficie arbolada (Has),7.06
+2021,False,Abril,4,Aragón,Superficie arbolada (Has),21.03
+2021,False,Abril,4,Huesca,Superficie arbolada (Has),14.51
+2021,False,Abril,4,Teruel,Superficie arbolada (Has),0.42
+2021,False,Abril,4,Zaragoza,Superficie arbolada (Has),6.1
+2021,False,Mayo,5,Aragón,Superficie arbolada (Has),21.15
+2021,False,Mayo,5,Huesca,Superficie arbolada (Has),6.35
+2021,False,Mayo,5,Teruel,Superficie arbolada (Has),0.38
+2021,False,Mayo,5,Zaragoza,Superficie arbolada (Has),14.42
+2021,False,Junio,6,Aragón,Superficie arbolada (Has),29.63
+2021,False,Junio,6,Huesca,Superficie arbolada (Has),26.91
+2021,False,Junio,6,Teruel,Superficie arbolada (Has),0.68
+2021,False,Junio,6,Zaragoza,Superficie arbolada (Has),2.04
+2021,False,Julio,7,Aragón,Superficie arbolada (Has),65.56
+2021,False,Julio,7,Huesca,Superficie arbolada (Has),56.45
+2021,False,Julio,7,Teruel,Superficie arbolada (Has),6.11
+2021,False,Julio,7,Zaragoza,Superficie arbolada (Has),3.0
+2021,False,Agosto,8,Aragón,Superficie arbolada (Has),31.81
+2021,False,Agosto,8,Huesca,Superficie arbolada (Has),19.34
+2021,False,Agosto,8,Teruel,Superficie arbolada (Has),1.91
+2021,False,Agosto,8,Zaragoza,Superficie arbolada (Has),10.56
+2021,False,Septiembre,9,Aragón,Superficie arbolada (Has),0.97
+2021,False,Septiembre,9,Huesca,Superficie arbolada (Has),0.28
+2021,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.05
+2021,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),0.64
+2021,False,Octubre,10,Aragón,Superficie arbolada (Has),6.06
+2021,False,Octubre,10,Huesca,Superficie arbolada (Has),6.06
+2021,False,Octubre,10,Teruel,Superficie arbolada (Has),0.0
+2021,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.0
+2021,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.32
+2021,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.16
+2021,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2021,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.16
+2021,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.0
+2021,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2021,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2021,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.0
+2021,False,Enero,1,Aragón,Superficie no arbolada (Has),9.77
+2021,False,Enero,1,Huesca,Superficie no arbolada (Has),1.6
+2021,False,Enero,1,Teruel,Superficie no arbolada (Has),0.0
+2021,False,Enero,1,Zaragoza,Superficie no arbolada (Has),8.17
+2021,False,Febrero,2,Aragón,Superficie no arbolada (Has),47.19
+2021,False,Febrero,2,Huesca,Superficie no arbolada (Has),1.83
+2021,False,Febrero,2,Teruel,Superficie no arbolada (Has),3.2
+2021,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),42.16
+2021,False,Marzo,3,Aragón,Superficie no arbolada (Has),60.10000000000001
+2021,False,Marzo,3,Huesca,Superficie no arbolada (Has),27.72
+2021,False,Marzo,3,Teruel,Superficie no arbolada (Has),4.38
+2021,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),28.0
+2021,False,Abril,4,Aragón,Superficie no arbolada (Has),26.64
+2021,False,Abril,4,Huesca,Superficie no arbolada (Has),13.32
+2021,False,Abril,4,Teruel,Superficie no arbolada (Has),1.28
+2021,False,Abril,4,Zaragoza,Superficie no arbolada (Has),12.04
+2021,False,Mayo,5,Aragón,Superficie no arbolada (Has),24.92
+2021,False,Mayo,5,Huesca,Superficie no arbolada (Has),1.68
+2021,False,Mayo,5,Teruel,Superficie no arbolada (Has),0.17
+2021,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),23.07
+2021,False,Junio,6,Aragón,Superficie no arbolada (Has),25.41
+2021,False,Junio,6,Huesca,Superficie no arbolada (Has),18.88
+2021,False,Junio,6,Teruel,Superficie no arbolada (Has),0.08
+2021,False,Junio,6,Zaragoza,Superficie no arbolada (Has),6.45
+2021,False,Julio,7,Aragón,Superficie no arbolada (Has),142.66
+2021,False,Julio,7,Huesca,Superficie no arbolada (Has),121.03
+2021,False,Julio,7,Teruel,Superficie no arbolada (Has),8.440000000000001
+2021,False,Julio,7,Zaragoza,Superficie no arbolada (Has),13.19
+2021,False,Agosto,8,Aragón,Superficie no arbolada (Has),14.8
+2021,False,Agosto,8,Huesca,Superficie no arbolada (Has),3.380000000000003
+2021,False,Agosto,8,Teruel,Superficie no arbolada (Has),2.39
+2021,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),9.030000000000001
+2021,False,Septiembre,9,Aragón,Superficie no arbolada (Has),5.860000000000001
+2021,False,Septiembre,9,Huesca,Superficie no arbolada (Has),3.96
+2021,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.0
+2021,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),1.9
+2021,False,Octubre,10,Aragón,Superficie no arbolada (Has),0.03
+2021,False,Octubre,10,Huesca,Superficie no arbolada (Has),0.0
+2021,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2021,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),0.03
+2021,False,Noviembre,11,Aragón,Superficie no arbolada (Has),1.81
+2021,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.54
+2021,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2021,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),1.27
+2021,False,Diciembre,12,Aragón,Superficie no arbolada (Has),11.0
+2021,False,Diciembre,12,Huesca,Superficie no arbolada (Has),1.64
+2021,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2021,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),9.36
+2020,False,Enero,1,Aragón,Número de siniestros,8.0
+2020,False,Enero,1,Huesca,Número de siniestros,3.0
+2020,False,Enero,1,Teruel,Número de siniestros,1.0
+2020,False,Enero,1,Zaragoza,Número de siniestros,4.0
+2020,False,Febrero,2,Aragón,Número de siniestros,16.0
+2020,False,Febrero,2,Huesca,Número de siniestros,5.0
+2020,False,Febrero,2,Teruel,Número de siniestros,3.0
+2020,False,Febrero,2,Zaragoza,Número de siniestros,8.0
+2020,False,Marzo,3,Aragón,Número de siniestros,28.0
+2020,False,Marzo,3,Huesca,Número de siniestros,4.0
+2020,False,Marzo,3,Teruel,Número de siniestros,8.0
+2020,False,Marzo,3,Zaragoza,Número de siniestros,16.0
+2020,False,Abril,4,Aragón,Número de siniestros,2.0
+2020,False,Abril,4,Huesca,Número de siniestros,1.0
+2020,False,Abril,4,Teruel,Número de siniestros,0.0
+2020,False,Abril,4,Zaragoza,Número de siniestros,1.0
+2020,False,Mayo,5,Aragón,Número de siniestros,18.0
+2020,False,Mayo,5,Huesca,Número de siniestros,9.0
+2020,False,Mayo,5,Teruel,Número de siniestros,5.0
+2020,False,Mayo,5,Zaragoza,Número de siniestros,4.0
+2020,False,Junio,6,Aragón,Número de siniestros,18.0
+2020,False,Junio,6,Huesca,Número de siniestros,5.0
+2020,False,Junio,6,Teruel,Número de siniestros,5.0
+2020,False,Junio,6,Zaragoza,Número de siniestros,8.0
+2020,False,Julio,7,Aragón,Número de siniestros,63.0
+2020,False,Julio,7,Huesca,Número de siniestros,19.0
+2020,False,Julio,7,Teruel,Número de siniestros,10.0
+2020,False,Julio,7,Zaragoza,Número de siniestros,34.0
+2020,False,Agosto,8,Aragón,Número de siniestros,52.0
+2020,False,Agosto,8,Huesca,Número de siniestros,20.0
+2020,False,Agosto,8,Teruel,Número de siniestros,14.0
+2020,False,Agosto,8,Zaragoza,Número de siniestros,18.0
+2020,False,Septiembre,9,Aragón,Número de siniestros,29.0
+2020,False,Septiembre,9,Huesca,Número de siniestros,11.0
+2020,False,Septiembre,9,Teruel,Número de siniestros,5.0
+2020,False,Septiembre,9,Zaragoza,Número de siniestros,13.0
+2020,False,Octubre,10,Aragón,Número de siniestros,25.0
+2020,False,Octubre,10,Huesca,Número de siniestros,6.0
+2020,False,Octubre,10,Teruel,Número de siniestros,9.0
+2020,False,Octubre,10,Zaragoza,Número de siniestros,10.0
+2020,False,Noviembre,11,Aragón,Número de siniestros,13.0
+2020,False,Noviembre,11,Huesca,Número de siniestros,7.0
+2020,False,Noviembre,11,Teruel,Número de siniestros,2.0
+2020,False,Noviembre,11,Zaragoza,Número de siniestros,4.0
+2020,False,Diciembre,12,Aragón,Número de siniestros,4.0
+2020,False,Diciembre,12,Huesca,Número de siniestros,2.0
+2020,False,Diciembre,12,Teruel,Número de siniestros,1.0
+2020,False,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2020,False,Enero,1,Aragón,Número de conatos (<1 Ha),7.0
+2020,False,Enero,1,Huesca,Número de conatos (<1 Ha),2.0
+2020,False,Enero,1,Teruel,Número de conatos (<1 Ha),1.0
+2020,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),4.0
+2020,False,Febrero,2,Aragón,Número de conatos (<1 Ha),9.0
+2020,False,Febrero,2,Huesca,Número de conatos (<1 Ha),4.0
+2020,False,Febrero,2,Teruel,Número de conatos (<1 Ha),2.0
+2020,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),3.0
+2020,False,Marzo,3,Aragón,Número de conatos (<1 Ha),27.0
+2020,False,Marzo,3,Huesca,Número de conatos (<1 Ha),4.0
+2020,False,Marzo,3,Teruel,Número de conatos (<1 Ha),8.0
+2020,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),15.0
+2020,False,Abril,4,Aragón,Número de conatos (<1 Ha),2.0
+2020,False,Abril,4,Huesca,Número de conatos (<1 Ha),1.0
+2020,False,Abril,4,Teruel,Número de conatos (<1 Ha),0.0
+2020,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),1.0
+2020,False,Mayo,5,Aragón,Número de conatos (<1 Ha),16.0
+2020,False,Mayo,5,Huesca,Número de conatos (<1 Ha),8.0
+2020,False,Mayo,5,Teruel,Número de conatos (<1 Ha),5.0
+2020,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),3.0
+2020,False,Junio,6,Aragón,Número de conatos (<1 Ha),13.0
+2020,False,Junio,6,Huesca,Número de conatos (<1 Ha),3.0
+2020,False,Junio,6,Teruel,Número de conatos (<1 Ha),5.0
+2020,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),5.0
+2020,False,Julio,7,Aragón,Número de conatos (<1 Ha),45.0
+2020,False,Julio,7,Huesca,Número de conatos (<1 Ha),13.0
+2020,False,Julio,7,Teruel,Número de conatos (<1 Ha),9.0
+2020,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),23.0
+2020,False,Agosto,8,Aragón,Número de conatos (<1 Ha),44.0
+2020,False,Agosto,8,Huesca,Número de conatos (<1 Ha),19.0
+2020,False,Agosto,8,Teruel,Número de conatos (<1 Ha),14.0
+2020,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),11.0
+2020,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),22.0
+2020,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),9.0
+2020,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),4.0
+2020,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),9.0
+2020,False,Octubre,10,Aragón,Número de conatos (<1 Ha),20.0
+2020,False,Octubre,10,Huesca,Número de conatos (<1 Ha),4.0
+2020,False,Octubre,10,Teruel,Número de conatos (<1 Ha),8.0
+2020,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),8.0
+2020,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),10.0
+2020,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),6.0
+2020,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),2.0
+2020,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),2.0
+2020,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),4.0
+2020,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),2.0
+2020,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),1.0
+2020,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),1.0
+2020,False,Enero,1,Aragón,Número de incendios (>= 1 ha),1.0
+2020,False,Enero,1,Huesca,Número de incendios (>= 1 ha),1.0
+2020,False,Enero,1,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),0.0
+2020,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),7.0
+2020,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),1.0
+2020,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),1.0
+2020,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),5.0
+2020,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),1.0
+2020,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),0.0
+2020,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),1.0
+2020,False,Abril,4,Aragón,Número de incendios (>= 1 ha),0.0
+2020,False,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2020,False,Abril,4,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),0.0
+2020,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),2.0
+2020,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),1.0
+2020,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),1.0
+2020,False,Junio,6,Aragón,Número de incendios (>= 1 ha),5.0
+2020,False,Junio,6,Huesca,Número de incendios (>= 1 ha),2.0
+2020,False,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),3.0
+2020,False,Julio,7,Aragón,Número de incendios (>= 1 ha),18.0
+2020,False,Julio,7,Huesca,Número de incendios (>= 1 ha),6.0
+2020,False,Julio,7,Teruel,Número de incendios (>= 1 ha),1.0
+2020,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),11.0
+2020,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),8.0
+2020,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),1.0
+2020,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),7.0
+2020,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),7.0
+2020,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),2.0
+2020,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),1.0
+2020,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),4.0
+2020,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),5.0
+2020,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),2.0
+2020,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),1.0
+2020,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),2.0
+2020,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),3.0
+2020,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),1.0
+2020,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),2.0
+2020,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2020,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2020,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2020,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2020,False,Enero,1,Aragón,Superficie forestal afectada total (Has),2.03
+2020,False,Enero,1,Huesca,Superficie forestal afectada total (Has),1.7
+2020,False,Enero,1,Teruel,Superficie forestal afectada total (Has),0.01
+2020,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),0.32
+2020,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),19.19
+2020,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),1.64
+2020,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),2.08
+2020,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),15.47
+2020,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),4.99
+2020,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),0.27
+2020,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),0.96
+2020,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),3.76
+2020,False,Abril,4,Aragón,Superficie forestal afectada total (Has),0.48
+2020,False,Abril,4,Huesca,Superficie forestal afectada total (Has),0.06
+2020,False,Abril,4,Teruel,Superficie forestal afectada total (Has),0.0
+2020,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),0.42
+2020,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),44.71
+2020,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),31.64
+2020,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),0.74
+2020,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),12.33
+2020,False,Junio,6,Aragón,Superficie forestal afectada total (Has),13.81
+2020,False,Junio,6,Huesca,Superficie forestal afectada total (Has),2.7
+2020,False,Junio,6,Teruel,Superficie forestal afectada total (Has),0.06
+2020,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),11.05
+2020,False,Julio,7,Aragón,Superficie forestal afectada total (Has),157.46
+2020,False,Julio,7,Huesca,Superficie forestal afectada total (Has),22.61
+2020,False,Julio,7,Teruel,Superficie forestal afectada total (Has),2.3
+2020,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),132.55
+2020,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),44.09
+2020,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),5.45
+2020,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),1.31
+2020,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),37.33
+2020,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),29.02
+2020,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),9.74
+2020,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),2.17
+2020,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),17.11
+2020,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),11.72
+2020,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),3.64
+2020,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),2.87
+2020,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),5.21
+2020,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),7.46
+2020,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),2.14
+2020,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.57
+2020,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),4.75
+2020,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),1.22
+2020,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.42
+2020,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.12
+2020,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.68
+2020,False,Enero,1,Aragón,Superficie arbolada (Has),0.05
+2020,False,Enero,1,Huesca,Superficie arbolada (Has),0.01
+2020,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2020,False,Enero,1,Zaragoza,Superficie arbolada (Has),0.04
+2020,False,Febrero,2,Aragón,Superficie arbolada (Has),0.91
+2020,False,Febrero,2,Huesca,Superficie arbolada (Has),0.0
+2020,False,Febrero,2,Teruel,Superficie arbolada (Has),0.0
+2020,False,Febrero,2,Zaragoza,Superficie arbolada (Has),0.91
+2020,False,Marzo,3,Aragón,Superficie arbolada (Has),1.14
+2020,False,Marzo,3,Huesca,Superficie arbolada (Has),0.03
+2020,False,Marzo,3,Teruel,Superficie arbolada (Has),0.37
+2020,False,Marzo,3,Zaragoza,Superficie arbolada (Has),0.74
+2020,False,Abril,4,Aragón,Superficie arbolada (Has),0.0
+2020,False,Abril,4,Huesca,Superficie arbolada (Has),0.0
+2020,False,Abril,4,Teruel,Superficie arbolada (Has),0.0
+2020,False,Abril,4,Zaragoza,Superficie arbolada (Has),0.0
+2020,False,Mayo,5,Aragón,Superficie arbolada (Has),42.66
+2020,False,Mayo,5,Huesca,Superficie arbolada (Has),29.75
+2020,False,Mayo,5,Teruel,Superficie arbolada (Has),0.65
+2020,False,Mayo,5,Zaragoza,Superficie arbolada (Has),12.26
+2020,False,Junio,6,Aragón,Superficie arbolada (Has),0.29
+2020,False,Junio,6,Huesca,Superficie arbolada (Has),0.12
+2020,False,Junio,6,Teruel,Superficie arbolada (Has),0.04
+2020,False,Junio,6,Zaragoza,Superficie arbolada (Has),0.13
+2020,False,Julio,7,Aragón,Superficie arbolada (Has),46.41
+2020,False,Julio,7,Huesca,Superficie arbolada (Has),7.25
+2020,False,Julio,7,Teruel,Superficie arbolada (Has),0.72
+2020,False,Julio,7,Zaragoza,Superficie arbolada (Has),38.44
+2020,False,Agosto,8,Aragón,Superficie arbolada (Has),5.1
+2020,False,Agosto,8,Huesca,Superficie arbolada (Has),2.57
+2020,False,Agosto,8,Teruel,Superficie arbolada (Has),0.87
+2020,False,Agosto,8,Zaragoza,Superficie arbolada (Has),1.66
+2020,False,Septiembre,9,Aragón,Superficie arbolada (Has),11.31
+2020,False,Septiembre,9,Huesca,Superficie arbolada (Has),0.1
+2020,False,Septiembre,9,Teruel,Superficie arbolada (Has),1.67
+2020,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),9.540000000000001
+2020,False,Octubre,10,Aragón,Superficie arbolada (Has),2.95
+2020,False,Octubre,10,Huesca,Superficie arbolada (Has),2.36
+2020,False,Octubre,10,Teruel,Superficie arbolada (Has),0.15
+2020,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.44
+2020,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.94
+2020,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.48
+2020,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.19
+2020,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.27
+2020,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.15
+2020,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.12
+2020,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.03
+2020,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.0
+2020,False,Enero,1,Aragón,Superficie no arbolada (Has),1.98
+2020,False,Enero,1,Huesca,Superficie no arbolada (Has),1.69
+2020,False,Enero,1,Teruel,Superficie no arbolada (Has),0.01
+2020,False,Enero,1,Zaragoza,Superficie no arbolada (Has),0.28
+2020,False,Febrero,2,Aragón,Superficie no arbolada (Has),18.28
+2020,False,Febrero,2,Huesca,Superficie no arbolada (Has),1.64
+2020,False,Febrero,2,Teruel,Superficie no arbolada (Has),2.08
+2020,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),14.56
+2020,False,Marzo,3,Aragón,Superficie no arbolada (Has),3.85
+2020,False,Marzo,3,Huesca,Superficie no arbolada (Has),0.24
+2020,False,Marzo,3,Teruel,Superficie no arbolada (Has),0.59
+2020,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),3.02
+2020,False,Abril,4,Aragón,Superficie no arbolada (Has),0.48
+2020,False,Abril,4,Huesca,Superficie no arbolada (Has),0.06
+2020,False,Abril,4,Teruel,Superficie no arbolada (Has),0.0
+2020,False,Abril,4,Zaragoza,Superficie no arbolada (Has),0.42
+2020,False,Mayo,5,Aragón,Superficie no arbolada (Has),2.050000000000001
+2020,False,Mayo,5,Huesca,Superficie no arbolada (Has),1.890000000000001
+2020,False,Mayo,5,Teruel,Superficie no arbolada (Has),0.09
+2020,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),0.07
+2020,False,Junio,6,Aragón,Superficie no arbolada (Has),13.52
+2020,False,Junio,6,Huesca,Superficie no arbolada (Has),2.58
+2020,False,Junio,6,Teruel,Superficie no arbolada (Has),0.02
+2020,False,Junio,6,Zaragoza,Superficie no arbolada (Has),10.92
+2020,False,Julio,7,Aragón,Superficie no arbolada (Has),111.05
+2020,False,Julio,7,Huesca,Superficie no arbolada (Has),15.36
+2020,False,Julio,7,Teruel,Superficie no arbolada (Has),1.58
+2020,False,Julio,7,Zaragoza,Superficie no arbolada (Has),94.10999999999999
+2020,False,Agosto,8,Aragón,Superficie no arbolada (Has),38.99
+2020,False,Agosto,8,Huesca,Superficie no arbolada (Has),2.88
+2020,False,Agosto,8,Teruel,Superficie no arbolada (Has),0.44
+2020,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),35.67
+2020,False,Septiembre,9,Aragón,Superficie no arbolada (Has),17.71
+2020,False,Septiembre,9,Huesca,Superficie no arbolada (Has),9.64
+2020,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.5
+2020,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),7.569999999999999
+2020,False,Octubre,10,Aragón,Superficie no arbolada (Has),8.77
+2020,False,Octubre,10,Huesca,Superficie no arbolada (Has),1.28
+2020,False,Octubre,10,Teruel,Superficie no arbolada (Has),2.72
+2020,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),4.77
+2020,False,Noviembre,11,Aragón,Superficie no arbolada (Has),6.520000000000001
+2020,False,Noviembre,11,Huesca,Superficie no arbolada (Has),1.66
+2020,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.38
+2020,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),4.48
+2020,False,Diciembre,12,Aragón,Superficie no arbolada (Has),1.07
+2020,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.3
+2020,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.09
+2020,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.68
+2019,False,Enero,1,Aragón,Número de siniestros,6.0
+2019,False,Enero,1,Huesca,Número de siniestros,3.0
+2019,False,Enero,1,Teruel,Número de siniestros,2.0
+2019,False,Enero,1,Zaragoza,Número de siniestros,1.0
+2019,False,Febrero,2,Aragón,Número de siniestros,51.0
+2019,False,Febrero,2,Huesca,Número de siniestros,13.0
+2019,False,Febrero,2,Teruel,Número de siniestros,8.0
+2019,False,Febrero,2,Zaragoza,Número de siniestros,30.0
+2019,False,Marzo,3,Aragón,Número de siniestros,63.0
+2019,False,Marzo,3,Huesca,Número de siniestros,19.0
+2019,False,Marzo,3,Teruel,Número de siniestros,10.0
+2019,False,Marzo,3,Zaragoza,Número de siniestros,34.0
+2019,False,Abril,4,Aragón,Número de siniestros,12.0
+2019,False,Abril,4,Huesca,Número de siniestros,6.0
+2019,False,Abril,4,Teruel,Número de siniestros,0.0
+2019,False,Abril,4,Zaragoza,Número de siniestros,6.0
+2019,False,Mayo,5,Aragón,Número de siniestros,45.0
+2019,False,Mayo,5,Huesca,Número de siniestros,13.0
+2019,False,Mayo,5,Teruel,Número de siniestros,6.0
+2019,False,Mayo,5,Zaragoza,Número de siniestros,26.0
+2019,False,Junio,6,Aragón,Número de siniestros,59.0
+2019,False,Junio,6,Huesca,Número de siniestros,20.0
+2019,False,Junio,6,Teruel,Número de siniestros,7.0
+2019,False,Junio,6,Zaragoza,Número de siniestros,32.0
+2019,False,Julio,7,Aragón,Número de siniestros,63.0
+2019,False,Julio,7,Huesca,Número de siniestros,16.0
+2019,False,Julio,7,Teruel,Número de siniestros,17.0
+2019,False,Julio,7,Zaragoza,Número de siniestros,30.0
+2019,False,Agosto,8,Aragón,Número de siniestros,39.0
+2019,False,Agosto,8,Huesca,Número de siniestros,13.0
+2019,False,Agosto,8,Teruel,Número de siniestros,13.0
+2019,False,Agosto,8,Zaragoza,Número de siniestros,13.0
+2019,False,Septiembre,9,Aragón,Número de siniestros,21.0
+2019,False,Septiembre,9,Huesca,Número de siniestros,8.0
+2019,False,Septiembre,9,Teruel,Número de siniestros,6.0
+2019,False,Septiembre,9,Zaragoza,Número de siniestros,7.0
+2019,False,Octubre,10,Aragón,Número de siniestros,14.0
+2019,False,Octubre,10,Huesca,Número de siniestros,6.0
+2019,False,Octubre,10,Teruel,Número de siniestros,0.0
+2019,False,Octubre,10,Zaragoza,Número de siniestros,8.0
+2019,False,Noviembre,11,Aragón,Número de siniestros,3.0
+2019,False,Noviembre,11,Huesca,Número de siniestros,1.0
+2019,False,Noviembre,11,Teruel,Número de siniestros,1.0
+2019,False,Noviembre,11,Zaragoza,Número de siniestros,1.0
+2019,False,Diciembre,12,Aragón,Número de siniestros,1.0
+2019,False,Diciembre,12,Huesca,Número de siniestros,0.0
+2019,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2019,False,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2019,False,Enero,1,Aragón,Número de conatos (<1 Ha),5.0
+2019,False,Enero,1,Huesca,Número de conatos (<1 Ha),2.0
+2019,False,Enero,1,Teruel,Número de conatos (<1 Ha),2.0
+2019,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),1.0
+2019,False,Febrero,2,Aragón,Número de conatos (<1 Ha),37.0
+2019,False,Febrero,2,Huesca,Número de conatos (<1 Ha),12.0
+2019,False,Febrero,2,Teruel,Número de conatos (<1 Ha),4.0
+2019,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),21.0
+2019,False,Marzo,3,Aragón,Número de conatos (<1 Ha),49.0
+2019,False,Marzo,3,Huesca,Número de conatos (<1 Ha),17.0
+2019,False,Marzo,3,Teruel,Número de conatos (<1 Ha),8.0
+2019,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),24.0
+2019,False,Abril,4,Aragón,Número de conatos (<1 Ha),11.0
+2019,False,Abril,4,Huesca,Número de conatos (<1 Ha),5.0
+2019,False,Abril,4,Teruel,Número de conatos (<1 Ha),0.0
+2019,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),6.0
+2019,False,Mayo,5,Aragón,Número de conatos (<1 Ha),39.0
+2019,False,Mayo,5,Huesca,Número de conatos (<1 Ha),12.0
+2019,False,Mayo,5,Teruel,Número de conatos (<1 Ha),5.0
+2019,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),22.0
+2019,False,Junio,6,Aragón,Número de conatos (<1 Ha),41.0
+2019,False,Junio,6,Huesca,Número de conatos (<1 Ha),14.0
+2019,False,Junio,6,Teruel,Número de conatos (<1 Ha),7.0
+2019,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),20.0
+2019,False,Julio,7,Aragón,Número de conatos (<1 Ha),48.0
+2019,False,Julio,7,Huesca,Número de conatos (<1 Ha),8.0
+2019,False,Julio,7,Teruel,Número de conatos (<1 Ha),17.0
+2019,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),23.0
+2019,False,Agosto,8,Aragón,Número de conatos (<1 Ha),35.0
+2019,False,Agosto,8,Huesca,Número de conatos (<1 Ha),10.0
+2019,False,Agosto,8,Teruel,Número de conatos (<1 Ha),13.0
+2019,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),12.0
+2019,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),18.0
+2019,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),7.0
+2019,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),6.0
+2019,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),5.0
+2019,False,Octubre,10,Aragón,Número de conatos (<1 Ha),9.0
+2019,False,Octubre,10,Huesca,Número de conatos (<1 Ha),4.0
+2019,False,Octubre,10,Teruel,Número de conatos (<1 Ha),0.0
+2019,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),5.0
+2019,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),3.0
+2019,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),1.0
+2019,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),1.0
+2019,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),1.0
+2019,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),1.0
+2019,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),0.0
+2019,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2019,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),1.0
+2019,False,Enero,1,Aragón,Número de incendios (>= 1 ha),1.0
+2019,False,Enero,1,Huesca,Número de incendios (>= 1 ha),1.0
+2019,False,Enero,1,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),0.0
+2019,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),14.0
+2019,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),1.0
+2019,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),4.0
+2019,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),9.0
+2019,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),14.0
+2019,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),2.0
+2019,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),2.0
+2019,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),10.0
+2019,False,Abril,4,Aragón,Número de incendios (>= 1 ha),1.0
+2019,False,Abril,4,Huesca,Número de incendios (>= 1 ha),1.0
+2019,False,Abril,4,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),0.0
+2019,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),6.0
+2019,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),1.0
+2019,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),1.0
+2019,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),4.0
+2019,False,Junio,6,Aragón,Número de incendios (>= 1 ha),18.0
+2019,False,Junio,6,Huesca,Número de incendios (>= 1 ha),6.0
+2019,False,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),12.0
+2019,False,Julio,7,Aragón,Número de incendios (>= 1 ha),15.0
+2019,False,Julio,7,Huesca,Número de incendios (>= 1 ha),8.0
+2019,False,Julio,7,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),7.0
+2019,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),4.0
+2019,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),3.0
+2019,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),1.0
+2019,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),3.0
+2019,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),1.0
+2019,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),2.0
+2019,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),5.0
+2019,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),2.0
+2019,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),3.0
+2019,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2019,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2019,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2019,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2019,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2019,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2019,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2019,False,Enero,1,Aragón,Superficie forestal afectada total (Has),3.94
+2019,False,Enero,1,Huesca,Superficie forestal afectada total (Has),3.65
+2019,False,Enero,1,Teruel,Superficie forestal afectada total (Has),0.05
+2019,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),0.24
+2019,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),59.2
+2019,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),7.26
+2019,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),16.23
+2019,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),35.71
+2019,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),46.69
+2019,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),7.46
+2019,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),11.78
+2019,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),27.45
+2019,False,Abril,4,Aragón,Superficie forestal afectada total (Has),4.46
+2019,False,Abril,4,Huesca,Superficie forestal afectada total (Has),3.06
+2019,False,Abril,4,Teruel,Superficie forestal afectada total (Has),0.0
+2019,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),1.4
+2019,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),21.84
+2019,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),3.35
+2019,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),4.3
+2019,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),14.19
+2019,False,Junio,6,Aragón,Superficie forestal afectada total (Has),397.65
+2019,False,Junio,6,Huesca,Superficie forestal afectada total (Has),72.17
+2019,False,Junio,6,Teruel,Superficie forestal afectada total (Has),1.34
+2019,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),324.14
+2019,False,Julio,7,Aragón,Superficie forestal afectada total (Has),763.57
+2019,False,Julio,7,Huesca,Superficie forestal afectada total (Has),154.62
+2019,False,Julio,7,Teruel,Superficie forestal afectada total (Has),1.46
+2019,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),607.49
+2019,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),24.28
+2019,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),11.52
+2019,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),1.96
+2019,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),10.8
+2019,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),18.31
+2019,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),2.56
+2019,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.26
+2019,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),15.49
+2019,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),20.41
+2019,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),6.01
+2019,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.0
+2019,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),14.4
+2019,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),0.17
+2019,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.02
+2019,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.01
+2019,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),0.14
+2019,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),0.02
+2019,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.0
+2019,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2019,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.02
+2019,False,Enero,1,Aragón,Superficie arbolada (Has),1.1
+2019,False,Enero,1,Huesca,Superficie arbolada (Has),1.0
+2019,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2019,False,Enero,1,Zaragoza,Superficie arbolada (Has),0.1
+2019,False,Febrero,2,Aragón,Superficie arbolada (Has),5.619999999999999
+2019,False,Febrero,2,Huesca,Superficie arbolada (Has),0.66
+2019,False,Febrero,2,Teruel,Superficie arbolada (Has),1.16
+2019,False,Febrero,2,Zaragoza,Superficie arbolada (Has),3.8
+2019,False,Marzo,3,Aragón,Superficie arbolada (Has),4.380000000000001
+2019,False,Marzo,3,Huesca,Superficie arbolada (Has),2.08
+2019,False,Marzo,3,Teruel,Superficie arbolada (Has),0.95
+2019,False,Marzo,3,Zaragoza,Superficie arbolada (Has),1.35
+2019,False,Abril,4,Aragón,Superficie arbolada (Has),1.18
+2019,False,Abril,4,Huesca,Superficie arbolada (Has),1.09
+2019,False,Abril,4,Teruel,Superficie arbolada (Has),0.0
+2019,False,Abril,4,Zaragoza,Superficie arbolada (Has),0.09
+2019,False,Mayo,5,Aragón,Superficie arbolada (Has),9.2
+2019,False,Mayo,5,Huesca,Superficie arbolada (Has),1.02
+2019,False,Mayo,5,Teruel,Superficie arbolada (Has),3.79
+2019,False,Mayo,5,Zaragoza,Superficie arbolada (Has),4.39
+2019,False,Junio,6,Aragón,Superficie arbolada (Has),59.71
+2019,False,Junio,6,Huesca,Superficie arbolada (Has),26.99
+2019,False,Junio,6,Teruel,Superficie arbolada (Has),0.05
+2019,False,Junio,6,Zaragoza,Superficie arbolada (Has),32.67
+2019,False,Julio,7,Aragón,Superficie arbolada (Has),475.42
+2019,False,Julio,7,Huesca,Superficie arbolada (Has),119.88
+2019,False,Julio,7,Teruel,Superficie arbolada (Has),0.47
+2019,False,Julio,7,Zaragoza,Superficie arbolada (Has),355.07
+2019,False,Agosto,8,Aragón,Superficie arbolada (Has),1.86
+2019,False,Agosto,8,Huesca,Superficie arbolada (Has),0.3
+2019,False,Agosto,8,Teruel,Superficie arbolada (Has),0.4
+2019,False,Agosto,8,Zaragoza,Superficie arbolada (Has),1.16
+2019,False,Septiembre,9,Aragón,Superficie arbolada (Has),13.08
+2019,False,Septiembre,9,Huesca,Superficie arbolada (Has),1.3
+2019,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.19
+2019,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),11.59
+2019,False,Octubre,10,Aragón,Superficie arbolada (Has),1.25
+2019,False,Octubre,10,Huesca,Superficie arbolada (Has),1.21
+2019,False,Octubre,10,Teruel,Superficie arbolada (Has),0.0
+2019,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.04
+2019,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2019,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2019,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2019,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2019,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.0
+2019,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2019,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2019,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.0
+2019,False,Enero,1,Aragón,Superficie no arbolada (Has),2.84
+2019,False,Enero,1,Huesca,Superficie no arbolada (Has),2.65
+2019,False,Enero,1,Teruel,Superficie no arbolada (Has),0.05
+2019,False,Enero,1,Zaragoza,Superficie no arbolada (Has),0.14
+2019,False,Febrero,2,Aragón,Superficie no arbolada (Has),53.58
+2019,False,Febrero,2,Huesca,Superficie no arbolada (Has),6.6
+2019,False,Febrero,2,Teruel,Superficie no arbolada (Has),15.07
+2019,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),31.91
+2019,False,Marzo,3,Aragón,Superficie no arbolada (Has),42.31
+2019,False,Marzo,3,Huesca,Superficie no arbolada (Has),5.38
+2019,False,Marzo,3,Teruel,Superficie no arbolada (Has),10.83
+2019,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),26.1
+2019,False,Abril,4,Aragón,Superficie no arbolada (Has),3.28
+2019,False,Abril,4,Huesca,Superficie no arbolada (Has),1.97
+2019,False,Abril,4,Teruel,Superficie no arbolada (Has),0.0
+2019,False,Abril,4,Zaragoza,Superficie no arbolada (Has),1.31
+2019,False,Mayo,5,Aragón,Superficie no arbolada (Has),12.64
+2019,False,Mayo,5,Huesca,Superficie no arbolada (Has),2.33
+2019,False,Mayo,5,Teruel,Superficie no arbolada (Has),0.51
+2019,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),9.8
+2019,False,Junio,6,Aragón,Superficie no arbolada (Has),337.94
+2019,False,Junio,6,Huesca,Superficie no arbolada (Has),45.18000000000001
+2019,False,Junio,6,Teruel,Superficie no arbolada (Has),1.29
+2019,False,Junio,6,Zaragoza,Superficie no arbolada (Has),291.47
+2019,False,Julio,7,Aragón,Superficie no arbolada (Has),288.15
+2019,False,Julio,7,Huesca,Superficie no arbolada (Has),34.74000000000001
+2019,False,Julio,7,Teruel,Superficie no arbolada (Has),0.99
+2019,False,Julio,7,Zaragoza,Superficie no arbolada (Has),252.42
+2019,False,Agosto,8,Aragón,Superficie no arbolada (Has),22.42
+2019,False,Agosto,8,Huesca,Superficie no arbolada (Has),11.22
+2019,False,Agosto,8,Teruel,Superficie no arbolada (Has),1.56
+2019,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),9.64
+2019,False,Septiembre,9,Aragón,Superficie no arbolada (Has),5.23
+2019,False,Septiembre,9,Huesca,Superficie no arbolada (Has),1.26
+2019,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.07
+2019,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),3.9
+2019,False,Octubre,10,Aragón,Superficie no arbolada (Has),19.16
+2019,False,Octubre,10,Huesca,Superficie no arbolada (Has),4.8
+2019,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2019,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),14.36
+2019,False,Noviembre,11,Aragón,Superficie no arbolada (Has),0.17
+2019,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.02
+2019,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.01
+2019,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),0.14
+2019,False,Diciembre,12,Aragón,Superficie no arbolada (Has),0.02
+2019,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.0
+2019,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2019,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.02
+2018,False,Enero,1,Aragón,Número de siniestros,14.0
+2018,False,Enero,1,Huesca,Número de siniestros,5.0
+2018,False,Enero,1,Teruel,Número de siniestros,4.0
+2018,False,Enero,1,Zaragoza,Número de siniestros,5.0
+2018,False,Febrero,2,Aragón,Número de siniestros,54.0
+2018,False,Febrero,2,Huesca,Número de siniestros,20.0
+2018,False,Febrero,2,Teruel,Número de siniestros,8.0
+2018,False,Febrero,2,Zaragoza,Número de siniestros,26.0
+2018,False,Marzo,3,Aragón,Número de siniestros,26.0
+2018,False,Marzo,3,Huesca,Número de siniestros,8.0
+2018,False,Marzo,3,Teruel,Número de siniestros,8.0
+2018,False,Marzo,3,Zaragoza,Número de siniestros,10.0
+2018,False,Abril,4,Aragón,Número de siniestros,12.0
+2018,False,Abril,4,Huesca,Número de siniestros,1.0
+2018,False,Abril,4,Teruel,Número de siniestros,3.0
+2018,False,Abril,4,Zaragoza,Número de siniestros,8.0
+2018,False,Mayo,5,Aragón,Número de siniestros,10.0
+2018,False,Mayo,5,Huesca,Número de siniestros,0.0
+2018,False,Mayo,5,Teruel,Número de siniestros,0.0
+2018,False,Mayo,5,Zaragoza,Número de siniestros,10.0
+2018,False,Junio,6,Aragón,Número de siniestros,14.0
+2018,False,Junio,6,Huesca,Número de siniestros,6.0
+2018,False,Junio,6,Teruel,Número de siniestros,4.0
+2018,False,Junio,6,Zaragoza,Número de siniestros,4.0
+2018,False,Julio,7,Aragón,Número de siniestros,31.0
+2018,False,Julio,7,Huesca,Número de siniestros,11.0
+2018,False,Julio,7,Teruel,Número de siniestros,3.0
+2018,False,Julio,7,Zaragoza,Número de siniestros,17.0
+2018,False,Agosto,8,Aragón,Número de siniestros,37.0
+2018,False,Agosto,8,Huesca,Número de siniestros,11.0
+2018,False,Agosto,8,Teruel,Número de siniestros,16.0
+2018,False,Agosto,8,Zaragoza,Número de siniestros,10.0
+2018,False,Septiembre,9,Aragón,Número de siniestros,20.0
+2018,False,Septiembre,9,Huesca,Número de siniestros,5.0
+2018,False,Septiembre,9,Teruel,Número de siniestros,10.0
+2018,False,Septiembre,9,Zaragoza,Número de siniestros,5.0
+2018,False,Octubre,10,Aragón,Número de siniestros,9.0
+2018,False,Octubre,10,Huesca,Número de siniestros,4.0
+2018,False,Octubre,10,Teruel,Número de siniestros,1.0
+2018,False,Octubre,10,Zaragoza,Número de siniestros,4.0
+2018,False,Noviembre,11,Aragón,Número de siniestros,0.0
+2018,False,Noviembre,11,Huesca,Número de siniestros,0.0
+2018,False,Noviembre,11,Teruel,Número de siniestros,0.0
+2018,False,Noviembre,11,Zaragoza,Número de siniestros,0.0
+2018,False,Diciembre,12,Aragón,Número de siniestros,1.0
+2018,False,Diciembre,12,Huesca,Número de siniestros,0.0
+2018,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2018,False,Diciembre,12,Zaragoza,Número de siniestros,1.0
+2018,False,Enero,1,Aragón,Número de conatos (<1 Ha),11.0
+2018,False,Enero,1,Huesca,Número de conatos (<1 Ha),5.0
+2018,False,Enero,1,Teruel,Número de conatos (<1 Ha),2.0
+2018,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),4.0
+2018,False,Febrero,2,Aragón,Número de conatos (<1 Ha),34.0
+2018,False,Febrero,2,Huesca,Número de conatos (<1 Ha),11.0
+2018,False,Febrero,2,Teruel,Número de conatos (<1 Ha),7.0
+2018,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),16.0
+2018,False,Marzo,3,Aragón,Número de conatos (<1 Ha),20.0
+2018,False,Marzo,3,Huesca,Número de conatos (<1 Ha),5.0
+2018,False,Marzo,3,Teruel,Número de conatos (<1 Ha),8.0
+2018,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),7.0
+2018,False,Abril,4,Aragón,Número de conatos (<1 Ha),11.0
+2018,False,Abril,4,Huesca,Número de conatos (<1 Ha),1.0
+2018,False,Abril,4,Teruel,Número de conatos (<1 Ha),3.0
+2018,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),7.0
+2018,False,Mayo,5,Aragón,Número de conatos (<1 Ha),8.0
+2018,False,Mayo,5,Huesca,Número de conatos (<1 Ha),0.0
+2018,False,Mayo,5,Teruel,Número de conatos (<1 Ha),0.0
+2018,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),8.0
+2018,False,Junio,6,Aragón,Número de conatos (<1 Ha),11.0
+2018,False,Junio,6,Huesca,Número de conatos (<1 Ha),5.0
+2018,False,Junio,6,Teruel,Número de conatos (<1 Ha),3.0
+2018,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),3.0
+2018,False,Julio,7,Aragón,Número de conatos (<1 Ha),24.0
+2018,False,Julio,7,Huesca,Número de conatos (<1 Ha),9.0
+2018,False,Julio,7,Teruel,Número de conatos (<1 Ha),3.0
+2018,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),12.0
+2018,False,Agosto,8,Aragón,Número de conatos (<1 Ha),34.0
+2018,False,Agosto,8,Huesca,Número de conatos (<1 Ha),9.0
+2018,False,Agosto,8,Teruel,Número de conatos (<1 Ha),15.0
+2018,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),10.0
+2018,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),18.0
+2018,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),5.0
+2018,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),9.0
+2018,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),4.0
+2018,False,Octubre,10,Aragón,Número de conatos (<1 Ha),8.0
+2018,False,Octubre,10,Huesca,Número de conatos (<1 Ha),4.0
+2018,False,Octubre,10,Teruel,Número de conatos (<1 Ha),0.0
+2018,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),4.0
+2018,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),0.0
+2018,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2018,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2018,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),0.0
+2018,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),1.0
+2018,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),0.0
+2018,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2018,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),1.0
+2018,False,Enero,1,Aragón,Número de incendios (>= 1 ha),3.0
+2018,False,Enero,1,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Enero,1,Teruel,Número de incendios (>= 1 ha),2.0
+2018,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),1.0
+2018,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),20.0
+2018,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),9.0
+2018,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),1.0
+2018,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),10.0
+2018,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),6.0
+2018,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),3.0
+2018,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),3.0
+2018,False,Abril,4,Aragón,Número de incendios (>= 1 ha),1.0
+2018,False,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Abril,4,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),1.0
+2018,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),2.0
+2018,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),2.0
+2018,False,Junio,6,Aragón,Número de incendios (>= 1 ha),3.0
+2018,False,Junio,6,Huesca,Número de incendios (>= 1 ha),1.0
+2018,False,Junio,6,Teruel,Número de incendios (>= 1 ha),1.0
+2018,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),1.0
+2018,False,Julio,7,Aragón,Número de incendios (>= 1 ha),7.0
+2018,False,Julio,7,Huesca,Número de incendios (>= 1 ha),2.0
+2018,False,Julio,7,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),5.0
+2018,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),3.0
+2018,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),2.0
+2018,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),1.0
+2018,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),0.0
+2018,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),2.0
+2018,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),1.0
+2018,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),1.0
+2018,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),1.0
+2018,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),1.0
+2018,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),0.0
+2018,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),0.0
+2018,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),0.0
+2018,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2018,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2018,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2018,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2018,False,Enero,1,Aragón,Superficie forestal afectada total (Has),20.02
+2018,False,Enero,1,Huesca,Superficie forestal afectada total (Has),0.65
+2018,False,Enero,1,Teruel,Superficie forestal afectada total (Has),9.46
+2018,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),9.91
+2018,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),84.89999999999999
+2018,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),47.19
+2018,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),13.51
+2018,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),24.2
+2018,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),17.74
+2018,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),7.94
+2018,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),2.32
+2018,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),7.48
+2018,False,Abril,4,Aragón,Superficie forestal afectada total (Has),16.2
+2018,False,Abril,4,Huesca,Superficie forestal afectada total (Has),0.01
+2018,False,Abril,4,Teruel,Superficie forestal afectada total (Has),1.01
+2018,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),15.18
+2018,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),19.0
+2018,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),0.0
+2018,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),0.0
+2018,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),19.0
+2018,False,Junio,6,Aragón,Superficie forestal afectada total (Has),6.810000000000001
+2018,False,Junio,6,Huesca,Superficie forestal afectada total (Has),2.93
+2018,False,Junio,6,Teruel,Superficie forestal afectada total (Has),1.03
+2018,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),2.85
+2018,False,Julio,7,Aragón,Superficie forestal afectada total (Has),26.89
+2018,False,Julio,7,Huesca,Superficie forestal afectada total (Has),8.3
+2018,False,Julio,7,Teruel,Superficie forestal afectada total (Has),0.09
+2018,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),18.5
+2018,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),8.52
+2018,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),4.75
+2018,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),2.55
+2018,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),1.22
+2018,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),6.18
+2018,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),0.19
+2018,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),3.37
+2018,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),2.62
+2018,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),6.35
+2018,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),1.05
+2018,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),3.4
+2018,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),1.9
+2018,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),0.0
+2018,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2018,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2018,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),0.0
+2018,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),0.01
+2018,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.0
+2018,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2018,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.01
+2018,False,Enero,1,Aragón,Superficie arbolada (Has),4.13
+2018,False,Enero,1,Huesca,Superficie arbolada (Has),0.0
+2018,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2018,False,Enero,1,Zaragoza,Superficie arbolada (Has),4.13
+2018,False,Febrero,2,Aragón,Superficie arbolada (Has),11.12
+2018,False,Febrero,2,Huesca,Superficie arbolada (Has),4.98
+2018,False,Febrero,2,Teruel,Superficie arbolada (Has),0.2
+2018,False,Febrero,2,Zaragoza,Superficie arbolada (Has),5.94
+2018,False,Marzo,3,Aragón,Superficie arbolada (Has),2.03
+2018,False,Marzo,3,Huesca,Superficie arbolada (Has),0.52
+2018,False,Marzo,3,Teruel,Superficie arbolada (Has),0.16
+2018,False,Marzo,3,Zaragoza,Superficie arbolada (Has),1.35
+2018,False,Abril,4,Aragón,Superficie arbolada (Has),0.51
+2018,False,Abril,4,Huesca,Superficie arbolada (Has),0.01
+2018,False,Abril,4,Teruel,Superficie arbolada (Has),0.03
+2018,False,Abril,4,Zaragoza,Superficie arbolada (Has),0.47
+2018,False,Mayo,5,Aragón,Superficie arbolada (Has),1.6
+2018,False,Mayo,5,Huesca,Superficie arbolada (Has),0.0
+2018,False,Mayo,5,Teruel,Superficie arbolada (Has),0.0
+2018,False,Mayo,5,Zaragoza,Superficie arbolada (Has),1.6
+2018,False,Junio,6,Aragón,Superficie arbolada (Has),1.04
+2018,False,Junio,6,Huesca,Superficie arbolada (Has),0.29
+2018,False,Junio,6,Teruel,Superficie arbolada (Has),0.01
+2018,False,Junio,6,Zaragoza,Superficie arbolada (Has),0.74
+2018,False,Julio,7,Aragón,Superficie arbolada (Has),8.010000000000002
+2018,False,Julio,7,Huesca,Superficie arbolada (Has),5.44
+2018,False,Julio,7,Teruel,Superficie arbolada (Has),0.08
+2018,False,Julio,7,Zaragoza,Superficie arbolada (Has),2.49
+2018,False,Agosto,8,Aragón,Superficie arbolada (Has),3.46
+2018,False,Agosto,8,Huesca,Superficie arbolada (Has),2.51
+2018,False,Agosto,8,Teruel,Superficie arbolada (Has),0.94
+2018,False,Agosto,8,Zaragoza,Superficie arbolada (Has),0.01
+2018,False,Septiembre,9,Aragón,Superficie arbolada (Has),0.84
+2018,False,Septiembre,9,Huesca,Superficie arbolada (Has),0.03
+2018,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.8
+2018,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),0.01
+2018,False,Octubre,10,Aragón,Superficie arbolada (Has),2.2
+2018,False,Octubre,10,Huesca,Superficie arbolada (Has),0.02
+2018,False,Octubre,10,Teruel,Superficie arbolada (Has),2.0
+2018,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.18
+2018,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2018,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2018,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2018,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2018,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.01
+2018,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2018,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2018,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.01
+2018,False,Enero,1,Aragón,Superficie no arbolada (Has),15.89
+2018,False,Enero,1,Huesca,Superficie no arbolada (Has),0.65
+2018,False,Enero,1,Teruel,Superficie no arbolada (Has),9.46
+2018,False,Enero,1,Zaragoza,Superficie no arbolada (Has),5.78
+2018,False,Febrero,2,Aragón,Superficie no arbolada (Has),73.77999999999999
+2018,False,Febrero,2,Huesca,Superficie no arbolada (Has),42.20999999999999
+2018,False,Febrero,2,Teruel,Superficie no arbolada (Has),13.31
+2018,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),18.26
+2018,False,Marzo,3,Aragón,Superficie no arbolada (Has),15.71
+2018,False,Marzo,3,Huesca,Superficie no arbolada (Has),7.42
+2018,False,Marzo,3,Teruel,Superficie no arbolada (Has),2.16
+2018,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),6.130000000000001
+2018,False,Abril,4,Aragón,Superficie no arbolada (Has),15.69
+2018,False,Abril,4,Huesca,Superficie no arbolada (Has),0.0
+2018,False,Abril,4,Teruel,Superficie no arbolada (Has),0.98
+2018,False,Abril,4,Zaragoza,Superficie no arbolada (Has),14.71
+2018,False,Mayo,5,Aragón,Superficie no arbolada (Has),17.4
+2018,False,Mayo,5,Huesca,Superficie no arbolada (Has),0.0
+2018,False,Mayo,5,Teruel,Superficie no arbolada (Has),0.0
+2018,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),17.4
+2018,False,Junio,6,Aragón,Superficie no arbolada (Has),5.770000000000001
+2018,False,Junio,6,Huesca,Superficie no arbolada (Has),2.64
+2018,False,Junio,6,Teruel,Superficie no arbolada (Has),1.02
+2018,False,Junio,6,Zaragoza,Superficie no arbolada (Has),2.11
+2018,False,Julio,7,Aragón,Superficie no arbolada (Has),18.88
+2018,False,Julio,7,Huesca,Superficie no arbolada (Has),2.86
+2018,False,Julio,7,Teruel,Superficie no arbolada (Has),0.01
+2018,False,Julio,7,Zaragoza,Superficie no arbolada (Has),16.01
+2018,False,Agosto,8,Aragón,Superficie no arbolada (Has),5.060000000000001
+2018,False,Agosto,8,Huesca,Superficie no arbolada (Has),2.24
+2018,False,Agosto,8,Teruel,Superficie no arbolada (Has),1.61
+2018,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),1.21
+2018,False,Septiembre,9,Aragón,Superficie no arbolada (Has),5.34
+2018,False,Septiembre,9,Huesca,Superficie no arbolada (Has),0.16
+2018,False,Septiembre,9,Teruel,Superficie no arbolada (Has),2.57
+2018,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),2.61
+2018,False,Octubre,10,Aragón,Superficie no arbolada (Has),4.15
+2018,False,Octubre,10,Huesca,Superficie no arbolada (Has),1.03
+2018,False,Octubre,10,Teruel,Superficie no arbolada (Has),1.4
+2018,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),1.72
+2018,False,Noviembre,11,Aragón,Superficie no arbolada (Has),0.0
+2018,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2018,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2018,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),0.0
+2018,False,Diciembre,12,Aragón,Superficie no arbolada (Has),0.0
+2018,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.0
+2018,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2018,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.0
+2017,False,Enero,1,Aragón,Número de siniestros,23.0
+2017,False,Enero,1,Huesca,Número de siniestros,2.0
+2017,False,Enero,1,Teruel,Número de siniestros,1.0
+2017,False,Enero,1,Zaragoza,Número de siniestros,20.0
+2017,False,Febrero,2,Aragón,Número de siniestros,31.0
+2017,False,Febrero,2,Huesca,Número de siniestros,5.0
+2017,False,Febrero,2,Teruel,Número de siniestros,10.0
+2017,False,Febrero,2,Zaragoza,Número de siniestros,16.0
+2017,False,Marzo,3,Aragón,Número de siniestros,64.0
+2017,False,Marzo,3,Huesca,Número de siniestros,16.0
+2017,False,Marzo,3,Teruel,Número de siniestros,13.0
+2017,False,Marzo,3,Zaragoza,Número de siniestros,35.0
+2017,False,Abril,4,Aragón,Número de siniestros,42.0
+2017,False,Abril,4,Huesca,Número de siniestros,4.0
+2017,False,Abril,4,Teruel,Número de siniestros,6.0
+2017,False,Abril,4,Zaragoza,Número de siniestros,32.0
+2017,False,Mayo,5,Aragón,Número de siniestros,56.0
+2017,False,Mayo,5,Huesca,Número de siniestros,5.0
+2017,False,Mayo,5,Teruel,Número de siniestros,23.0
+2017,False,Mayo,5,Zaragoza,Número de siniestros,28.0
+2017,False,Junio,6,Aragón,Número de siniestros,51.0
+2017,False,Junio,6,Huesca,Número de siniestros,15.0
+2017,False,Junio,6,Teruel,Número de siniestros,19.0
+2017,False,Junio,6,Zaragoza,Número de siniestros,17.0
+2017,False,Julio,7,Aragón,Número de siniestros,57.0
+2017,False,Julio,7,Huesca,Número de siniestros,24.0
+2017,False,Julio,7,Teruel,Número de siniestros,17.0
+2017,False,Julio,7,Zaragoza,Número de siniestros,16.0
+2017,False,Agosto,8,Aragón,Número de siniestros,65.0
+2017,False,Agosto,8,Huesca,Número de siniestros,18.0
+2017,False,Agosto,8,Teruel,Número de siniestros,21.0
+2017,False,Agosto,8,Zaragoza,Número de siniestros,26.0
+2017,False,Septiembre,9,Aragón,Número de siniestros,17.0
+2017,False,Septiembre,9,Huesca,Número de siniestros,8.0
+2017,False,Septiembre,9,Teruel,Número de siniestros,5.0
+2017,False,Septiembre,9,Zaragoza,Número de siniestros,4.0
+2017,False,Octubre,10,Aragón,Número de siniestros,12.0
+2017,False,Octubre,10,Huesca,Número de siniestros,4.0
+2017,False,Octubre,10,Teruel,Número de siniestros,1.0
+2017,False,Octubre,10,Zaragoza,Número de siniestros,7.0
+2017,False,Noviembre,11,Aragón,Número de siniestros,19.0
+2017,False,Noviembre,11,Huesca,Número de siniestros,8.0
+2017,False,Noviembre,11,Teruel,Número de siniestros,0.0
+2017,False,Noviembre,11,Zaragoza,Número de siniestros,11.0
+2017,False,Diciembre,12,Aragón,Número de siniestros,22.0
+2017,False,Diciembre,12,Huesca,Número de siniestros,2.0
+2017,False,Diciembre,12,Teruel,Número de siniestros,5.0
+2017,False,Diciembre,12,Zaragoza,Número de siniestros,15.0
+2017,False,Enero,1,Aragón,Número de conatos (<1 Ha),14.0
+2017,False,Enero,1,Huesca,Número de conatos (<1 Ha),0.0
+2017,False,Enero,1,Teruel,Número de conatos (<1 Ha),0.0
+2017,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),14.0
+2017,False,Febrero,2,Aragón,Número de conatos (<1 Ha),21.0
+2017,False,Febrero,2,Huesca,Número de conatos (<1 Ha),3.0
+2017,False,Febrero,2,Teruel,Número de conatos (<1 Ha),7.0
+2017,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),11.0
+2017,False,Marzo,3,Aragón,Número de conatos (<1 Ha),48.0
+2017,False,Marzo,3,Huesca,Número de conatos (<1 Ha),13.0
+2017,False,Marzo,3,Teruel,Número de conatos (<1 Ha),11.0
+2017,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),24.0
+2017,False,Abril,4,Aragón,Número de conatos (<1 Ha),35.0
+2017,False,Abril,4,Huesca,Número de conatos (<1 Ha),4.0
+2017,False,Abril,4,Teruel,Número de conatos (<1 Ha),5.0
+2017,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),26.0
+2017,False,Mayo,5,Aragón,Número de conatos (<1 Ha),49.0
+2017,False,Mayo,5,Huesca,Número de conatos (<1 Ha),4.0
+2017,False,Mayo,5,Teruel,Número de conatos (<1 Ha),22.0
+2017,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),23.0
+2017,False,Junio,6,Aragón,Número de conatos (<1 Ha),41.0
+2017,False,Junio,6,Huesca,Número de conatos (<1 Ha),11.0
+2017,False,Junio,6,Teruel,Número de conatos (<1 Ha),19.0
+2017,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),11.0
+2017,False,Julio,7,Aragón,Número de conatos (<1 Ha),45.0
+2017,False,Julio,7,Huesca,Número de conatos (<1 Ha),19.0
+2017,False,Julio,7,Teruel,Número de conatos (<1 Ha),15.0
+2017,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),11.0
+2017,False,Agosto,8,Aragón,Número de conatos (<1 Ha),50.0
+2017,False,Agosto,8,Huesca,Número de conatos (<1 Ha),12.0
+2017,False,Agosto,8,Teruel,Número de conatos (<1 Ha),18.0
+2017,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),20.0
+2017,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),13.0
+2017,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),5.0
+2017,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),5.0
+2017,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),3.0
+2017,False,Octubre,10,Aragón,Número de conatos (<1 Ha),9.0
+2017,False,Octubre,10,Huesca,Número de conatos (<1 Ha),3.0
+2017,False,Octubre,10,Teruel,Número de conatos (<1 Ha),1.0
+2017,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),5.0
+2017,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),17.0
+2017,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),8.0
+2017,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2017,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),9.0
+2017,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),17.0
+2017,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),1.0
+2017,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),4.0
+2017,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),12.0
+2017,False,Enero,1,Aragón,Número de incendios (>= 1 ha),9.0
+2017,False,Enero,1,Huesca,Número de incendios (>= 1 ha),2.0
+2017,False,Enero,1,Teruel,Número de incendios (>= 1 ha),1.0
+2017,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),6.0
+2017,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),10.0
+2017,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),2.0
+2017,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),3.0
+2017,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),5.0
+2017,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),16.0
+2017,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),3.0
+2017,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),2.0
+2017,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),11.0
+2017,False,Abril,4,Aragón,Número de incendios (>= 1 ha),7.0
+2017,False,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2017,False,Abril,4,Teruel,Número de incendios (>= 1 ha),1.0
+2017,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),6.0
+2017,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),7.0
+2017,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),1.0
+2017,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),1.0
+2017,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),5.0
+2017,False,Junio,6,Aragón,Número de incendios (>= 1 ha),10.0
+2017,False,Junio,6,Huesca,Número de incendios (>= 1 ha),4.0
+2017,False,Junio,6,Teruel,Número de incendios (>= 1 ha),0.0
+2017,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),6.0
+2017,False,Julio,7,Aragón,Número de incendios (>= 1 ha),12.0
+2017,False,Julio,7,Huesca,Número de incendios (>= 1 ha),5.0
+2017,False,Julio,7,Teruel,Número de incendios (>= 1 ha),2.0
+2017,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),5.0
+2017,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),15.0
+2017,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),6.0
+2017,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),3.0
+2017,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),6.0
+2017,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),4.0
+2017,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),3.0
+2017,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2017,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),1.0
+2017,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),3.0
+2017,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),1.0
+2017,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),0.0
+2017,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),2.0
+2017,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),2.0
+2017,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2017,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2017,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),2.0
+2017,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),5.0
+2017,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),1.0
+2017,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),1.0
+2017,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),3.0
+2017,False,Enero,1,Aragón,Superficie forestal afectada total (Has),47.22
+2017,False,Enero,1,Huesca,Superficie forestal afectada total (Has),3.37
+2017,False,Enero,1,Teruel,Superficie forestal afectada total (Has),1.2
+2017,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),42.65
+2017,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),41.98
+2017,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),3.57
+2017,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),11.55
+2017,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),26.86
+2017,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),46.08
+2017,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),9.24
+2017,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),4.4
+2017,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),32.44
+2017,False,Abril,4,Aragón,Superficie forestal afectada total (Has),24.44
+2017,False,Abril,4,Huesca,Superficie forestal afectada total (Has),0.8
+2017,False,Abril,4,Teruel,Superficie forestal afectada total (Has),2.62
+2017,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),21.02
+2017,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),41.84
+2017,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),2.7
+2017,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),6.13
+2017,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),33.01
+2017,False,Junio,6,Aragón,Superficie forestal afectada total (Has),22.09
+2017,False,Junio,6,Huesca,Superficie forestal afectada total (Has),9.56
+2017,False,Junio,6,Teruel,Superficie forestal afectada total (Has),1.6
+2017,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),10.93
+2017,False,Julio,7,Aragón,Superficie forestal afectada total (Has),103.85
+2017,False,Julio,7,Huesca,Superficie forestal afectada total (Has),29.19
+2017,False,Julio,7,Teruel,Superficie forestal afectada total (Has),52.66
+2017,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),22.0
+2017,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),205.24
+2017,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),84.5
+2017,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),85.53
+2017,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),35.21
+2017,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),51.47000000000001
+2017,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),49.03
+2017,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.31
+2017,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),2.13
+2017,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),23.29
+2017,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),11.4
+2017,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),0.01
+2017,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),11.88
+2017,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),7.32
+2017,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),1.28
+2017,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2017,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),6.04
+2017,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),190.37
+2017,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),148.7
+2017,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),11.09
+2017,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),30.58
+2017,False,Enero,1,Aragón,Superficie arbolada (Has),1.59
+2017,False,Enero,1,Huesca,Superficie arbolada (Has),1.49
+2017,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2017,False,Enero,1,Zaragoza,Superficie arbolada (Has),0.1
+2017,False,Febrero,2,Aragón,Superficie arbolada (Has),2.76
+2017,False,Febrero,2,Huesca,Superficie arbolada (Has),2.48
+2017,False,Febrero,2,Teruel,Superficie arbolada (Has),0.04
+2017,False,Febrero,2,Zaragoza,Superficie arbolada (Has),0.24
+2017,False,Marzo,3,Aragón,Superficie arbolada (Has),8.879999999999999
+2017,False,Marzo,3,Huesca,Superficie arbolada (Has),2.61
+2017,False,Marzo,3,Teruel,Superficie arbolada (Has),0.77
+2017,False,Marzo,3,Zaragoza,Superficie arbolada (Has),5.5
+2017,False,Abril,4,Aragón,Superficie arbolada (Has),4.43
+2017,False,Abril,4,Huesca,Superficie arbolada (Has),0.04
+2017,False,Abril,4,Teruel,Superficie arbolada (Has),1.46
+2017,False,Abril,4,Zaragoza,Superficie arbolada (Has),2.93
+2017,False,Mayo,5,Aragón,Superficie arbolada (Has),5.79
+2017,False,Mayo,5,Huesca,Superficie arbolada (Has),0.16
+2017,False,Mayo,5,Teruel,Superficie arbolada (Has),2.08
+2017,False,Mayo,5,Zaragoza,Superficie arbolada (Has),3.55
+2017,False,Junio,6,Aragón,Superficie arbolada (Has),7.42
+2017,False,Junio,6,Huesca,Superficie arbolada (Has),1.06
+2017,False,Junio,6,Teruel,Superficie arbolada (Has),0.88
+2017,False,Junio,6,Zaragoza,Superficie arbolada (Has),5.48
+2017,False,Julio,7,Aragón,Superficie arbolada (Has),67.75
+2017,False,Julio,7,Huesca,Superficie arbolada (Has),8.87
+2017,False,Julio,7,Teruel,Superficie arbolada (Has),51.99
+2017,False,Julio,7,Zaragoza,Superficie arbolada (Has),6.89
+2017,False,Agosto,8,Aragón,Superficie arbolada (Has),62.65000000000001
+2017,False,Agosto,8,Huesca,Superficie arbolada (Has),9.09
+2017,False,Agosto,8,Teruel,Superficie arbolada (Has),25.26
+2017,False,Agosto,8,Zaragoza,Superficie arbolada (Has),28.3
+2017,False,Septiembre,9,Aragón,Superficie arbolada (Has),24.18
+2017,False,Septiembre,9,Huesca,Superficie arbolada (Has),23.4
+2017,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.2
+2017,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),0.58
+2017,False,Octubre,10,Aragón,Superficie arbolada (Has),1.68
+2017,False,Octubre,10,Huesca,Superficie arbolada (Has),1.38
+2017,False,Octubre,10,Teruel,Superficie arbolada (Has),0.01
+2017,False,Octubre,10,Zaragoza,Superficie arbolada (Has),0.29
+2017,False,Noviembre,11,Aragón,Superficie arbolada (Has),1.98
+2017,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.75
+2017,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2017,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),1.23
+2017,False,Diciembre,12,Aragón,Superficie arbolada (Has),97.79
+2017,False,Diciembre,12,Huesca,Superficie arbolada (Has),84.09
+2017,False,Diciembre,12,Teruel,Superficie arbolada (Has),10.08
+2017,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),3.62
+2017,False,Enero,1,Aragón,Superficie no arbolada (Has),45.63
+2017,False,Enero,1,Huesca,Superficie no arbolada (Has),1.88
+2017,False,Enero,1,Teruel,Superficie no arbolada (Has),1.2
+2017,False,Enero,1,Zaragoza,Superficie no arbolada (Has),42.55
+2017,False,Febrero,2,Aragón,Superficie no arbolada (Has),39.22000000000001
+2017,False,Febrero,2,Huesca,Superficie no arbolada (Has),1.09
+2017,False,Febrero,2,Teruel,Superficie no arbolada (Has),11.51
+2017,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),26.62
+2017,False,Marzo,3,Aragón,Superficie no arbolada (Has),37.2
+2017,False,Marzo,3,Huesca,Superficie no arbolada (Has),6.630000000000001
+2017,False,Marzo,3,Teruel,Superficie no arbolada (Has),3.63
+2017,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),26.94
+2017,False,Abril,4,Aragón,Superficie no arbolada (Has),20.01
+2017,False,Abril,4,Huesca,Superficie no arbolada (Has),0.76
+2017,False,Abril,4,Teruel,Superficie no arbolada (Has),1.16
+2017,False,Abril,4,Zaragoza,Superficie no arbolada (Has),18.09
+2017,False,Mayo,5,Aragón,Superficie no arbolada (Has),36.05
+2017,False,Mayo,5,Huesca,Superficie no arbolada (Has),2.54
+2017,False,Mayo,5,Teruel,Superficie no arbolada (Has),4.05
+2017,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),29.46
+2017,False,Junio,6,Aragón,Superficie no arbolada (Has),14.67
+2017,False,Junio,6,Huesca,Superficie no arbolada (Has),8.5
+2017,False,Junio,6,Teruel,Superficie no arbolada (Has),0.72
+2017,False,Junio,6,Zaragoza,Superficie no arbolada (Has),5.449999999999999
+2017,False,Julio,7,Aragón,Superficie no arbolada (Has),36.09999999999999
+2017,False,Julio,7,Huesca,Superficie no arbolada (Has),20.32
+2017,False,Julio,7,Teruel,Superficie no arbolada (Has),0.669999999999995
+2017,False,Julio,7,Zaragoza,Superficie no arbolada (Has),15.11
+2017,False,Agosto,8,Aragón,Superficie no arbolada (Has),142.59
+2017,False,Agosto,8,Huesca,Superficie no arbolada (Has),75.41
+2017,False,Agosto,8,Teruel,Superficie no arbolada (Has),60.27
+2017,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),6.91
+2017,False,Septiembre,9,Aragón,Superficie no arbolada (Has),27.29000000000001
+2017,False,Septiembre,9,Huesca,Superficie no arbolada (Has),25.63
+2017,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.11
+2017,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),1.55
+2017,False,Octubre,10,Aragón,Superficie no arbolada (Has),21.61
+2017,False,Octubre,10,Huesca,Superficie no arbolada (Has),10.02
+2017,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.0
+2017,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),11.59
+2017,False,Noviembre,11,Aragón,Superficie no arbolada (Has),5.34
+2017,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.53
+2017,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2017,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),4.810000000000001
+2017,False,Diciembre,12,Aragón,Superficie no arbolada (Has),92.58
+2017,False,Diciembre,12,Huesca,Superficie no arbolada (Has),64.60999999999999
+2017,False,Diciembre,12,Teruel,Superficie no arbolada (Has),1.01
+2017,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),26.96
+2016,False,Enero,1,Aragón,Número de siniestros,12.0
+2016,False,Enero,1,Huesca,Número de siniestros,4.0
+2016,False,Enero,1,Teruel,Número de siniestros,3.0
+2016,False,Enero,1,Zaragoza,Número de siniestros,5.0
+2016,False,Febrero,2,Aragón,Número de siniestros,34.0
+2016,False,Febrero,2,Huesca,Número de siniestros,4.0
+2016,False,Febrero,2,Teruel,Número de siniestros,11.0
+2016,False,Febrero,2,Zaragoza,Número de siniestros,19.0
+2016,False,Marzo,3,Aragón,Número de siniestros,21.0
+2016,False,Marzo,3,Huesca,Número de siniestros,11.0
+2016,False,Marzo,3,Teruel,Número de siniestros,2.0
+2016,False,Marzo,3,Zaragoza,Número de siniestros,8.0
+2016,False,Abril,4,Aragón,Número de siniestros,15.0
+2016,False,Abril,4,Huesca,Número de siniestros,1.0
+2016,False,Abril,4,Teruel,Número de siniestros,7.0
+2016,False,Abril,4,Zaragoza,Número de siniestros,7.0
+2016,False,Mayo,5,Aragón,Número de siniestros,32.0
+2016,False,Mayo,5,Huesca,Número de siniestros,4.0
+2016,False,Mayo,5,Teruel,Número de siniestros,8.0
+2016,False,Mayo,5,Zaragoza,Número de siniestros,20.0
+2016,False,Junio,6,Aragón,Número de siniestros,57.0
+2016,False,Junio,6,Huesca,Número de siniestros,20.0
+2016,False,Junio,6,Teruel,Número de siniestros,19.0
+2016,False,Junio,6,Zaragoza,Número de siniestros,18.0
+2016,False,Julio,7,Aragón,Número de siniestros,56.0
+2016,False,Julio,7,Huesca,Número de siniestros,20.0
+2016,False,Julio,7,Teruel,Número de siniestros,19.0
+2016,False,Julio,7,Zaragoza,Número de siniestros,17.0
+2016,False,Agosto,8,Aragón,Número de siniestros,43.0
+2016,False,Agosto,8,Huesca,Número de siniestros,12.0
+2016,False,Agosto,8,Teruel,Número de siniestros,15.0
+2016,False,Agosto,8,Zaragoza,Número de siniestros,16.0
+2016,False,Septiembre,9,Aragón,Número de siniestros,22.0
+2016,False,Septiembre,9,Huesca,Número de siniestros,9.0
+2016,False,Septiembre,9,Teruel,Número de siniestros,7.0
+2016,False,Septiembre,9,Zaragoza,Número de siniestros,6.0
+2016,False,Octubre,10,Aragón,Número de siniestros,12.0
+2016,False,Octubre,10,Huesca,Número de siniestros,1.0
+2016,False,Octubre,10,Teruel,Número de siniestros,4.0
+2016,False,Octubre,10,Zaragoza,Número de siniestros,7.0
+2016,False,Noviembre,11,Aragón,Número de siniestros,2.0
+2016,False,Noviembre,11,Huesca,Número de siniestros,0.0
+2016,False,Noviembre,11,Teruel,Número de siniestros,0.0
+2016,False,Noviembre,11,Zaragoza,Número de siniestros,2.0
+2016,False,Diciembre,12,Aragón,Número de siniestros,0.0
+2016,False,Diciembre,12,Huesca,Número de siniestros,0.0
+2016,False,Diciembre,12,Teruel,Número de siniestros,0.0
+2016,False,Diciembre,12,Zaragoza,Número de siniestros,0.0
+2016,False,Enero,1,Aragón,Número de conatos (<1 Ha),9.0
+2016,False,Enero,1,Huesca,Número de conatos (<1 Ha),4.0
+2016,False,Enero,1,Teruel,Número de conatos (<1 Ha),2.0
+2016,False,Enero,1,Zaragoza,Número de conatos (<1 Ha),3.0
+2016,False,Febrero,2,Aragón,Número de conatos (<1 Ha),22.0
+2016,False,Febrero,2,Huesca,Número de conatos (<1 Ha),3.0
+2016,False,Febrero,2,Teruel,Número de conatos (<1 Ha),4.0
+2016,False,Febrero,2,Zaragoza,Número de conatos (<1 Ha),15.0
+2016,False,Marzo,3,Aragón,Número de conatos (<1 Ha),17.0
+2016,False,Marzo,3,Huesca,Número de conatos (<1 Ha),9.0
+2016,False,Marzo,3,Teruel,Número de conatos (<1 Ha),2.0
+2016,False,Marzo,3,Zaragoza,Número de conatos (<1 Ha),6.0
+2016,False,Abril,4,Aragón,Número de conatos (<1 Ha),12.0
+2016,False,Abril,4,Huesca,Número de conatos (<1 Ha),1.0
+2016,False,Abril,4,Teruel,Número de conatos (<1 Ha),5.0
+2016,False,Abril,4,Zaragoza,Número de conatos (<1 Ha),6.0
+2016,False,Mayo,5,Aragón,Número de conatos (<1 Ha),28.0
+2016,False,Mayo,5,Huesca,Número de conatos (<1 Ha),4.0
+2016,False,Mayo,5,Teruel,Número de conatos (<1 Ha),6.0
+2016,False,Mayo,5,Zaragoza,Número de conatos (<1 Ha),18.0
+2016,False,Junio,6,Aragón,Número de conatos (<1 Ha),48.0
+2016,False,Junio,6,Huesca,Número de conatos (<1 Ha),16.0
+2016,False,Junio,6,Teruel,Número de conatos (<1 Ha),16.0
+2016,False,Junio,6,Zaragoza,Número de conatos (<1 Ha),16.0
+2016,False,Julio,7,Aragón,Número de conatos (<1 Ha),43.0
+2016,False,Julio,7,Huesca,Número de conatos (<1 Ha),16.0
+2016,False,Julio,7,Teruel,Número de conatos (<1 Ha),15.0
+2016,False,Julio,7,Zaragoza,Número de conatos (<1 Ha),12.0
+2016,False,Agosto,8,Aragón,Número de conatos (<1 Ha),29.0
+2016,False,Agosto,8,Huesca,Número de conatos (<1 Ha),9.0
+2016,False,Agosto,8,Teruel,Número de conatos (<1 Ha),12.0
+2016,False,Agosto,8,Zaragoza,Número de conatos (<1 Ha),8.0
+2016,False,Septiembre,9,Aragón,Número de conatos (<1 Ha),17.0
+2016,False,Septiembre,9,Huesca,Número de conatos (<1 Ha),7.0
+2016,False,Septiembre,9,Teruel,Número de conatos (<1 Ha),7.0
+2016,False,Septiembre,9,Zaragoza,Número de conatos (<1 Ha),3.0
+2016,False,Octubre,10,Aragón,Número de conatos (<1 Ha),7.0
+2016,False,Octubre,10,Huesca,Número de conatos (<1 Ha),1.0
+2016,False,Octubre,10,Teruel,Número de conatos (<1 Ha),3.0
+2016,False,Octubre,10,Zaragoza,Número de conatos (<1 Ha),3.0
+2016,False,Noviembre,11,Aragón,Número de conatos (<1 Ha),1.0
+2016,False,Noviembre,11,Huesca,Número de conatos (<1 Ha),0.0
+2016,False,Noviembre,11,Teruel,Número de conatos (<1 Ha),0.0
+2016,False,Noviembre,11,Zaragoza,Número de conatos (<1 Ha),1.0
+2016,False,Diciembre,12,Aragón,Número de conatos (<1 Ha),0.0
+2016,False,Diciembre,12,Huesca,Número de conatos (<1 Ha),0.0
+2016,False,Diciembre,12,Teruel,Número de conatos (<1 Ha),0.0
+2016,False,Diciembre,12,Zaragoza,Número de conatos (<1 Ha),0.0
+2016,False,Enero,1,Aragón,Número de incendios (>= 1 ha),3.0
+2016,False,Enero,1,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Enero,1,Teruel,Número de incendios (>= 1 ha),1.0
+2016,False,Enero,1,Zaragoza,Número de incendios (>= 1 ha),2.0
+2016,False,Febrero,2,Aragón,Número de incendios (>= 1 ha),12.0
+2016,False,Febrero,2,Huesca,Número de incendios (>= 1 ha),1.0
+2016,False,Febrero,2,Teruel,Número de incendios (>= 1 ha),7.0
+2016,False,Febrero,2,Zaragoza,Número de incendios (>= 1 ha),4.0
+2016,False,Marzo,3,Aragón,Número de incendios (>= 1 ha),4.0
+2016,False,Marzo,3,Huesca,Número de incendios (>= 1 ha),2.0
+2016,False,Marzo,3,Teruel,Número de incendios (>= 1 ha),0.0
+2016,False,Marzo,3,Zaragoza,Número de incendios (>= 1 ha),2.0
+2016,False,Abril,4,Aragón,Número de incendios (>= 1 ha),3.0
+2016,False,Abril,4,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Abril,4,Teruel,Número de incendios (>= 1 ha),2.0
+2016,False,Abril,4,Zaragoza,Número de incendios (>= 1 ha),1.0
+2016,False,Mayo,5,Aragón,Número de incendios (>= 1 ha),4.0
+2016,False,Mayo,5,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Mayo,5,Teruel,Número de incendios (>= 1 ha),2.0
+2016,False,Mayo,5,Zaragoza,Número de incendios (>= 1 ha),2.0
+2016,False,Junio,6,Aragón,Número de incendios (>= 1 ha),9.0
+2016,False,Junio,6,Huesca,Número de incendios (>= 1 ha),4.0
+2016,False,Junio,6,Teruel,Número de incendios (>= 1 ha),3.0
+2016,False,Junio,6,Zaragoza,Número de incendios (>= 1 ha),2.0
+2016,False,Julio,7,Aragón,Número de incendios (>= 1 ha),13.0
+2016,False,Julio,7,Huesca,Número de incendios (>= 1 ha),4.0
+2016,False,Julio,7,Teruel,Número de incendios (>= 1 ha),4.0
+2016,False,Julio,7,Zaragoza,Número de incendios (>= 1 ha),5.0
+2016,False,Agosto,8,Aragón,Número de incendios (>= 1 ha),14.0
+2016,False,Agosto,8,Huesca,Número de incendios (>= 1 ha),3.0
+2016,False,Agosto,8,Teruel,Número de incendios (>= 1 ha),3.0
+2016,False,Agosto,8,Zaragoza,Número de incendios (>= 1 ha),8.0
+2016,False,Septiembre,9,Aragón,Número de incendios (>= 1 ha),5.0
+2016,False,Septiembre,9,Huesca,Número de incendios (>= 1 ha),2.0
+2016,False,Septiembre,9,Teruel,Número de incendios (>= 1 ha),0.0
+2016,False,Septiembre,9,Zaragoza,Número de incendios (>= 1 ha),3.0
+2016,False,Octubre,10,Aragón,Número de incendios (>= 1 ha),5.0
+2016,False,Octubre,10,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Octubre,10,Teruel,Número de incendios (>= 1 ha),1.0
+2016,False,Octubre,10,Zaragoza,Número de incendios (>= 1 ha),4.0
+2016,False,Noviembre,11,Aragón,Número de incendios (>= 1 ha),1.0
+2016,False,Noviembre,11,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Noviembre,11,Teruel,Número de incendios (>= 1 ha),0.0
+2016,False,Noviembre,11,Zaragoza,Número de incendios (>= 1 ha),1.0
+2016,False,Diciembre,12,Aragón,Número de incendios (>= 1 ha),0.0
+2016,False,Diciembre,12,Huesca,Número de incendios (>= 1 ha),0.0
+2016,False,Diciembre,12,Teruel,Número de incendios (>= 1 ha),0.0
+2016,False,Diciembre,12,Zaragoza,Número de incendios (>= 1 ha),0.0
+2016,False,Enero,1,Aragón,Superficie forestal afectada total (Has),8.29
+2016,False,Enero,1,Huesca,Superficie forestal afectada total (Has),1.08
+2016,False,Enero,1,Teruel,Superficie forestal afectada total (Has),2.36
+2016,False,Enero,1,Zaragoza,Superficie forestal afectada total (Has),4.85
+2016,False,Febrero,2,Aragón,Superficie forestal afectada total (Has),59.36
+2016,False,Febrero,2,Huesca,Superficie forestal afectada total (Has),5.96
+2016,False,Febrero,2,Teruel,Superficie forestal afectada total (Has),34.72
+2016,False,Febrero,2,Zaragoza,Superficie forestal afectada total (Has),18.68
+2016,False,Marzo,3,Aragón,Superficie forestal afectada total (Has),21.45
+2016,False,Marzo,3,Huesca,Superficie forestal afectada total (Has),15.76
+2016,False,Marzo,3,Teruel,Superficie forestal afectada total (Has),0.51
+2016,False,Marzo,3,Zaragoza,Superficie forestal afectada total (Has),5.18
+2016,False,Abril,4,Aragón,Superficie forestal afectada total (Has),8.68
+2016,False,Abril,4,Huesca,Superficie forestal afectada total (Has),0.01
+2016,False,Abril,4,Teruel,Superficie forestal afectada total (Has),5.42
+2016,False,Abril,4,Zaragoza,Superficie forestal afectada total (Has),3.25
+2016,False,Mayo,5,Aragón,Superficie forestal afectada total (Has),15.5
+2016,False,Mayo,5,Huesca,Superficie forestal afectada total (Has),0.93
+2016,False,Mayo,5,Teruel,Superficie forestal afectada total (Has),6.97
+2016,False,Mayo,5,Zaragoza,Superficie forestal afectada total (Has),7.6
+2016,False,Junio,6,Aragón,Superficie forestal afectada total (Has),54.26000000000001
+2016,False,Junio,6,Huesca,Superficie forestal afectada total (Has),12.96
+2016,False,Junio,6,Teruel,Superficie forestal afectada total (Has),23.16
+2016,False,Junio,6,Zaragoza,Superficie forestal afectada total (Has),18.14
+2016,False,Julio,7,Aragón,Superficie forestal afectada total (Has),51.93
+2016,False,Julio,7,Huesca,Superficie forestal afectada total (Has),14.76
+2016,False,Julio,7,Teruel,Superficie forestal afectada total (Has),21.54
+2016,False,Julio,7,Zaragoza,Superficie forestal afectada total (Has),15.63
+2016,False,Agosto,8,Aragón,Superficie forestal afectada total (Has),612.08
+2016,False,Agosto,8,Huesca,Superficie forestal afectada total (Has),348.57
+2016,False,Agosto,8,Teruel,Superficie forestal afectada total (Has),127.28
+2016,False,Agosto,8,Zaragoza,Superficie forestal afectada total (Has),136.23
+2016,False,Septiembre,9,Aragón,Superficie forestal afectada total (Has),24.78
+2016,False,Septiembre,9,Huesca,Superficie forestal afectada total (Has),8.39
+2016,False,Septiembre,9,Teruel,Superficie forestal afectada total (Has),0.12
+2016,False,Septiembre,9,Zaragoza,Superficie forestal afectada total (Has),16.27
+2016,False,Octubre,10,Aragón,Superficie forestal afectada total (Has),48.95
+2016,False,Octubre,10,Huesca,Superficie forestal afectada total (Has),0.01
+2016,False,Octubre,10,Teruel,Superficie forestal afectada total (Has),3.77
+2016,False,Octubre,10,Zaragoza,Superficie forestal afectada total (Has),45.17
+2016,False,Noviembre,11,Aragón,Superficie forestal afectada total (Has),3.08
+2016,False,Noviembre,11,Huesca,Superficie forestal afectada total (Has),0.0
+2016,False,Noviembre,11,Teruel,Superficie forestal afectada total (Has),0.0
+2016,False,Noviembre,11,Zaragoza,Superficie forestal afectada total (Has),3.08
+2016,False,Diciembre,12,Aragón,Superficie forestal afectada total (Has),0.0
+2016,False,Diciembre,12,Huesca,Superficie forestal afectada total (Has),0.0
+2016,False,Diciembre,12,Teruel,Superficie forestal afectada total (Has),0.0
+2016,False,Diciembre,12,Zaragoza,Superficie forestal afectada total (Has),0.0
+2016,False,Enero,1,Aragón,Superficie arbolada (Has),0.29
+2016,False,Enero,1,Huesca,Superficie arbolada (Has),0.0
+2016,False,Enero,1,Teruel,Superficie arbolada (Has),0.0
+2016,False,Enero,1,Zaragoza,Superficie arbolada (Has),0.29
+2016,False,Febrero,2,Aragón,Superficie arbolada (Has),1.62
+2016,False,Febrero,2,Huesca,Superficie arbolada (Has),0.0
+2016,False,Febrero,2,Teruel,Superficie arbolada (Has),1.18
+2016,False,Febrero,2,Zaragoza,Superficie arbolada (Has),0.44
+2016,False,Marzo,3,Aragón,Superficie arbolada (Has),3.12
+2016,False,Marzo,3,Huesca,Superficie arbolada (Has),3.12
+2016,False,Marzo,3,Teruel,Superficie arbolada (Has),0.0
+2016,False,Marzo,3,Zaragoza,Superficie arbolada (Has),0.0
+2016,False,Abril,4,Aragón,Superficie arbolada (Has),3.08
+2016,False,Abril,4,Huesca,Superficie arbolada (Has),0.0
+2016,False,Abril,4,Teruel,Superficie arbolada (Has),3.06
+2016,False,Abril,4,Zaragoza,Superficie arbolada (Has),0.02
+2016,False,Mayo,5,Aragón,Superficie arbolada (Has),7.65
+2016,False,Mayo,5,Huesca,Superficie arbolada (Has),0.16
+2016,False,Mayo,5,Teruel,Superficie arbolada (Has),4.0
+2016,False,Mayo,5,Zaragoza,Superficie arbolada (Has),3.49
+2016,False,Junio,6,Aragón,Superficie arbolada (Has),33.93
+2016,False,Junio,6,Huesca,Superficie arbolada (Has),2.06
+2016,False,Junio,6,Teruel,Superficie arbolada (Has),22.15
+2016,False,Junio,6,Zaragoza,Superficie arbolada (Has),9.72
+2016,False,Julio,7,Aragón,Superficie arbolada (Has),16.54
+2016,False,Julio,7,Huesca,Superficie arbolada (Has),4.14
+2016,False,Julio,7,Teruel,Superficie arbolada (Has),10.11
+2016,False,Julio,7,Zaragoza,Superficie arbolada (Has),2.29
+2016,False,Agosto,8,Aragón,Superficie arbolada (Has),365.29
+2016,False,Agosto,8,Huesca,Superficie arbolada (Has),201.99
+2016,False,Agosto,8,Teruel,Superficie arbolada (Has),109.99
+2016,False,Agosto,8,Zaragoza,Superficie arbolada (Has),53.31
+2016,False,Septiembre,9,Aragón,Superficie arbolada (Has),7.54
+2016,False,Septiembre,9,Huesca,Superficie arbolada (Has),4.3
+2016,False,Septiembre,9,Teruel,Superficie arbolada (Has),0.07
+2016,False,Septiembre,9,Zaragoza,Superficie arbolada (Has),3.17
+2016,False,Octubre,10,Aragón,Superficie arbolada (Has),16.36
+2016,False,Octubre,10,Huesca,Superficie arbolada (Has),0.0
+2016,False,Octubre,10,Teruel,Superficie arbolada (Has),3.76
+2016,False,Octubre,10,Zaragoza,Superficie arbolada (Has),12.6
+2016,False,Noviembre,11,Aragón,Superficie arbolada (Has),0.0
+2016,False,Noviembre,11,Huesca,Superficie arbolada (Has),0.0
+2016,False,Noviembre,11,Teruel,Superficie arbolada (Has),0.0
+2016,False,Noviembre,11,Zaragoza,Superficie arbolada (Has),0.0
+2016,False,Diciembre,12,Aragón,Superficie arbolada (Has),0.0
+2016,False,Diciembre,12,Huesca,Superficie arbolada (Has),0.0
+2016,False,Diciembre,12,Teruel,Superficie arbolada (Has),0.0
+2016,False,Diciembre,12,Zaragoza,Superficie arbolada (Has),0.0
+2016,False,Enero,1,Aragón,Superficie no arbolada (Has),8.0
+2016,False,Enero,1,Huesca,Superficie no arbolada (Has),1.08
+2016,False,Enero,1,Teruel,Superficie no arbolada (Has),2.36
+2016,False,Enero,1,Zaragoza,Superficie no arbolada (Has),4.56
+2016,False,Febrero,2,Aragón,Superficie no arbolada (Has),57.74
+2016,False,Febrero,2,Huesca,Superficie no arbolada (Has),5.96
+2016,False,Febrero,2,Teruel,Superficie no arbolada (Has),33.54
+2016,False,Febrero,2,Zaragoza,Superficie no arbolada (Has),18.24
+2016,False,Marzo,3,Aragón,Superficie no arbolada (Has),18.33
+2016,False,Marzo,3,Huesca,Superficie no arbolada (Has),12.64
+2016,False,Marzo,3,Teruel,Superficie no arbolada (Has),0.51
+2016,False,Marzo,3,Zaragoza,Superficie no arbolada (Has),5.18
+2016,False,Abril,4,Aragón,Superficie no arbolada (Has),5.6
+2016,False,Abril,4,Huesca,Superficie no arbolada (Has),0.01
+2016,False,Abril,4,Teruel,Superficie no arbolada (Has),2.36
+2016,False,Abril,4,Zaragoza,Superficie no arbolada (Has),3.23
+2016,False,Mayo,5,Aragón,Superficie no arbolada (Has),7.85
+2016,False,Mayo,5,Huesca,Superficie no arbolada (Has),0.77
+2016,False,Mayo,5,Teruel,Superficie no arbolada (Has),2.97
+2016,False,Mayo,5,Zaragoza,Superficie no arbolada (Has),4.109999999999999
+2016,False,Junio,6,Aragón,Superficie no arbolada (Has),20.33
+2016,False,Junio,6,Huesca,Superficie no arbolada (Has),10.9
+2016,False,Junio,6,Teruel,Superficie no arbolada (Has),1.010000000000002
+2016,False,Junio,6,Zaragoza,Superficie no arbolada (Has),8.42
+2016,False,Julio,7,Aragón,Superficie no arbolada (Has),35.39
+2016,False,Julio,7,Huesca,Superficie no arbolada (Has),10.62
+2016,False,Julio,7,Teruel,Superficie no arbolada (Has),11.43
+2016,False,Julio,7,Zaragoza,Superficie no arbolada (Has),13.34
+2016,False,Agosto,8,Aragón,Superficie no arbolada (Has),246.79
+2016,False,Agosto,8,Huesca,Superficie no arbolada (Has),146.58
+2016,False,Agosto,8,Teruel,Superficie no arbolada (Has),17.29000000000001
+2016,False,Agosto,8,Zaragoza,Superficie no arbolada (Has),82.91999999999999
+2016,False,Septiembre,9,Aragón,Superficie no arbolada (Has),17.24
+2016,False,Septiembre,9,Huesca,Superficie no arbolada (Has),4.090000000000001
+2016,False,Septiembre,9,Teruel,Superficie no arbolada (Has),0.05
+2016,False,Septiembre,9,Zaragoza,Superficie no arbolada (Has),13.1
+2016,False,Octubre,10,Aragón,Superficie no arbolada (Has),32.59
+2016,False,Octubre,10,Huesca,Superficie no arbolada (Has),0.01
+2016,False,Octubre,10,Teruel,Superficie no arbolada (Has),0.01
+2016,False,Octubre,10,Zaragoza,Superficie no arbolada (Has),32.57
+2016,False,Noviembre,11,Aragón,Superficie no arbolada (Has),3.08
+2016,False,Noviembre,11,Huesca,Superficie no arbolada (Has),0.0
+2016,False,Noviembre,11,Teruel,Superficie no arbolada (Has),0.0
+2016,False,Noviembre,11,Zaragoza,Superficie no arbolada (Has),3.08
+2016,False,Diciembre,12,Aragón,Superficie no arbolada (Has),0.0
+2016,False,Diciembre,12,Huesca,Superficie no arbolada (Has),0.0
+2016,False,Diciembre,12,Teruel,Superficie no arbolada (Has),0.0
+2016,False,Diciembre,12,Zaragoza,Superficie no arbolada (Has),0.0
