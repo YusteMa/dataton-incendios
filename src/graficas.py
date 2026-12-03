@@ -412,7 +412,13 @@ def historico_vs_riesgo(indice: pd.DataFrame) -> go.Figure:
         resto = s.drop(top.index)
         if len(resto) and resto.hist_n.max() >= 0.6:
             o = resto.loc[resto.hist_n.idxmax()]
-            extra = " · arde mucho, riesgo medio" if o.riesgo_n < 0.6 else ""
+            # Misma definición que la app (src/indice.py): punto ciego = histórico alto y riesgo oficial bajo
+            if bool(o.get("punto_ciego", False)):
+                extra = " · arde mucho, riesgo oficial bajo (punto ciego)"
+            elif o.riesgo_n < 0.6:
+                extra = " · arde mucho, riesgo medio"
+            else:
+                extra = ""
             puntos.append((o.riesgo_n, o.hist_n, f"{int(o.pos)}. {o.municipio}{extra}"))
         for (x, y, texto), (ax, ay) in zip(puntos, _colocar(puntos, [caja_rho], xr, yr)):
             idx.append(len(fig.layout.annotations))
