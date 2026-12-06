@@ -1,6 +1,6 @@
 """Prueba cada función con Aragón entero, con cada provincia y con una comarca.
 
-    .venv\\Scripts\\python src\\probar.py
+    python src/probar.py
 """
 import sys
 from pathlib import Path

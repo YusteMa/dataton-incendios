@@ -1,6 +1,6 @@
-"""Exporta las gráficas de src/graficas.py a assets/ para las slides.
+"""Exporta las gráficas de src/graficas.py a assets/ (PNG para presentaciones y HTML interactivo).
 
-    .venv\\Scripts\\python src\\exportar.py
+    python src/exportar.py
 
 Genera assets/G1...G7.png (1920x1080) y assets/G1...G7.html (plotly por CDN).
 El PNG se dibuja a 1280x720 con scale=1.5 (= 1920x1080 px) para que el texto se lea en una slide.

@@ -1,6 +1,6 @@
-"""¿Dónde prevenir primero? Planificación de la prevención de incendios forestales en Aragón.
+"""¿Dónde prevenir primero? Priorización de la prevención de incendios forestales en Aragón.
 
-Ejecutar:  .venv/Scripts/streamlit run app.py
+Ejecutar:  streamlit run app.py
 """
 import json
 import math
@@ -173,7 +173,7 @@ def grafica(fig, zoom=False, alto=340, **kw):
     titulo, sub, fig, config = graficas.para_web(fig, zoom=zoom, alto=alto)
     st.markdown(f"<div class='g-tit'>{titulo}</div>" + (f"<div class='g-sub'>{sub}</div>" if sub else ""),
                 unsafe_allow_html=True)
-    return st.plotly_chart(fig, use_container_width=True, config=config, **kw)
+    return st.plotly_chart(fig, width="stretch", config=config, **kw)
 
 
 # ---------- Estado ----------
@@ -227,7 +227,7 @@ with st.container(key="controles"):
     with c_esc:
         st.segmented_control("Criterio de prioridad", list(ESCENARIOS), key="escenario", on_change=aplicar_escenario)
     with c_pes:
-        with st.popover("Ajustar pesos", use_container_width=True):
+        with st.popover("Ajustar pesos", width="stretch"):
             st.slider("Histórico de incendios", 0.0, 1.0, step=0.05, key="w_h", on_change=marcar_personalizado)
             st.slider("Riesgo oficial", 0.0, 1.0, step=0.05, key="w_r", on_change=marcar_personalizado)
             st.slider("Vegetación combustible", 0.0, 1.0, step=0.05, key="w_v", on_change=marcar_personalizado)
@@ -415,7 +415,7 @@ with tab_plan:
                                         showticklabels=False),
                              yaxis=dict(title="Histórico de incendios →", range=[-0.03, 1.03], showticklabels=False,
                                         showgrid=False), dragmode=False)
-            ev_q = st.plotly_chart(fq, use_container_width=True, on_select="rerun", selection_mode="points",
+            ev_q = st.plotly_chart(fq, width="stretch", on_select="rerun", selection_mode="points",
                                    key=f"cuad_{zona}_{muni}", config={"displayModeBar": False, "doubleClick": False})
             try:
                 pts = ev_q.selection.points if ev_q else []
@@ -493,9 +493,9 @@ with tab_plan:
             grafica(fh, alto=170)
             pos = st.session_state._orden.index(muni)
             b1, b2 = st.columns(2)
-            b1.button("← Puesto anterior", on_click=mover, args=(-1,), disabled=pos == 0, use_container_width=True)
+            b1.button("← Puesto anterior", on_click=mover, args=(-1,), disabled=pos == 0, width="stretch")
             b2.button("Puesto siguiente →", on_click=mover, args=(1,), disabled=pos == len(res) - 1,
-                      use_container_width=True)
+                      width="stretch")
         else:
             lista = res[["puesto", "municipio", "nivel", "indice", "tipo_nombre", "cod_ine"]].copy()
             lista["nivel"] = lista["nivel"].astype(str)
@@ -503,7 +503,7 @@ with tab_plan:
                      .map(lambda v: f"background-color:{COLOR_NIVEL[v]};color:{'#18231d' if v == 'Baja' else 'white'}",
                           subset=["nivel"]))
             sel_lista = st.dataframe(
-                tabla, hide_index=True, use_container_width=True, height=ALTO_PANEL - 10,
+                tabla, hide_index=True, width="stretch", height=ALTO_PANEL - 10,
                 on_select="rerun", selection_mode="single-row", key=f"lista_{zona}_{muni}_{pesos}",
                 column_config={"puesto": st.column_config.NumberColumn("Puesto", width="small"),
                                "municipio": "Municipio", "nivel": st.column_config.TextColumn("Prioridad", width="small"),
@@ -521,7 +521,7 @@ with tab_plan:
                                     "accion", "siniestros_10a", "ha_10a", "pct_riesgo_alto", "pct_forestal"]]
                                .to_csv(index=False).encode("utf-8"),
                                f"plan_prioridades_{zona.replace(' ', '_').replace(':', '')}.csv", "text/csv",
-                               use_container_width=True)
+                               width="stretch")
 
     # --- Puntos ciegos ---
     ciegos = res_total[res_total["punto_ciego"]]
